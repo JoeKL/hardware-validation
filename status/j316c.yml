@@ -154,15 +154,21 @@ features:
       27.2
     state: working
   ext-display-max:
-    aura: 1.0.0b19
+    aura: 1.0.0b20
     by: JoeKL
-    date: '2026-12-05'
-    evidence: https://github.com/aurora-silicon/linux/issues/4593
-    issue: https://github.com/aurora-silicon/linux/issues/4593
-    kernel: 1675a623
-    note: 2 external displays work only on two separate ports; 2 on one dock pending
-      linux#4602; Apple's 4 is out of reach while dcpext2/dcpext3 stay disabled in
-      the DT (2 external pipelines)
+    date: '2026-12-08'
+    evidence: https://github.com/aurora-silicon/linux/issues/5212#issuecomment-7533356835
+    issue: https://github.com/aurora-silicon/linux/issues/5212
+    kernel: 84734bd09c79
+    note: '2 external displays at 2560x1440@165 run with one on a Mac Type-C port
+      and one through a Dell WD22TB4, or with linux#4602 both through the dock, but
+      neither layout survives s2idle: dcpext1 fails with -110 every time and stays
+      broken across replugs (a reboot cleared it both times one was done), while in
+      the mixed layout a monitor that landed on dcpext0 after a replug came back both
+      times (linux#5212). On the dock 5 of 7 two-monitor attaches also degrade (one
+      stream black with DPTX FIFO errors, the other 1920x1080). Apple''s 4 is out
+      of reach while dcpext2/dcpext3 stay disabled in the DT (2 external pipelines).
+      stub 13.5, system firmware 27.2'
     state: partial
   gpu:
     aura: 1.0.0b19
@@ -444,16 +450,21 @@ features:
       is aura#433; no tracker for the T6000 stub order'
     state: partial
   tb-display-tunnel:
-    aura: 1.0.0b19
+    aura: 1.0.0b20
     by: JoeKL
-    date: '2026-12-05'
-    evidence: https://github.com/aurora-silicon/linux/issues/4593
-    issue: https://github.com/aurora-silicon/linux/issues/4593
-    kernel: 1675a623
-    note: one DP tunnel display per dock works; the dock's second display is routed
-      to DP IN 1 but gets no connector (T600x ports wired single-stream). DT fix linux#4602
-      merged 2026-12-05; not yet tested on a kernel that carries it. stub 13.5, system
-      firmware 27.2
+    date: '2026-12-08'
+    evidence: https://github.com/aurora-silicon/linux/issues/5212#issuecomment-7533356835
+    issue: https://github.com/aurora-silicon/linux/issues/5212
+    kernel: 84734bd09c79
+    note: 'Dell WD22TB4 with two 2560x1440 monitors: with linux#4602 both DP tunnels
+      route and both monitors have run 2560x1440@165 together, but 5 of 7 two-stream
+      attaches degrade (stream 0 black with continuous DPTX FIFO error interrupts,
+      stream 1 gets 28 instead of 30 modes and 1920x1080). Mode changes and s2idle
+      can make the Type-C DPTX teardown time out (-110); twice the next detach left
+      both pipelines unable to drive a display until reboot (linux#5212). One display
+      per dock works, also next to a monitor on a Mac port; a dock stream on dcpext0
+      came back after s2idle both times, on dcpext1 it did not. stub 13.5, system
+      firmware 27.2'
     state: partial
   touchid-internal:
     aura: 1.0.0b19
