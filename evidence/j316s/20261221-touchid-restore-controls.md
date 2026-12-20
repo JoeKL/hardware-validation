@@ -105,3 +105,19 @@ All six boots logged a zero device count, no fingerprint enrolled and the older 
 On all three boots, master, owner and user loads returned status 0. The sensor attached, device proof passed and the readiness service succeeded. Neither the empty-store diagnostic nor the matching-unavailable error appeared. The saved kernel, initramfs, menu and boot image matched the originals. The next entry was empty and SELinux was enforcing.
 
 The existing enrolment was left intact. The empty case still needs this kernel on a fresh root. This result covers automatic restoration. The normal packaged upgrade, a finger unlock and sudo still need confirmation.
+
+## Deep sleep and Touch ID on 066102479ff6
+
+A second supervised boot of [Linux 066102479ff6](https://github.com/aurora-silicon/linux/commit/066102479ff6503f6c779d02cfe38666f50804d2) used the matching J316s device tree, firmware 27.2, saved Aura dev-8785b07e4bf4, U-Boot 5c0d5fe1a222 and unchanged kernel arguments. The [logging change has merged](https://github.com/aurora-silicon/linux/commit/7634b4fc2ac29e696a01cec9d942a814d0f122f4).
+
+On 21 December 2026 at 09:42:11 AEDT, I ran `rtcwake -d rtc1 -m mem -s 15` once with deep selected and the Apple PMU RTC at rtc1. It returned at 09:42:27 with the same boot ID. Successful suspends rose from zero to one. Failures stayed at zero.
+
+```text
+PM: suspend entry (deep)
+apple-sleep 28e080000.sleep-controller: back from sleep, boot object resumes 0 -> 1
+PM: suspend exit
+```
+
+The cold boot restored three identities and confirmed three on the device. After wake the live SEP diagnostics reported restored state, usable matching and an attached sensor. The journal contained no new identity count after suspend. No finger was presented. The readiness service, FEX mount and Docker remained active. There were no failed units.
+
+The saved Fedora 45 kernel 07adaadd88ab returned with all three identities restored, SELinux enforcing, zero failed units, boot success set and the next entry empty. The saved boot image, kernel, initramfs and boot menus matched their original hashes. The deep result applies to the trial kernel. [Earlier graphics checks after wake](https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377) used a different kernel and Aura.
