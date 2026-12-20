@@ -1,0 +1,48 @@
+# Automated First-Boot QA Sweep (2026-12-20)
+
+- **Tooling:** [`tools/aurora-firstboot-qa`](https://github.com/aurora-silicon/aurora-platform/pull/131) (`aurora-silicon/aurora-platform#131`) and CI trigger [`aurora-silicon/aurora-distributions#122`](https://github.com/aurora-silicon/aurora-distributions/pull/122).
+- **Method:** Non-invasive one-shot boots (`grub2-reboot`, saved default untouched and verified restored after every run) against an isolated 4K-sector sparse GPT disk image (`/dev/loop0`, `AURORA_ESP_PROPERTY` pinned to the disposable loop ESP), plus 16K-page `qemu-system-aarch64` VM sweeps (Boot 1, Boot 2 idempotency, `BTRFS_SUPER_FLAG_CHANGING_FSID_V2` power-cut recovery, and mid-`aurora-firstboot` hard power-cut recovery). Read-only `speakerguardd` status inspection only (zero audio played).
+
+## VM Matrix (`qemu-system-aarch64` TCG, 16K pages)
+
+| Profile | Payload Release | Post-#128? | Result | Boot 1 | Boot 2 | Power-cut | Kernel / Notes |
+|---|---|---|---|---|---|---|---|
+| `debian-kde` | `payload-debian-kde-50585831965` | `#128` injected | **PASS** | PASS (167.3s) | PASS (39.9s) | PASS (2/2) | `7.3.0-10-aurora`, 16K, 33 Plymouth frames, 0 failed units |
+| `arch-kde` | `payload-arch-kde-50602697593` | **Unmodified** | **PASS** | PASS (142.3s) | PASS (33.6s) | PASS (2/2) | `7.3.0-1-80-ARCH`, 16K, 9 Plymouth frames, 0 failed units |
+| `omarchy-hyprland` | `payload-omarchy-hyprland-50603483386` | **Unmodified** | **PASS** (1/2/3a) | PASS (171.7s) | PASS (31.9s) | PASS (`CHANGING_FSID_V2`, 191.4s) | `7.3.0-1-80-ARCH`, 16K, `oobe_mode=text`, 0 failed units |
+| `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ⚠️ TCG budget | 435s (SELinux Enforcing, 0 failed) | PASS | `CHANGING_FSID_V2` recovered | `7.3.0-75.fc44.aurora.aarch64`, 16K; TCG `dracut` exceeds 360s budget (28–31s on real Macs) |
+| `nixos-kde` | `payload-nixos-kde-50570934054` | Pre-#128 (`0.1.13`) | ❌ FAIL | Initrd emergency mode | — | — | `7.3.0-eaa4888ea110`; awaiting post-#128 NixOS payload |
+
+## Real-Mac Bare-Metal Matrix (One-Shot BLS, 16K pages)
+
+| Board | Mac | Profile | Payload Release | Post-#128? | Result | Boot 1 | Boot 2 | Kernel / Notes |
+|---|---|---|---|---|---|---|---|---|
+| `j316s` | M1 Pro | `debian-minimal` | `payload-debian-minimal-50602329423` | **Unmodified** | ✅ **PASS** | PASS (17.3s) | PASS (10.0s) | `7.3.0-10-aurora`, `oobe_mode=text`, root grew, Plymouth seen, 0 failed units |
+| `j413` | M2 Air | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ✅ **PASS** | PASS (19.8s) | PASS (9.6s) | `7.3.0-10-aurora`, `initrd 3.22s`, Plymouth seen (5), 0 failed units |
+| `j413` | M2 Air | `arch-kde` | `payload-arch-kde-50602697593` | **Unmodified** | ❌ FAIL (bug) | 19.2s (DM up) | 9.7s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
+| `j473` | M2 mini | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ✅ **PASS** | PASS (24.0s) | PASS (11.4s) | `7.3.0-10-aurora`, `initrd 7.11s`, Plymouth seen (5), 0 failed units |
+| `j473` | M2 mini | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ✅ **PASS** | PASS (31.5s) | PASS (15.1s) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing, 0 failed units |
+| `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50603483386` | **Unmodified** | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | 9.6s (`oobe_ready`) | `7.3.0-1-80-ARCH`, `oobe_mode=text`, Boot 1 0 failed; Boot 2 hit `aurora-lib-guard.service` SIGTERM |
+| `j473` | M2 mini | `arch-kde` | `payload-arch-kde-50592177203` | `#128` injected | ❌ FAIL (bug) | 20.2s (DM up) | 9.6s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
+| `j615` | M3 Air 15 | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ❌ FAIL (Boot 1 bug) | 18.4s (DM up) | PASS (10.5s) | `7.3.0-10-aurora`; Boot 1 caught `aurora-stage2-commit.service` `exit 32` (`umount: /run/.system-efi: target is busy`); Boot 2 0 failed |
+| `j616s` | M4 Pro 16 | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ✅ **PASS** | PASS (30.0s) | PASS (15.8s) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing, 0 failed units |
+| `j616s` | M4 Pro 16 | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ❌ FAIL (bug) | FAIL (61.5s) | FAIL (61.3s) | Early reboot before initrd attach (even with stripped `rhgb` cmdline); same payload passes on `j413`/`j473`/`j713` |
+| `j616s` | M4 Pro 16 | `arch-kde` | `payload-arch-kde-50602697593` | **Unmodified** | ❌ FAIL (bug) | FAIL (66.2s) | FAIL (60.4s) | Default cmdline early reboot before initrd attach; stripped `rhgb` (no `user4k=on`, no `console=tty0 splash`) booted into initrd attach cleanly |
+| `j713` | M4 Air | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ✅ **PASS** | PASS (24.7s) | PASS (10.2s) | `7.3.0-10-aurora`, `initrd 3.36s`, Plymouth seen (7), 0 failed units |
+| `j713` | M4 Air | `nixos-kde` | `payload-nixos-kde-50570934054` | Pre-#128 (`0.1.13`) | ❌ FAIL | Initrd hang (>540s) | — | Pre-#128 NixOS initrd hung/parked; prompted adding initrd watchdog + `emergency.service` auto-reboot to harness |
+| `k114s` | M5 Pro | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ❌ FAIL (SGV2 bug) | 28.2s (DM up) | 14.8s (DM up) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing; `speakerguardd-v2-provision.service` exited `2/INVALIDARGUMENT` before OOBE user creation |
+| `k114s` | M5 Pro | `debian-kde` | `payload-debian-kde-50585831965` | `#128` injected | ❌ FAIL (SGV2 bug) | 19.2s (DM up) | 12.2s (DM up) | `7.3.0-10-aurora`; reproduced exact same `speakerguardd-v2-provision.service` `2/INVALIDARGUMENT` failure on M5 Pro |
+| `j700` | MacBook Neo | — | — | — | ⬜ Skipped | — | — | Unplugged at 12% battery during window (below 40% battery guard) |
+
+## Real Bugs Caught by First-Boot QA
+
+1. **`speakerguardd-v2-provision.service` fails (`status=2/INVALIDARGUMENT`) before OOBE user creation on v2-only Macs (`k114s` M5 Pro):**
+   - Reproduced across both Fedora KDE and Debian KDE on `k114s`. `speakerguardd-v2-provision.service` runs automatically, compiles `params.bin` (229 KB) and `mic.bin.new` (35 KB) from macOS `26B8125`, then exits `2` because zero regular users exist yet prior to `plasma-setup` OOBE, leaving `systemctl is-system-running` in `degraded` on Boot 1 and Boot 2 (`speakerguardd-v2-seat.path` stays active waiting for seat login).
+   - Dual-interface Macs (`j316s`, `j413`, `j473`, `j616s`, `j713`) skip `speakerguardd-v2` cleanly via `exec-condition` until `aurora-speaker-upgrade.service` switches `/var/lib/aurora-speaker-upgrade/interface` to `v2`.
+2. **`aurora-lib-guard.service` SIGTERM timing race at `switch_root` on Arch-based distros (`arch-kde`, `omarchy-hyprland`):**
+   - Zero failures in slow QEMU TCG VM, but killed with `status=15/TERM` by `initrd-cleanup.service` on fast Apple Silicon NVMe (`j473`, `j413`) across both `arch-kde` (Boot 1 & 2) and `omarchy-hyprland` (Boot 2), leaving a failed systemd unit.
+3. **`aurora-stage2-commit.service` Boot 1 busy-umount race on `j615` (M3 Air 15):**
+   - On `j615` × unmodified post-#128 `debian-kde`, Boot 1 failed `aurora-stage2-commit.service` (`exit 32`: `umount: /run/.system-efi: target is busy`) on `/dev/nvme0n1p4`; Boot 2 passed with 0 failed units.
+4. **Early boot failure on `j616s` (M4 Pro 16, `t6041`) for `debian-kde` and default-cmdline `arch-kde`:**
+   - `j616s` × `fedora-kde` passes cleanly (30.0s / 15.8s), and the exact same unmodified `debian-kde-50602324403` passes on `j413`, `j473`, and `j713`.
+   - Controlled A/B one-shot tests on `j616s` showed `arch-kde` boots into initrd when `user4k=on` and `console=tty0 splash` are stripped (`rhgb`), while `debian-kde` (`7.3.0-10-aurora`) still reboots at ~47s before initrd attach even with the stripped `rhgb` cmdline. Needs serial / m1n1-proxy capture on `j616s`.
