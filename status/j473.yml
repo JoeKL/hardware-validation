@@ -153,12 +153,11 @@ features:
     aura: 1.0.0b23
     date: '2026-12-21'
     evidence: https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940
-    issue: https://github.com/aurora-silicon/linux/issues/7122
     kernel: 59645a82396a8f81a701e40ae0c984e0f50ce4e9
-    note: '27.2. Saved legacy driver lost GPU access under sustained compute. PR #7126
-      one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on
-      Fedora Mesa -12. Fix still pending for the release.'
-    state: partial
+    note: '27.2. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware
+      readback on Fedora Mesa -12. The saved 07adaadd and Beta -78 kernels lack this
+      fix. No packaged update tested.'
+    state: working
   hdcp:
     aura: dev-8785b07e4bf4
     by: RyanTheTide
