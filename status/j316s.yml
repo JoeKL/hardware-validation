@@ -473,8 +473,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
     kernel: 07adaadd88ab
-    note: Stub 27.2. Upgraded SEP 1-37 to 1-40. The packaged mirror now matches the
-      explicit identity on the active ESP. Pending b23 retest, finger unlock and sudo.
+    note: FW 27.2. Same Linux 5bfad0dfa605 and Aura 1.0.0b23 restored all three device
+      identities after SEP 1-40 installed the mirror. Saved return passed. Still need
+      the normal upgrade, finger unlock and sudo.
     state: partial
   touchid-lid-disable:
     aura: 1.0.0b23
