@@ -464,13 +464,12 @@ features:
     aura: 1.0.0b23
     by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-beta78-gpu-sep.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
     kernel: 9e644d8c8d06
-    note: Stub 27.2. Sensor attached on Fedora -78 trial but fingerprint restore did
-      not run. Only failed unit was aurora-sep-ready. Older saved boot passes. Mirror
-      absent before trial, update-aura -6 and aurora-sep 1-37. Needs fixed packages,
-      b23 retest and physical match.
+    note: 27.2. b23 with installed aurora-sep 1-37 failed fingerprint restore. Minimal
+      1-40 on older Aura reported no enrollment and system ESP unmounted. Saved install
+      restored enrolled prints. Needs b23 with upgraded packages and a finger match.
     state: partial
   touchid-lid-disable:
     aura: 1.0.0b23
