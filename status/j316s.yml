@@ -522,5 +522,7 @@ features:
     date: '2026-12-18'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
     kernel: b06c27f1b913
-    note: wld0 (brcmfmac) post-deep gateway ping PASS (5785 MHz, -72 dBm, 324 MBit/s).
+    note: After deep sleep wld0 was associated at 5785 MHz, -72 dBm, 324 MBit/s. The
+      gateway ping succeeded without an interface binding. The separate linux#6738
+      trial verified a bound Wi-Fi ping.
     state: working
