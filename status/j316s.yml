@@ -351,10 +351,11 @@ features:
     aura: dev-8785b07e4bf4
     by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md
     kernel: 07adaadd88ab
-    note: Stub 27.2. Supervised plain reboot to saved Fedora 45 after linux#7122.
-      Fresh boot, deadman acknowledged, success 1, next empty. No tether reset.
+    note: 27.2. Two distinct saved Fedora returns after Minimal -78 trials. Trial
+      markers spent, unchanged Stage 2, Enforcing and zero failed units. Final boot_success
+      1, empty next entry, original kernel and custom.cfg.
     state: working
   refresh:
     by: RyanTheTide
