@@ -5676,12 +5676,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md",
-     "issue": "https://github.com/aurora-silicon/linux/issues/7143",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md",
-     "kernel": "5bfad0dfa605894827e469b224fe379cecf05493",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7165",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md",
+     "kernel": "d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe",
      "aura": "1.0.0b23",
-     "note": "27.2. Saved -78 legacy passes the readback. Aurora 5bfad0df with Mesa 64e8a270 failed GLES rgba32f_clears in the pair and rgba16f_clears in a separate 13-case process. Both saved returns verified.",
+     "note": "27.2 M2 Tier 3. d23e7a96 vs 48a30421 proxy control matched 840 outcomes. Both passed 80 loops and GPU reopen across deep. Full GL/GLES issues 7165 and 7166 remain outside this subset.",
      "matches_pin": false
     },
     "speakers": {
@@ -5971,12 +5971,12 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md",
+     "kernel": "d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe",
      "aura": "1.0.0b23",
-     "note": "deep x1 via rtcwake -d rtc1 -m mem -s 20 PASS (rc=0, suspend_stats 1->2, fail=0, same boot_id=5b9d0c2c; post-wake wld0/hci0/accel0/video0/speakerguardd-v2/Vulkan OK).",
+     "note": "27.2 M2. Each one-shot on 48a30421 and d23e7a96 passed rtc1 deep 15 s, success 0 to 1, failures 0, same boot, GL and Vulkan readbacks matched on resume. Saved -78 restored.",
      "matches_pin": false
     },
     "reboot": {
