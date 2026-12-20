@@ -206,12 +206,12 @@ features:
   gpu:
     aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md
-    issue: https://github.com/aurora-silicon/linux/issues/7143
-    kernel: 5bfad0dfa605894827e469b224fe379cecf05493
-    note: 27.2. Saved -78 legacy passes the readback. Aurora 5bfad0df with Mesa 64e8a270
-      failed GLES rgba32f_clears in the pair and rgba16f_clears in a separate 13-case
-      process. Both saved returns verified.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md
+    issue: https://github.com/aurora-silicon/linux/issues/7165
+    kernel: d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe
+    note: 27.2 M2 Tier 3. d23e7a96 vs 48a30421 proxy control matched 840 outcomes.
+      Both passed 80 loops and GPU reopen across deep. Full GL/GLES issues 7165 and
+      7166 remain outside this subset.
     state: partial
   hdcp:
     aura: dev-8785b07e4bf4
