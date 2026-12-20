@@ -426,12 +426,13 @@ features:
     aura: dev-8785b07e4bf4
     by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-default-route.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-speaker-startup.md
     issue: https://github.com/aurora-silicon/speakerguardd/issues/415
     kernel: 07adaadd88ab
-    note: 27.2 saved Fedora. SGv2 0.75 active. WirePlumber selected sgv2.voicing.j316
-      (priority 1000). RawSpeakers stayed internal (priority 0). Silent metadata check
-      only. Startup under load and playback remain unverified.
+    note: 27.2 saved Fedora. SGv2 0.75 active with sgv2.voicing.j316 as default and
+      RawSpeakers internal. Ten fresh setup samples ended with automatic provisioning
+      queued or running. Activation after login, startup under load and playback remain
+      unverified.
     state: partial
   stub-272:
     aura: 1.0.0b23
