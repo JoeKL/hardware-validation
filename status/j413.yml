@@ -198,13 +198,13 @@ features:
   gpu:
     aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-hidden-cts.md
-    kernel: 9e644d8c8d067413fb42a91ca4613e436794a53e
-    note: 27.2. Saved Fedora -78 with Mesa 64e8a270 overlay verified GL and Vulkan
-      readback. All 840 CTS outcomes matched J316s, 734 pass, 105 unsupported, one
-      warning. Deep queues and clocks outside this check. Sleep receipt covers earlier
-      b06c27f1.
-    state: working
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md
+    issue: https://github.com/aurora-silicon/linux/issues/7143
+    kernel: 5bfad0dfa605894827e469b224fe379cecf05493
+    note: 27.2. Saved -78 legacy passes the readback. One-shot Aurora on 5bfad0df
+      with Mesa 64e8a270 failed GLES rgba32f_clears, 127 other results matched. Remaining
+      CTS unrun. Saved return verified.
+    state: partial
   hdcp:
     aura: dev-8785b07e4bf4
     date: '2026-12-16'
