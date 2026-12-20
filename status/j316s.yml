@@ -266,7 +266,8 @@ features:
     kernel: 07adaadd88ab
     note: '27.2 saved Fedora. SPI3 keyboard, trackpad and Force Click registered.
       SPI4 panel probe failed. Fedora #962 correctly left firmware-controlled click
-      settings unchanged. No physical key or pressure test.'
+      settings unchanged. Rebuilt image includes hid-magicmouse without an override.
+      No physical key or pressure test.'
     state: working
   jpeg:
     aura: 1.0.0b23
