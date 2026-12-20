@@ -34,6 +34,25 @@
 | `k114s` | M5 Pro | `debian-kde` | `payload-debian-kde-50585831965` | `#128` injected | ❌ FAIL (SGV2 bug) | 19.2s (DM up) | 12.2s (DM up) | `7.3.0-10-aurora`; reproduced exact same `speakerguardd-v2-provision.service` `2/INVALIDARGUMENT` failure on M5 Pro |
 | `j700` | MacBook Neo | — | — | — | ⬜ Skipped | — | — | Unplugged at 12% battery during window (below 40% battery guard) |
 
+## Safe One-Shot Rows and Fix Verification (22:15-23:10)
+
+After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-platform#131 `e2350fc`+). Stage 1's trial watchdog is armed on the Mac's own ESP (`aura-try`, a copy of the committed Stage 2), then `grub2-reboot` runs with `systemd.watchdog_sec=off watchdog.open_timeout=<budget+60> panic=10`, with pacing after any abnormal return. M4/M5/A18 Pro Macs (v2 watchdog) are refused until the recipe is re-proven on J713. Every boot below came back by itself: marker `spent`, Stage 2 slot unchanged, saved default and 0 failed units on the host.
+
+| Board | Mac | Profile | Payload Release | Change under test | Result | Boot 1 | Boot 2 | Notes |
+|---|---|---|---|---|---|---|---|---|
+| `j473` | M2 mini | `arch-kde` | `payload-arch-kde-50602697593` | [alarm-aurora#869](https://github.com/aurora-silicon/alarm-aurora/pull/869) ordering as initrd drop-in | ✅ **PASS** | PASS (17.0s) | PASS (9.7s) | `aurora-lib-guard.service: Deactivated successfully` on both boots (unfixed: `status=15/TERM`) |
+| `j615` | M3 Air 15 | `debian-kde` | `payload-debian-kde-50602324403` | [aurora-installer#705](https://github.com/aurora-silicon/aurora-installer/pull/705) hunk in the root | ✅ **PASS** | PASS (18.3s) | PASS (10.6s) | `aurora-stage2-commit.service` finished on both boots; the firmware tool no longer reuses `/run/.system-efi` |
+| `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none (newest Omarchy) | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | FAIL (9.7s) | `aurora-lib-guard.service` SIGTERM, fixed by alarm-aurora#869 |
+| `j413` | M2 Air | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none | ❌ FAIL (Boot 2 bug) | PASS (15.5s) | FAIL (8.8s) | same `aurora-lib-guard.service` failure |
+| `j316s` | M1 Pro | `debian-kde` | `payload-debian-kde-50602324403` | none | ✅ **PASS** | PASS (22.9s) | PASS (9.8s) | `7.3.0-10-aurora`, 0 failed units |
+
+## Root Causes and Fixes
+
+1. `speakerguardd-v2-provision.service` before OOBE (K114s): owned by [speakerguardd#451](https://github.com/aurora-silicon/speakerguardd/pull/451), with distro PRs debian-aurora#252, fedora-aurora#975, alarm-aurora#868 and nixos-aurora#673.
+2. `aurora-lib-guard.service` SIGTERM: it is in `initrd.target.wants`, but with `DefaultDependencies=no` the target adds no `After=`, so `initrd-cleanup.service` isolates to switch-root while the guard still runs. Fix: [alarm-aurora#869](https://github.com/aurora-silicon/alarm-aurora/pull/869) (`Before=initrd.target initrd-cleanup.service`), verified on J473.
+3. `aurora-stage2-commit.service` exit 32: on boot 1 `aurora-wifi-firmware` reused update-aura's transient `/run/.system-efi` mount and kept it busy. Fix: [aurora-installer#705](https://github.com/aurora-silicon/aurora-installer/pull/705) (never reuse that mount; use its own), verified on J615.
+4. J616s early reset: still open. J616s stays off one-shots until the safe one-shot is re-proven on J713, which is unreachable and needs a power cycle.
+
 ## Real Bugs Caught by First-Boot QA
 
 1. **`speakerguardd-v2-provision.service` fails (`status=2/INVALIDARGUMENT`) before OOBE user creation on v2-only Macs (`k114s` M5 Pro):**
