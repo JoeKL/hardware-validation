@@ -33,3 +33,13 @@ This checks how the helper handles a firmware-controlled trackpad. It does not v
 At 10:42 AEDT a second read-only check verified the original 51.1 aurora8 control center and filesystem packages. The live driver still reported haptic_press=N. Neither the saved click level nor the module override existed. The rebuilt 7.3.0+ initramfs contained init and 1,919 modules for that release, including one hid-magicmouse module and no 90-aurora-trackpad.conf.
 
 The image SHA-256 was f998872ee56f14ac0505c0980f35ea4b367d61cad83360ad0503ef441bd97dac before and after the [graphics control](20261221-private-cts.md). The saved kernel, Stage 2 and GRUB configuration hashes matched their earlier values. These checks ran before any restart.
+
+## After the restart
+
+At 10:51 AEDT the M1 Pro was back on the saved 7.3.0+ boot after the [private GPU diagnostic](20261221-295-private-diagnostic.md). The rebuilt initramfs still matched f998872ee56f. The saved entry reported success, the next entry was empty, SELinux was enforcing and no system units had failed.
+
+Two sysfs samples found one live event node each for the SPI keyboard, trackpad, Force Click and SMC power/lid input. Each path matched the boot journal. SPI4 still failed to probe independently. The restored control center packages passed RPM verification, haptic_press remained N, and the saved level and module override were absent. No physical click or keystroke was tested.
+
+The default desktop used the installed mesa-aurora-dri-drivers 26.3.0-46 and Xwayland 24.1.15. GLX reported acceleration and OpenGL 4.6 on Apple M1 Pro (G13S C0). A client in the desktop user session selected the EGL X11 platform, initialized EGL 1.5 and created an offscreen 4 × 4 RGBA8 buffer. The GLES 3.2 renderer was Apple M1 Pro on Mesa e186063e44. All 16 pixels matched after each of two clears, magenta then green. No Mesa overlay was active.
+
+This confirms that the installed client can initialize and render on the saved driver. [The desktop failure on aurora-agx](https://github.com/aurora-silicon/hardware-validation/issues/295) still needs a separate check on the updated system stack.
