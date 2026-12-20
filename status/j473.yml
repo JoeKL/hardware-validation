@@ -58,8 +58,8 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261218-saved-boot.md#usb-keyboard
     issue: https://github.com/aurora-silicon/hardware-validation/issues/169
     kernel: 07adaadd88ab
-    note: 27.2 stub, saved default. No usb_kbd mark. The separate U-Boot 118 hub
-      check provides no paired keyboard registration or GRUB navigation result.
+    note: 27.2 stub, saved default. No usb_kbd mark. The separate U-Boot 118 hub check
+      provides no paired keyboard registration or GRUB navigation result.
     state: untested
   cpu-info:
     aura: 1.0.0b23
@@ -152,13 +152,14 @@ features:
     state: working
   gpu:
     aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7833211248
-    kernel: b06c27f1b913
-    note: '7.3.0-73.fc45.aurora.aarch64 (rtb-1 b06c27f1) + aura v1.0.0b23: Vulkan
-      Apple M2 (G14G B0) / Borealis (Mesa 26.3.0-devel git-e186063e44) verified pre-sleep
-      and post-deep.'
-    state: working
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940
+    issue: https://github.com/aurora-silicon/linux/issues/7122
+    kernel: 59645a82396a8f81a701e40ae0c984e0f50ce4e9
+    note: '27.2. Saved legacy driver lost GPU access under sustained compute. PR #7126
+      one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on
+      Fedora Mesa -12. Fix still pending for the release.'
+    state: partial
   hdcp:
     aura: dev-8785b07e4bf4
     by: RyanTheTide
