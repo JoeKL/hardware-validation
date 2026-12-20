@@ -60,6 +60,8 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 | `j316s` | M1 Pro | `arch-gnome` | `payload-arch-gnome-50632430828` (kernel -82) | none | ❌ FAIL (bug) | FAIL (24.5s) | FAIL (22.0s) | `aurora-lib-guard.service` on both boots (payload predates alarm-aurora#869, merged 01:45) |
 
 | `j413` | M2 Air | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (19.6s) | PASS (9.7s) | 0 failed units |
+| `j473` | M2 mini | `fedora-kde` | `payload-fedora-kde-50645910319` (first post-#128 Fedora KDE) | none | ✅ **PASS** | PASS (16.1s) | PASS (17.5s) | `7.3.0-78.fc45`, SELinux Enforcing, 0 failed units |
+| `j413` | M2 Air | `fedora-kde` | `payload-fedora-kde-50645910319` | none | ✅ **PASS** | PASS (16.4s) | PASS (14.3s) | `7.3.0-78.fc45`, 0 failed units |
 | `j473` | M2 mini | `fedora-minimal` | `payload-fedora-minimal-50642178723` (first post-#128 Fedora) | none | ✅ **PASS** | PASS (14.8s) | PASS (11.3s) | `7.3.0-78.fc45`, SELinux Enforcing, 0 failed units |
 | `j615` | M3 Air 15 | `fedora-gnome` | `payload-fedora-gnome-50642176075` | none | ✅ **PASS** | PASS (17.0s) | PASS (15.2s) | `7.3.0-78.fc45`, 0 failed units |
 | `j316s` | M1 Pro | `fedora-minimal` | `payload-fedora-minimal-50642178723` | none | ✅ **PASS** | PASS (12.8s) | PASS (10.6s) | `7.3.0-78.fc45`, 0 failed units |
