@@ -197,11 +197,13 @@ features:
     state: partial
   gpu:
     aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: Vulkan 1.4.363 Apple M2 (G14G B0) Borealis verified pre- and post-sleep
-      (same kernel/Mesa stack; 0 GPU faults).
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-hidden-cts.md
+    kernel: 9e644d8c8d067413fb42a91ca4613e436794a53e
+    note: 27.2. Saved Fedora -78 with Mesa 64e8a270 overlay verified GL and Vulkan
+      readback. All 840 CTS outcomes matched J316s, 734 pass, 105 unsupported, one
+      warning. Deep queues and clocks outside this check. Sleep receipt covers earlier
+      b06c27f1.
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
