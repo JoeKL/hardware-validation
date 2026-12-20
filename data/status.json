@@ -2547,11 +2547,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#reboot",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-arch-kde-return.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-arch-kde-return.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2. Two distinct saved Fedora returns after Minimal -78 trials. Trial markers spent, unchanged Stage 2, Enforcing and zero failed units. Final boot_success 1, empty next entry, original kernel and custom.cfg.",
+     "note": "27.2. Two clean saved Fedora returns after Arch KDE -83. Stage 2 unchanged, trial markers spent. Final saved kernel and GRUB hashes unchanged, Enforcing, boot success 1, no pending entry. Guest initrd ID rebuild still pending at capture.",
      "matches_pin": false
     },
     "nvram": {
