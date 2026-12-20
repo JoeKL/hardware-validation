@@ -94,7 +94,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 
 ## Not working / partial
 
-- ⚠️ **j316s** GPU full clocks + GL/Vulkan: 27.2. Two GLES failures on the pre-fix driver. 712 cases unrun. Aurora faster in 102 of 104 timed comparisons. Both saved returns healthy. Retest with the fragment barrier on M1 Pro. (https://github.com/aurora-silicon/hardware-validation/issues/295)
+- ⚠️ **j316s** GPU full clocks + GL/Vulkan: 27.2. All 1500 PBO checks passed, 624 core outcomes matched and 101 additional Vulkan cases passed. Desktop X11 EGL failed initialization 22/22. 93 unrun. Saved return accelerated. (https://github.com/aurora-silicon/hardware-validation/issues/295)
 - ⚠️ **j316s** Speakers (speakerguardd v2): 27.2 saved Fedora. SGv2 0.75 active with sgv2.voicing.j316 as default and RawSpeakers internal. Ten fresh setup samples ended with automatic provisioning queued or running. Activation after login, startup under load and playback remain unverified. (https://github.com/aurora-silicon/speakerguardd/issues/415)
 - ⚠️ **j316s** Touch ID, built-in sensor (enrol + unlock + sudo): FW 27.2, SEP 1-40. Three identities restored at boot, matching usable and sensor attached after rtc1 deep. Three restored on saved 07adaadd88ab return. Normal packaged upgrade, finger unlock and sudo still pending. (https://github.com/aurora-silicon/hardware-validation/issues/291)
 - ⚠️ **j316s** Secure boot chain: signed Stage 2 + UEFI Secure Boot + signed UKI + lockdown (unsigned or tampered pieces refused): Stub 27.2. Saved Linux has three boot measurements. SecureBoot 0, SetupMode 1, lockdown none and module signature enforcement N. Strict enforcement remains open. (https://github.com/aurora-silicon/aurora-platform/issues/57)
