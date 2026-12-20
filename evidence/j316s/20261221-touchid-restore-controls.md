@@ -79,3 +79,29 @@ On each of the last three boots, the master, owner and user LOAD_CATACOMB calls 
 I removed the one-shot entry on return. The saved boot image, kernel, initramfs and both GRUB files matched the original bytes. SELinux was enforcing, boot success was set, and no trial marker or next entry remained.
 
 This resolves the reproduced restore failure for the tested package pair and b23 image. The saved default stayed on the original Aura. This one-shot did not test a permanent bootloader upgrade or the newer [update-aura guard](https://github.com/aurora-silicon/fedora-aurora/pull/911). No fingerprint was enrolled, deleted or presented.
+
+## Debian testing guests on 21 December
+
+These fresh roots booted on the same J316s with firmware 27.2, Linux 7.3.0-10-aurora, Aura dev-8785b07e4bf4 and U-Boot 5c0d5fe1a222. I compared each guest journal with the matching first-boot report and checked the production return after each boot.
+
+| Debian image | First boot | Second boot | Production returns |
+| --- | --- | --- | --- |
+| [KDE 50673156295](https://github.com/aurora-silicon/debian-aurora/actions/runs/50673156295) | 12.64 s | 10.10 s | 2/2 passed |
+| [GNOME 50673159439](https://github.com/aurora-silicon/debian-aurora/actions/runs/50673159439) | 24.61 s | 22.09 s | 2/2 passed |
+| [Minimal 50673162625](https://github.com/aurora-silicon/debian-aurora/actions/runs/50673162625) | 11.62 s | 10.12 s | 2/2 passed |
+
+All six boots logged a zero device count, no fingerprint enrolled and the older matching-unavailable error. These images predate the diagnostic change. They cannot establish its behavior on a fresh install or validate the [new Debian updater](https://github.com/aurora-silicon/debian-aurora/pull/277).
+
+## Linux 066102479ff6 enrolled control
+
+[Result on Linux #7096](https://github.com/aurora-silicon/linux/pull/7096#issuecomment-7895332272). On Fedora 45 with aurora-sep 1-40, I booted the [PR kernel](https://github.com/aurora-silicon/linux/actions/runs/50673224831) once with its J316s device tree. The saved Aura and U-Boot versions and kernel arguments stayed the same. I matched the running kernel notes to the built image and checked the image and SEP module hashes.
+
+| Boot | Linux | Identities restored / device count | Matching | Failed units |
+| --- | --- | --- | --- | --- |
+| Saved before | 07adaadd88ab | 3 / 3 | Usable | 0 |
+| Trial | 066102479ff6 | 3 / 3 | Usable | 0 |
+| Saved return | 07adaadd88ab | 3 / 3 | Usable | 0 |
+
+On all three boots, master, owner and user loads returned status 0. The sensor attached, device proof passed and the readiness service succeeded. Neither the empty-store diagnostic nor the matching-unavailable error appeared. The saved kernel, initramfs, menu and boot image matched the originals. The next entry was empty and SELinux was enforcing.
+
+The existing enrolment was left intact. The empty case still needs this kernel on a fresh root. This result covers automatic restoration. The normal packaged upgrade, a finger unlock and sudo still need confirmation.
