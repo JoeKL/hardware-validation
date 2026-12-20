@@ -2799,20 +2799,25 @@
     "boot-kbd-internal": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#boot-kbd-internal",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-saved-boot-keyboards.md",
      "issue": "https://github.com/aurora-silicon/hardware-validation/issues/164",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "U-Boot 2b7cca5bb0c8 booted cleanly and Linux registered spi2.0 keyboard+trackpad with 0 DART faults; menu keypresses remain hands-on on this headless unit.",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-saved-boot-keyboards.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Saved Fedora. Linux registered the SPI keyboard twice. Only input5 survived, with one matching journal path and an event node. U-Boot 5c0d5fe1a222 predates the spikbd stdin marker. Repeat on a build containing #140 and pair the marker with Linux registration on that boot.",
      "matches_pin": false
     },
     "boot-kbd-usb": {
      "state": "untested",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#boot-kbd-usb",
-     "date": "2026-12-16",
-     "note": "No USB keyboard tested in U-Boot or GRUB on J316s yet (needs hands-on USB keyboard at boot menu; u-boot#118 landed USB preboot preservation).",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-saved-boot-keyboards.md",
+     "issue": "https://github.com/aurora-silicon/hardware-validation/issues/164",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-saved-boot-keyboards.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Saved Fedora. No live wired USB keyboard and no usb_kbd mark. U-Boot 5c0d5fe1a222 predates the marker. Attach a wired keyboard before boot and collect same-boot U-Boot and Linux evidence directly and via a dock.",
      "matches_pin": false
     }
    }
