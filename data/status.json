@@ -2362,12 +2362,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#touchid-internal",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-beta78-gpu-sep.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md",
      "issue": "https://github.com/aurora-silicon/hardware-validation/issues/291",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-beta78-gpu-sep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md",
      "kernel": "9e644d8c8d06",
      "aura": "1.0.0b23",
-     "note": "Stub 27.2. Sensor attached on Fedora -78 trial but fingerprint restore did not run. Only failed unit was aurora-sep-ready. Older saved boot passes. Mirror absent before trial, update-aura -6 and aurora-sep 1-37. Needs fixed packages, b23 retest and physical match.",
+     "note": "27.2. b23 with installed aurora-sep 1-37 failed fingerprint restore. Minimal 1-40 on older Aura reported no enrollment and system ESP unmounted. Saved install restored enrolled prints. Needs b23 with upgraded packages and a finger match.",
      "matches_pin": false
     },
     "touchid-external": {
@@ -2548,11 +2548,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#reboot",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "Stub 27.2. Supervised plain reboot to saved Fedora 45 after linux#7122. Fresh boot, deadman acknowledged, success 1, next empty. No tether reset.",
+     "note": "27.2. Two distinct saved Fedora returns after Minimal -78 trials. Trial markers spent, unchanged Stage 2, Enforcing and zero failed units. Final boot_success 1, empty next entry, original kernel and custom.cfg.",
      "matches_pin": false
     },
     "nvram": {
