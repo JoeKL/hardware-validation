@@ -27,6 +27,7 @@
 | `j615` | M3 Air 15 | `arch-minimal` | `payload-arch-minimal-50648952638` (kernel -83) | none | ✅ **PASS** | PASS (11.0s) | PASS (9.4s) | 0 failed units |
 | `j316s` | M1 Pro | `nixos-gnome` | `payload-nixos-gnome-50648578450` | none | ✅ **PASS** | PASS (24.9s) | PASS (23.1s) | first NixOS hardware pass; image IDs kept (no install IDs), graphical + DM, 0 failed units |
 | `j615` | M3 Air 15 | `nixos-minimal` | `payload-nixos-minimal-50648572799` | none | ✅ **PASS** | PASS (9.8s) | PASS (9.8s) | text first boot, 0 failed units (an earlier run timed out because the harness waited for an install-ids marker this payload never writes; fixed in aurora-platform#131 e20420f) |
+| `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50652176328` (re-pinned, carries alarm-aurora#869) | none | ✅ **PASS** | PASS (11.3s) | PASS (8.8s) | lib-guard finished on both boots, 0 failed units |
 | `j473` | M2 mini | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ✅ **PASS** | PASS (31.5s) | PASS (15.1s) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing, 0 failed units |
 | `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50603483386` | **Unmodified** | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | 9.6s (`oobe_ready`) | `7.3.0-1-80-ARCH`, `oobe_mode=text`, Boot 1 0 failed; Boot 2 hit `aurora-lib-guard.service` SIGTERM |
 | `j473` | M2 mini | `arch-kde` | `payload-arch-kde-50592177203` | `#128` injected | ❌ FAIL (bug) | 20.2s (DM up) | 9.6s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
@@ -84,7 +85,7 @@ VM leg (QEMU TCG, 16K) on `payload-debian-kde-50618658100`: ✅ **PASS**. Boot 1
 ## Root Causes and Fixes
 
 1. `speakerguardd-v2-provision.service` before OOBE (K114s): owned by [speakerguardd#451](https://github.com/aurora-silicon/speakerguardd/pull/451), with distro PRs debian-aurora#252, fedora-aurora#975, alarm-aurora#868 and nixos-aurora#673.
-2. `aurora-lib-guard.service` SIGTERM: it is in `initrd.target.wants`, but with `DefaultDependencies=no` the target adds no `After=`, so `initrd-cleanup.service` isolates to switch-root while the guard still runs. Fix: [alarm-aurora#869](https://github.com/aurora-silicon/alarm-aurora/pull/869) (`Before=initrd.target initrd-cleanup.service`), verified on J473.
+2. `aurora-lib-guard.service` SIGTERM (FIXED and proven in the rebuilt ALARM and Omarchy payloads): it is in `initrd.target.wants`, but with `DefaultDependencies=no` the target adds no `After=`, so `initrd-cleanup.service` isolates to switch-root while the guard still runs. Fix: [alarm-aurora#869](https://github.com/aurora-silicon/alarm-aurora/pull/869) (`Before=initrd.target initrd-cleanup.service`), verified on J473.
 3. `aurora-stage2-commit.service` exit 32: on boot 1 `aurora-wifi-firmware` reused update-aura's transient `/run/.system-efi` mount and kept it busy. Fix: [aurora-installer#705](https://github.com/aurora-silicon/aurora-installer/pull/705) (never reuse that mount; use its own), verified on J615.
 Coverage gaps (M4/M5/A18 Pro until the J713 re-proof, Neo checks, M6, Fedora/NixOS post-#128 payloads) are tracked in [aurora-platform#133](https://github.com/aurora-silicon/aurora-platform/issues/133), which adoption receipts cite for their `known-gap` records.
 
