@@ -2547,11 +2547,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#reboot",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-omarchy-return.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-omarchy-return.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-kde-return.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-kde-return.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2. Six clean saved Fedora returns after Arch KDE, NixOS GNOME and Omarchy pairs. Stage 2 unchanged and trial markers spent. Final kernel and GRUB hashes unchanged, Enforcing, boot success 1, no failed units or pending entry.",
+     "note": "27.2. Eight clean saved Fedora returns across Arch KDE, NixOS GNOME, Omarchy and Fedora KDE. Trial markers spent. Stage 2, kernel and GRUB hashes unchanged. Enforcing, boot success 1, zero failed units and no pending entry.",
      "matches_pin": false
     },
     "nvram": {
