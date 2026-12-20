@@ -6394,11 +6394,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
-     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
-     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-5bf-paired.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-5bf-paired.md",
+     "kernel": "5bfad0dfa605894827e469b224fe379cecf05493",
      "aura": "1.0.0b23",
-     "note": "27.2. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on Fedora Mesa -12. The saved 07adaadd and Beta -78 kernels lack this fix. No packaged update tested.",
+     "note": "27.2. All 624 core outcomes matched, four extra Vulkan cases gained support. Aurora faster in 102 of 104 rows, 2.01977x geometric mean. Two compute.light losses. Both saved returns healthy.",
      "matches_pin": false
     },
     "speakers": {
