@@ -32,6 +32,7 @@
 | `j413` | M2 Air | `arch-kde` | `payload-arch-kde-50648933077` (kernel -83) | none | ✅ **PASS** | PASS (13.3s) | PASS (9.7s) | 0 failed units |
 | `j473` | M2 mini | `nixos-gnome` | `payload-nixos-gnome-50648578450` | none | ✅ **PASS** | PASS (23.4s) | PASS (22.1s) | 0 failed units |
 | `j316s` | M1 Pro | `fedora-kde` | `payload-fedora-kde-50645910319` | none | ✅ **PASS** | PASS (19.7s) | PASS (15.0s) | `7.3.0-78.fc45`, 0 failed units |
+| `j615` | M3 Air 15 | `omarchy-hyprland` | `payload-omarchy-hyprland-50652176328` (re-pinned) | none | ✅ **PASS** | PASS (10.3s) | PASS (9.3s) | 0 failed units |
 | `j473` | M2 mini | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ✅ **PASS** | PASS (31.5s) | PASS (15.1s) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing, 0 failed units |
 | `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50603483386` | **Unmodified** | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | 9.6s (`oobe_ready`) | `7.3.0-1-80-ARCH`, `oobe_mode=text`, Boot 1 0 failed; Boot 2 hit `aurora-lib-guard.service` SIGTERM |
 | `j473` | M2 mini | `arch-kde` | `payload-arch-kde-50592177203` | `#128` injected | ❌ FAIL (bug) | 20.2s (DM up) | 9.6s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
