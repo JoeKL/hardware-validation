@@ -22,6 +22,8 @@
 | `j413` | M2 Air | `arch-kde` | `payload-arch-kde-50602697593` | **Unmodified** | ❌ FAIL (bug) | 19.2s (DM up) | 9.7s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
 | `j473` | M2 mini | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ✅ **PASS** | PASS (24.0s) | PASS (11.4s) | `7.3.0-10-aurora`, `initrd 7.11s`, Plymouth seen (5), 0 failed units |
 | `j615` | M3 Air 15 | `arch-kde` | `payload-arch-kde-50648933077` (kernel -83, built with alarm-aurora#869) | none | ✅ **PASS** | PASS (11.7s) | PASS (9.4s) | `aurora-lib-guard` finished on both boots: #869 proven in a shipped payload |
+| `j316s` | M1 Pro | `arch-kde` | `payload-arch-kde-50648933077` (kernel -83, #869) | none | ✅ **PASS** | PASS (12.4s) | PASS (9.7s) | 0 failed units |
+| `j615` | M3 Air 15 | `arch-gnome` | `payload-arch-gnome-50648942996` (kernel -83, #869) | none | ✅ **PASS** | PASS (15.5s) | PASS (12.5s) | 0 failed units |
 | `j473` | M2 mini | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ✅ **PASS** | PASS (31.5s) | PASS (15.1s) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing, 0 failed units |
 | `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50603483386` | **Unmodified** | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | 9.6s (`oobe_ready`) | `7.3.0-1-80-ARCH`, `oobe_mode=text`, Boot 1 0 failed; Boot 2 hit `aurora-lib-guard.service` SIGTERM |
 | `j473` | M2 mini | `arch-kde` | `payload-arch-kde-50592177203` | `#128` injected | ❌ FAIL (bug) | 20.2s (DM up) | 9.6s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
