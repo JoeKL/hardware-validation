@@ -456,17 +456,16 @@ features:
       Touch ID driver tracked in https://github.com/aurora-silicon/linux/issues/4426.
     state: untested
   touchid-internal:
-    aura: dev-8785b07e4bf4
+    aura: 1.0.0b23
+    by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-saved-sep-ready.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-beta78-gpu-sep.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
-    kernel: 07adaadd88ab
-    note: 'Saved default: aurora-sep-ready PASS, master/owner/user LOAD_CATACOMB status
-      0, 3 enclave identities restored, fprintd lists 2 prints. The b23 failure (no
-      /boot/efi/aurora/sep-os-identity, LOAD_CATACOMB 0xffffffff) is fixed in update-aura
-      20261124-27 + aurora-sep 1-40 (fedora-aurora#911/#899/#885), available but not
-      yet installed here. Needs the b23 retest after the upgrade and a finger match
-      for unlock + sudo (hands).'
+    kernel: 9e644d8c8d06
+    note: Stub 27.2. Sensor attached on Fedora -78 trial but fingerprint restore did
+      not run. Only failed unit was aurora-sep-ready. Older saved boot passes. Mirror
+      absent before trial, update-aura -6 and aurora-sep 1-37. Needs fixed packages,
+      b23 retest and physical match.
     state: partial
   touchid-lid-disable:
     aura: 1.0.0b23
