@@ -518,11 +518,12 @@ features:
     note: 'iw phy0 wowlan show: WoWLAN enabled (wake up on magic packet).'
     state: working
   wifi:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: After deep sleep wld0 was associated at 5785 MHz, -72 dBm, 324 MBit/s. The
-      gateway ping succeeded without an interface binding. The separate linux#6738
-      trial verified a bound Wi-Fi ping.
+    aura: dev-8785b07e4bf4
+    by: RyanTheTide
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-wifi-after-qa.md
+    kernel: 07adaadd88ab
+    note: Saved Fedora after QA. Gateway ping bound to wld0 received 3/3 replies at
+      5.900 ms average. 5785 MHz, -70 dBm, 400 MBit/s TX link rate. No sleep on this
+      boot. See evidence for separate post-wake tests.
     state: working
