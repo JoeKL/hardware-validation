@@ -489,12 +489,14 @@ features:
     note: no USB4/TB PCIe device attached; needs a TB dock/NVMe enclosure (hands)
     state: untested
   video:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: avd stateless GStreamer v4l2slh264dec (74485abbe4fb), v4l2slh265dec (35535930f363),
-      and v4l2slvp9dec (5f1096584b02) all bit-exact vs sw.
+    aura: dev-8785b07e4bf4
+    by: RyanTheTide
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-ave-avd.md
+    kernel: 07adaadd88ab
+    note: Saved Fedora 45, firmware 27.2. AVD decoded 330 frames at 1080p across H.264,
+      HEVC Main and Main 10, and VP9. All four raw outputs matched FFmpeg software
+      decode by size and SHA-256.
     state: working
   video-enc:
     aura: dev-8785b07e4bf4
