@@ -2129,12 +2129,12 @@
     "boot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#boot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "One-shot F45 7.3.0-73 (rtb-1 b06c27f1b913) + aura 1.0.0b23 + U-Boot 2b7cca5bb0c8 boot (b4ed4e6c, Enforcing, apfs.ko roundtrip OK, 0 kernel faults; aurora-sep-ready failed on pre-b23 ESP without sep-os-identity -> fedora-aurora#911; saved return e73ac709 0 failed).",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Stub 27.2. Saved Fedora 45, U-Boot 5c0d5fe1a222, kernel and Stage 2 hashes unchanged, SELinux enforcing and zero failed units. Separate panel SPI probe error persists.",
      "matches_pin": false
     },
     "stub-272": {
@@ -2350,12 +2350,12 @@
     "input": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#input",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Apple SPI Keyboard, Trackpad, Force Click, and SMC power/lid registered under U-Boot 2b7cca5bb0c8 with 0 DART faults.",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Stub 27.2. Keyboard, trackpad and Force Click registered on bound SPI3 with one live event node each. SMC power/lid present, no DART fault. SPI4 panel probe failed. No physical key or pressure test.",
      "matches_pin": false
     },
     "touchid-internal": {
@@ -2547,12 +2547,12 @@
     "reboot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#reboot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "One-shot trial boot (b4ed4e6c) and saved return reboot (e73ac709, boot_success=1, Enforcing, 0 failed) clean.",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Stub 27.2. Supervised plain reboot to saved Fedora 45 after linux#7122. Fresh boot, deadman acknowledged, success 1, next empty. No tether reset.",
      "matches_pin": false
     },
     "nvram": {
