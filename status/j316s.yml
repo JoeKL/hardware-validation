@@ -462,15 +462,15 @@ features:
       Touch ID driver tracked in https://github.com/aurora-silicon/linux/issues/4426.
     state: untested
   touchid-internal:
-    aura: 1.0.0b23
+    aura: dev-8785b07e4bf4
     by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-minimal-return.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
-    kernel: 9e644d8c8d06
-    note: 27.2. b23 with installed aurora-sep 1-37 failed fingerprint restore. Minimal
-      1-40 on older Aura reported no enrollment and system ESP unmounted. Saved install
-      restored enrolled prints. Needs b23 with upgraded packages and a finger match.
+    kernel: 07adaadd88ab
+    note: Stub 27.2. Saved Fedora 45 restored enrolled fingerprints. The b23 trial
+      with SEP 1-37 failed restore. Empty guest profiles cannot prove migration. Still
+      need a packaged upgrade and finger checks for unlock and sudo.
     state: partial
   touchid-lid-disable:
     aura: 1.0.0b23
