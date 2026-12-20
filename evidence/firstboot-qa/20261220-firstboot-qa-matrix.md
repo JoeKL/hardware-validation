@@ -52,6 +52,8 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 | `j615` | M3 Air 15 | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (18.2s) | PASS (10.7s) | 0 failed units |
 | `j316s` | M1 Pro | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (23.0s) | PASS (10.0s) | 0 failed units |
 | `j473` | M2 mini | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (23.0s) | PASS (10.8s) | 0 failed units |
+| `j615` | M3 Air 15 | `debian-gnome` | `payload-debian-gnome-50618660187` (newest) | none | ✅ **PASS** | PASS (19.8s) | PASS (12.5s) | 0 failed units |
+| `j316s` | M1 Pro | `debian-minimal` | `payload-debian-minimal-50618662264` (newest) | none | ✅ **PASS** | PASS (17.2s) | PASS (9.9s) | 0 failed units |
 
 VM leg on `payload-debian-kde-50618658100`: inconclusive. The build host was at load 130-200, which pushed the TCG guest past the device timeout and then past the 420 s budget (no failure on the Macs); a rerun with a longer budget is pending.
 
