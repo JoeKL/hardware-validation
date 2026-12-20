@@ -2366,7 +2366,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "FW 27.2. Same Linux 5bfad0dfa605 and Aura 1.0.0b23 restored all three device identities after SEP 1-40 installed the mirror. Saved return passed. Still need the normal upgrade, finger unlock and sudo.",
+     "note": "FW 27.2. SEP 1-40 restored three identities on Aura b23 with Linux 5bfad0dfa605. The 066102479ff6 trial with saved Aura and the saved return also restored all three. Normal packaged upgrade, finger unlock and sudo remain open.",
      "matches_pin": false
     },
     "touchid-external": {
