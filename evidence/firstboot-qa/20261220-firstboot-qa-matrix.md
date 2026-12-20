@@ -49,6 +49,11 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 | `j316s` | M1 Pro | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none | ❌ FAIL (bug) | FAIL (14.7s) | FAIL (9.4s) | `aurora-lib-guard.service` on both boots |
 | `j615` | M3 Air 15 | `arch-kde` | `payload-arch-kde-50602697593` | none | ❌ FAIL (Boot 2 bug) | PASS (17.8s) | FAIL (9.4s) | `aurora-lib-guard.service` |
 | `j615` | M3 Air 15 | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none | ❌ FAIL (Boot 2 bug) | PASS (16.2s) | FAIL (9.4s) | `aurora-lib-guard.service` |
+| `j615` | M3 Air 15 | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (18.2s) | PASS (10.7s) | 0 failed units |
+| `j316s` | M1 Pro | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (23.0s) | PASS (10.0s) | 0 failed units |
+| `j473` | M2 mini | `debian-kde` | `payload-debian-kde-50618658100` (newest) | none | ✅ **PASS** | PASS (23.0s) | PASS (10.8s) | 0 failed units |
+
+VM leg on `payload-debian-kde-50618658100`: inconclusive. The build host was at load 130-200, which pushed the TCG guest past the device timeout and then past the 420 s budget (no failure on the Macs); a rerun with a longer budget is pending.
 
 ## Root Causes and Fixes
 
