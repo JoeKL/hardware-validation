@@ -21,6 +21,7 @@
 | `j413` | M2 Air | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ✅ **PASS** | PASS (19.8s) | PASS (9.6s) | `7.3.0-10-aurora`, `initrd 3.22s`, Plymouth seen (5), 0 failed units |
 | `j413` | M2 Air | `arch-kde` | `payload-arch-kde-50602697593` | **Unmodified** | ❌ FAIL (bug) | 19.2s (DM up) | 9.7s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
 | `j473` | M2 mini | `debian-kde` | `payload-debian-kde-50602324403` | **Unmodified** | ✅ **PASS** | PASS (24.0s) | PASS (11.4s) | `7.3.0-10-aurora`, `initrd 7.11s`, Plymouth seen (5), 0 failed units |
+| `j615` | M3 Air 15 | `arch-kde` | `payload-arch-kde-50648933077` (kernel -83, built with alarm-aurora#869) | none | ✅ **PASS** | PASS (11.7s) | PASS (9.4s) | `aurora-lib-guard` finished on both boots: #869 proven in a shipped payload |
 | `j473` | M2 mini | `fedora-kde` | `payload-fedora-kde-50554933888` | `#128` injected | ✅ **PASS** | PASS (31.5s) | PASS (15.1s) | `7.3.0-75.fc44.aurora.aarch64`, SELinux Enforcing, 0 failed units |
 | `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50603483386` | **Unmodified** | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | 9.6s (`oobe_ready`) | `7.3.0-1-80-ARCH`, `oobe_mode=text`, Boot 1 0 failed; Boot 2 hit `aurora-lib-guard.service` SIGTERM |
 | `j473` | M2 mini | `arch-kde` | `payload-arch-kde-50592177203` | `#128` injected | ❌ FAIL (bug) | 20.2s (DM up) | 9.6s (DM up) | `7.3.0-1-80-ARCH`; caught `aurora-lib-guard.service` SIGTERM at `switch_root` (Boot 1 & 2) |
@@ -65,6 +66,8 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 | `j473` | M2 mini | `fedora-minimal` | `payload-fedora-minimal-50642178723` (first post-#128 Fedora) | none | ✅ **PASS** | PASS (14.8s) | PASS (11.3s) | `7.3.0-78.fc45`, SELinux Enforcing, 0 failed units |
 | `j615` | M3 Air 15 | `fedora-gnome` | `payload-fedora-gnome-50642176075` | none | ✅ **PASS** | PASS (17.0s) | PASS (15.2s) | `7.3.0-78.fc45`, 0 failed units |
 | `j316s` | M1 Pro | `fedora-minimal` | `payload-fedora-minimal-50642178723` | none | ✅ **PASS** | PASS (12.8s) | PASS (10.6s) | `7.3.0-78.fc45`, 0 failed units |
+
+VM leg on `payload-fedora-kde-50645910319`: boot 1 148.6s and boot 2 115.2s graphical with 0 failed units, power cuts 2/2 recovered; flagged only because no splash animation was captured (the QEMU screen stayed one solid colour, while plymouthd ran). Open question: VM display quirk or a real splash issue; the lab-Mac rows pass.
 
 VM leg on `payload-nixos-kde-50570934054` (NixOS, no install IDs): ✅ **PASS** on the fixed harness (boot 1 68.0s, boot 2 64.0s, mid-firstboot power cut recovered; the FSID power cut does not apply to a payload whose first boot keeps the image IDs). The J713 21:07 emergency on this payload came from the QA harness formatting a new ESP serial (fixed in aurora-platform#131 via #135), not from the image.
 
