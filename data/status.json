@@ -2362,12 +2362,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#touchid-internal",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6",
      "issue": "https://github.com/aurora-silicon/hardware-validation/issues/291",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md",
-     "kernel": "07adaadd88ab",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6",
+     "kernel": "066102479ff6503f6c779d02cfe38666f50804d2",
      "aura": "dev-8785b07e4bf4",
-     "note": "FW 27.2. SEP 1-40 restored three identities on Aura b23 with Linux 5bfad0dfa605. The 066102479ff6 trial with saved Aura and the saved return also restored all three. Normal packaged upgrade, finger unlock and sudo remain open.",
+     "note": "FW 27.2, SEP 1-40. Three identities restored at boot, matching usable and sensor attached after rtc1 deep. Three restored on saved 07adaadd88ab return. Normal packaged upgrade, finger unlock and sudo still pending.",
      "matches_pin": false
     },
     "touchid-external": {
@@ -2537,11 +2537,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#deep-sleep",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377",
-     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377",
-     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
-     "aura": "1.0.0b23",
-     "note": "27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success 0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6",
+     "kernel": "066102479ff6503f6c779d02cfe38666f50804d2",
+     "aura": "dev-8785b07e4bf4",
+     "note": "FW 27.2. One 15 s rtc1 mem cycle with matched DTB. Same boot, deep entry and exit, boot object and success 0 to 1, fail 0. SEP matching usable on wake. Saved return clean.",
      "matches_pin": false
     },
     "reboot": {
