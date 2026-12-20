@@ -8,7 +8,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 
 | Board | Mac | Chip | GPU | Display | Validation |
 |---|---|---|---|---|---|
-| [`j316s`](j316s.md) | MacBook Pro 16" M1 Pro | [M1 Pro](../Chips.md#m1-pro) | [G13X](../GPUs.md#g13x) AGX2, 14/16 cores | 16.2" 3456x2234 120 Hz | [0/62 on pin (45 stale)](../Series/M1.md) |
+| [`j316s`](j316s.md) | MacBook Pro 16" M1 Pro | [M1 Pro](../Chips.md#m1-pro) | [G13X](../GPUs.md#g13x) AGX2, 14/16 cores | 16.2" 3456x2234 120 Hz | [0/62 on pin (46 stale)](../Series/M1.md) |
 | [`j313`](j313.md) | MacBook Air M1 | [M1](../Chips.md#m1) | [G13G](../GPUs.md#g13g) AGX2, 7/8 cores | 13.3" 2560x1600 60 Hz | [0/57 on pin (46 stale)](../Series/M1.md) |
 | [`j293`](j293.md) | MacBook Pro 13" M1 | [M1](../Chips.md#m1) | [G13G](../GPUs.md#g13g) AGX2, 7/8 cores | 13.3" 2560x1600 60 Hz | [0/58 on pin (13 stale)](../Series/M1.md) |
 | [`j314s`](j314s.md) | MacBook Pro 14" M1 Pro | [M1 Pro](../Chips.md#m1-pro) | [G13X](../GPUs.md#g13x) AGX2, 14/16 cores | 14.2" 3024x1964 120 Hz | [0/67 on pin (2 stale)](../Series/M1.md) |
@@ -20,7 +20,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [`j456`](j456.md) | iMac 24", 4× USB-C M1 | [M1](../Chips.md#m1) | [G13G](../GPUs.md#g13g) AGX2, 7/8 cores | 23.5" 4480x2520 60 Hz | [0/53 working](../Series/M1.md) |
 | [`j457`](j457.md) | iMac 24", 2× USB-C M1 | [M1](../Chips.md#m1) | [G13G](../GPUs.md#g13g) AGX2, 7/8 cores | 23.5" 4480x2520 60 Hz | [0/53 working](../Series/M1.md) |
 | [`j413`](j413.md) | MacBook Air 13" M2 | [M2](../Chips.md#m2) | [G14G](../GPUs.md#g14g) AGX2, 8/10 cores | 13.6" 2560x1664 60 Hz | [0/61 on pin (45 stale)](../Series/M2.md) |
-| [`j473`](j473.md) | Mac mini M2 | [M2](../Chips.md#m2) | [G14G](../GPUs.md#g14g) AGX2, 8/10 cores |  | [0/51 on pin (42 stale)](../Series/M2.md) |
+| [`j473`](j473.md) | Mac mini M2 | [M2](../Chips.md#m2) | [G14G](../GPUs.md#g14g) AGX2, 8/10 cores |  | [0/51 on pin (43 stale)](../Series/M2.md) |
 | [`j415`](j415.md) | MacBook Air 15" M2 | [M2](../Chips.md#m2) | [G14G](../GPUs.md#g14g) AGX2, 8/10 cores | 15.3" 2880x1864 60 Hz | [0/61 working](../Series/M2.md) |
 | [`j493`](j493.md) | MacBook Pro 13" M2 | [M2](../Chips.md#m2) | [G14G](../GPUs.md#g14g) AGX2, 8/10 cores | 13.3" 2560x1600 60 Hz | [0/60 working](../Series/M2.md) |
 | [`j414s`](j414s.md) | MacBook Pro 14" M2 Pro | [M2 Pro](../Chips.md#m2-pro) | [G14X](../GPUs.md#g14x) AGX2, 16/19 cores | 14.2" 3024x1964 120 Hz | [0/69 on pin (2 stale)](../Series/M2.md) |

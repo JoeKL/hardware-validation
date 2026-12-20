@@ -2116,14 +2116,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 45,
-    "partial": 5,
+    "working": 46,
+    "partial": 4,
     "broken": 1,
     "untested": 11,
     "na": 5,
     "applicable": 62,
     "working_on_pin": 0,
-    "stale_working": 45
+    "stale_working": 46
    },
    "features": {
     "boot": {
@@ -2240,15 +2240,14 @@
      "matches_pin": false
     },
     "gpu": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-beta78-gpu-sep.md",
-     "issue": "https://github.com/aurora-silicon/linux/issues/7122",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-beta78-gpu-sep.md",
-     "kernel": "9e644d8c8d06",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377",
+     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377",
+     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
      "aura": "1.0.0b23",
-     "note": "Stub 27.2. Fedora -78 + Mesa -12 overlay on legacy aurora. Initial GL/Vulkan readback worked. Second GL sweep stalled all 48 slots, fresh Vulkan failed ENODEV, GL reopened as softpipe. Saved default restored.",
+     "note": "27.2. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on Fedora Mesa -12. The saved 07adaadd and Beta -78 kernels lack this fix. No packaged update tested. Older aurora-sep 1-37 service failed separately on trial and recovered on saved boot.",
      "matches_pin": false
     },
     "speakers": {
@@ -2536,12 +2535,12 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377",
+     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377",
+     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
      "aura": "1.0.0b23",
-     "note": "1/1 rtc1 (apple-pmu-rtc) mem wake PASS (suspend_stats 2->3, 0 D3hot->D0 errors) with post-wake Wi-Fi, BT, and camera.",
+     "note": "27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success 0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.",
      "matches_pin": false
     },
     "reboot": {
@@ -6276,14 +6275,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 42,
-    "partial": 4,
+    "working": 43,
+    "partial": 3,
     "broken": 1,
     "untested": 4,
     "na": 1,
     "applicable": 51,
     "working_on_pin": 0,
-    "stale_working": 42
+    "stale_working": 43
    },
    "features": {
     "boot": {
@@ -6363,15 +6362,14 @@
      "matches_pin": false
     },
     "gpu": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#gpu",
      "date": "2026-12-21",
      "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
-     "issue": "https://github.com/aurora-silicon/linux/issues/7122",
      "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
      "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
      "aura": "1.0.0b23",
-     "note": "27.2. Saved legacy driver lost GPU access under sustained compute. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on Fedora Mesa -12. Fix still pending for the release.",
+     "note": "27.2. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on Fedora Mesa -12. The saved 07adaadd and Beta -78 kernels lack this fix. No packaged update tested.",
      "matches_pin": false
     },
     "speakers": {
