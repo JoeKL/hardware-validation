@@ -61,7 +61,6 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 
 VM leg (QEMU TCG, 16K) on `payload-debian-kde-50618658100`: ✅ **PASS**. Boot 1 281.6s, boot 2 66.1s, and both power cuts recovered (during CHANGING_FSID_V2: 461.1s; mid-firstboot: 190.0s). Two earlier attempts were inconclusive because build-host load (130-200) pushed the guest past the device timeout and the budget.
 
-Old note: VM leg on `payload-debian-kde-50618658100`: inconclusive. The build host was at load 130-200, which pushed the TCG guest past the device timeout and then past the 420 s budget (no failure on the Macs); a rerun with a longer budget is pending.
 
 ## Root Causes and Fixes
 
