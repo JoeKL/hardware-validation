@@ -148,6 +148,13 @@ features:
     note: '27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success
       0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.'
     state: working
+  desktop-smooth:
+    by: RyanTheTide
+    date: '2026-12-21'
+    note: 'Not measurable remotely: the internal panel is disconnected and no external
+      display is attached (all DRM connectors disconnected on saved 07adaadd88ab,
+      2026-12-21). Needs a lit display (hands).'
+    state: untested
   device-security:
     aura: 1.0.0b23
     date: '2026-12-18'
