@@ -45,12 +45,18 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 | `j473` | M2 mini | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none (newest Omarchy) | ❌ FAIL (Boot 2 bug) | PASS (16.1s) | FAIL (9.7s) | `aurora-lib-guard.service` SIGTERM, fixed by alarm-aurora#869 |
 | `j413` | M2 Air | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none | ❌ FAIL (Boot 2 bug) | PASS (15.5s) | FAIL (8.8s) | same `aurora-lib-guard.service` failure |
 | `j316s` | M1 Pro | `debian-kde` | `payload-debian-kde-50602324403` | none | ✅ **PASS** | PASS (22.9s) | PASS (9.8s) | `7.3.0-10-aurora`, 0 failed units |
+| `j316s` | M1 Pro | `arch-kde` | `payload-arch-kde-50602697593` | none | ❌ FAIL (bug) | FAIL (19.6s) | FAIL (9.7s) | `aurora-lib-guard.service` on both boots |
+| `j316s` | M1 Pro | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none | ❌ FAIL (bug) | FAIL (14.7s) | FAIL (9.4s) | `aurora-lib-guard.service` on both boots |
+| `j615` | M3 Air 15 | `arch-kde` | `payload-arch-kde-50602697593` | none | ❌ FAIL (Boot 2 bug) | PASS (17.8s) | FAIL (9.4s) | `aurora-lib-guard.service` |
+| `j615` | M3 Air 15 | `omarchy-hyprland` | `payload-omarchy-hyprland-50611240668` | none | ❌ FAIL (Boot 2 bug) | PASS (16.2s) | FAIL (9.4s) | `aurora-lib-guard.service` |
 
 ## Root Causes and Fixes
 
 1. `speakerguardd-v2-provision.service` before OOBE (K114s): owned by [speakerguardd#451](https://github.com/aurora-silicon/speakerguardd/pull/451), with distro PRs debian-aurora#252, fedora-aurora#975, alarm-aurora#868 and nixos-aurora#673.
 2. `aurora-lib-guard.service` SIGTERM: it is in `initrd.target.wants`, but with `DefaultDependencies=no` the target adds no `After=`, so `initrd-cleanup.service` isolates to switch-root while the guard still runs. Fix: [alarm-aurora#869](https://github.com/aurora-silicon/alarm-aurora/pull/869) (`Before=initrd.target initrd-cleanup.service`), verified on J473.
 3. `aurora-stage2-commit.service` exit 32: on boot 1 `aurora-wifi-firmware` reused update-aura's transient `/run/.system-efi` mount and kept it busy. Fix: [aurora-installer#705](https://github.com/aurora-silicon/aurora-installer/pull/705) (never reuse that mount; use its own), verified on J615.
+Coverage gaps (M4/M5/A18 Pro until the J713 re-proof, Neo checks, M6, Fedora/NixOS post-#128 payloads) are tracked in [aurora-platform#133](https://github.com/aurora-silicon/aurora-platform/issues/133), which adoption receipts cite for their `known-gap` records.
+
 4. J616s early reset: still open. J616s stays off one-shots until the safe one-shot is re-proven on J713, which is unreachable and needs a power cycle.
 
 ## Real Bugs Caught by First-Boot QA
