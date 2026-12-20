@@ -2243,11 +2243,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-cts-offscreen.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-cts-offscreen.md",
-     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
-     "aura": "1.0.0b23",
-     "note": "27.2. The fix trial passed 80/80 GL and Vulkan rows with readback on Mesa -12. Older aurora-sep 1-37 failed separately and recovered on return. Saved 07adaadd and Beta -78 lack the fix. Separate saved CTS tool check with Mesa 64e8a270 covered 840 cases, 734 pass, 105 unsupported and one warning. No packaged update tested.",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-5bf-baseline.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-5bf-baseline.md",
+     "kernel": "5bfad0dfa605894827e469b224fe379cecf05493",
+     "aura": "dev-8785b07e4bf4",
+     "note": "27.2. Legacy driver with Mesa 64e8a270 verified 104 timed metrics x3. All 840 CTS outcomes matched saved, no failed units. Saved Aura and matching trial DTB. Separate b23 Touch ID failure tracked in #291.",
      "matches_pin": false
     },
     "speakers": {
@@ -2366,7 +2366,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "Stub 27.2, SEP 1-37. Same 5bfad0dfa605 kernel and initramfs. Enrolment restored with saved Aura and U-Boot but refused with b23 and its U-Boot. Upgrade, finger unlock and sudo pending.",
+     "note": "Stub 27.2. Upgraded SEP 1-37 to 1-40. The packaged mirror now matches the explicit identity on the active ESP. Pending b23 retest, finger unlock and sudo.",
      "matches_pin": false
     },
     "touchid-external": {
