@@ -263,9 +263,9 @@ features:
     date: '2026-12-21'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md
     kernel: 07adaadd88ab
-    note: Stub 27.2. Keyboard, trackpad and Force Click registered on bound SPI3 with
-      one live event node each. SMC power/lid present, no DART fault. SPI4 panel probe
-      failed. No physical key or pressure test.
+    note: '27.2 saved Fedora. SPI3 keyboard, trackpad and Force Click registered.
+      SPI4 panel probe failed. Fedora #962 correctly left firmware-controlled click
+      settings unchanged. No physical key or pressure test.'
     state: working
   jpeg:
     aura: 1.0.0b23
