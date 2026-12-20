@@ -94,7 +94,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 
 ## Not working / partial
 
-- ⚠️ **j316s** Speakers (speakerguardd v2): speakerguardd-v2 active (silent check only; audible playback deferred for quiet time). (https://github.com/aurora-silicon/speakerguardd/issues/415)
+- ⚠️ **j316s** Speakers (speakerguardd v2): 27.2 saved Fedora. SGv2 0.75 active. WirePlumber selected sgv2.voicing.j316 (priority 1000). RawSpeakers stayed internal (priority 0). Silent metadata check only. Startup under load and playback remain unverified. (https://github.com/aurora-silicon/speakerguardd/issues/415)
 - ⚠️ **j316s** Touch ID, built-in sensor (enrol + unlock + sudo): Sensor online, fprintd enrolled, and lid-disable PASS, but LOAD_CATACOMB returned 0xffffffff (aurora-sep-ready failed) under aura 1.0.0b23 without /boot/efi/aurora/sep-os-identity on pre-b23 ESP (csr-slot-uuid vs apple_sep.os_uuid_hi/lo mismatch; intact on saved return; fixed by fedora-aurora#911/#899/#885). (https://github.com/aurora-silicon/fedora-aurora/pull/911)
 - ⚠️ **j316s** Secure boot chain: signed Stage 2 + UEFI Secure Boot + signed UKI + lockdown (unsigned or tampered pieces refused): 5 measurements in aurora,boot-security, lockdown [none]; enforcement rollout tracked in aurora-platform#57. (https://github.com/aurora-silicon/aurora-platform/issues/57)
 - ⚠️ **j316s** Remote boot attestation on saved Linux (monitor TPM, SEP keys, measured log and verified quote): /dev/sep-attest present with 5 measurements; M1 verifier policy tracked in aurora-platform#57. (https://github.com/aurora-silicon/aurora-platform/issues/57)
