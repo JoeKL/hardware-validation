@@ -2366,7 +2366,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "Stub 27.2. Saved Fedora 45 restored enrolled fingerprints. The b23 trial with SEP 1-37 failed restore. Empty guest profiles cannot prove migration. Still need a packaged upgrade and finger checks for unlock and sudo.",
+     "note": "Stub 27.2. Saved enrolment restored before and after b23 with 5bfad0dfa605. On trial the sensor attached but restore was refused on SEP 1-37. Still need the packaged upgrade, finger unlock and sudo.",
      "matches_pin": false
     },
     "touchid-external": {
