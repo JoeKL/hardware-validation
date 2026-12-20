@@ -2243,12 +2243,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-48a30421-gpu.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-private-cts.md",
      "issue": "https://github.com/aurora-silicon/hardware-validation/issues/295",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-48a30421-gpu.md",
-     "kernel": "48a304216538ff311a2cb7ccce77f8049003ade1",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-private-cts.md",
+     "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2. All 1500 PBO checks passed, 624 core outcomes matched and 101 additional Vulkan cases passed. Desktop X11 EGL failed initialization 22/22. 93 unrun. Saved return accelerated.",
+     "note": "27.2 saved Fedora, Mesa 64e8a270. Accelerated private X11 matched all 840 ordered outcomes, including 115 EGL. On the 48a30421 diagnostic, 1500 PBO checks passed but desktop EGL failed to initialize 22 times and left 93 cases unrun.",
      "matches_pin": false
     },
     "speakers": {
@@ -2260,7 +2260,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-speaker-startup.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2 saved Fedora. SGv2 0.75 active with sgv2.voicing.j316 as default and RawSpeakers internal. Ten fresh setup samples ended with automatic provisioning queued or running. Activation after login, startup under load and playback remain unverified.",
+     "note": "27.2 saved Fedora. Protected default on SGv2 0.75, filter host THP_enabled 1. Ten fresh samples ended during provisioning. Verified 0.88 offline. Activation after login, startup under load and playback remain open.",
      "matches_pin": false
     },
     "headphones": {
