@@ -497,12 +497,14 @@ features:
       and v4l2slvp9dec (5f1096584b02) all bit-exact vs sw.
     state: working
   video-enc:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-ave GStreamer v4l2h264enc (PSNR 50.77 dB) and v4l2h265enc (PSNR 58.75
-      dB) PASS.
+    aura: dev-8785b07e4bf4
+    by: RyanTheTide
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-ave-avd.md
+    kernel: 07adaadd88ab
+    note: Saved Fedora 45, firmware 27.2. Apple AVE encoded 300 frames at 1080p30.
+      H.264 Baseline, HEVC Main and Main 10 measured 47.61, 51.13 and 51.46 dB against
+      the source. No MCTF video node exposed.
     state: working
   vrr:
     by: RyanTheTide
