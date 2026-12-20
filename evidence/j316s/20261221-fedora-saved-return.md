@@ -27,3 +27,9 @@ At 10:19 AEDT the [Fedora 45 control center test](https://github.com/aurora-sili
 On J316s the driver reported `haptic_press=N`. Reading either click setting and requesting firm pressure or F13 each returned “Firmware controls clicks” with status 1. The click level, keycode and threshold remained unchanged. The helper left neither a saved level nor a module override. No SELinux denials were recorded. The original 51.1 aurora8 packages were restored and verified. The package test regenerated the initramfs twice, including once after restoration. J316s stayed on the same boot.
 
 This checks how the helper handles a firmware-controlled trackpad. It does not verify the panel UI, physical click response or a boot with the rebuilt initramfs.
+
+## Restored boot image
+
+At 10:42 AEDT a second read-only check verified the original 51.1 aurora8 control center and filesystem packages. The live driver still reported haptic_press=N. Neither the saved click level nor the module override existed. The rebuilt 7.3.0+ initramfs contained init and 1,919 modules for that release, including one hid-magicmouse module and no 90-aurora-trackpad.conf.
+
+The image SHA-256 was f998872ee56f14ac0505c0980f35ea4b367d61cad83360ad0503ef441bd97dac before and after the [graphics control](20261221-private-cts.md). The saved kernel, Stage 2 and GRUB configuration hashes matched their earlier values. These checks ran before any restart.
