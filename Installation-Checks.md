@@ -23,3 +23,22 @@ Moved off the per-board hardware feature tables on 2026-12-14 (previously tracke
 | `k114s` | ✅ | 2026-12-12 | `3d1b89eef820` | `dev-b93a92cf49ae` | [aurora-installer#399](https://github.com/aurora-silicon/aurora-installer/pull/399#issuecomment-7644502401) | 27.2 stub, saved boot. All 37 raw records matched this Mac's Hardware cache, including 0 iCCl. Separate ISP check against 26B8125 matched 10/10. |
 | `j316s` | ⬜ | 2026-12-13 | — | — | — | Pending saved-ESP FactoryData comparison ([aurora-installer#399](https://github.com/aurora-silicon/aurora-installer/pull/399)). |
 | `j700` | ⬜ | 2026-12-13 | — | — | — | Existing pre-#399 ESP lacked fallback archive on 2026-12-13 read-only check (`raw_archive=absent`, 0/28 local, 0/10 vendor vs 26B123); pending fresh [aurora-installer#399](https://github.com/aurora-silicon/aurora-installer/pull/399) ESP check. |
+
+## Automated First-Boot QA Matrix
+
+- **What it checks:** real distro payload kernel + initrd first-boot path (per-install root/boot/ESP ID changes via `aurora-initrd-root`, root grow, `aurora-firstboot`, Plymouth animation/messages, graphical DM or text OOBE readiness, Boot 2 idempotency, zero failed systemd units, read-only `speakerguardd` status, and VM power-cut recovery for `CHANGING_FSID_V2` and mid-firstboot).
+- **Tooling / CI:** [`tools/aurora-firstboot-qa`](https://github.com/aurora-silicon/aurora-platform/pull/131) (`aurora-platform#131`), payload CI hook ([`aurora-distributions#122`](https://github.com/aurora-silicon/aurora-distributions/pull/122)), and full sweep receipt [evidence/firstboot-qa/20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md).
+
+### Summary (2026-12-20 sweep)
+
+| Target | Profiles Passed | Profiles Flagging Real Bugs / Pending | Receipt |
+|---|---|---|---|
+| `qemu-aarch64` (16K VM) | `debian-kde` (2/2 power-cuts), `arch-kde` post-#128 (2/2 power-cuts), `omarchy-hyprland` post-#128 (Boot 1/2 + `CHANGING_FSID_V2`) | `fedora-kde` (TCG `dracut` >360s budget; 0 failed units), `nixos-kde` (pre-#128 `0.1.13` initrd emergency) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j316s` (M1 Pro) | `debian-minimal` post-#128 (17.3s / 10.0s) | — | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j413` (M2 Air) | `debian-kde` post-#128 (19.8s / 9.6s) | `arch-kde` post-#128 (`aurora-lib-guard.service` SIGTERM at `switch_root`) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j473` (M2 mini) | `debian-kde` post-#128 (24.0s / 11.4s), `fedora-kde` (31.5s / 15.1s), `omarchy-hyprland` post-#128 Boot 1 (16.1s) | `arch-kde` & `omarchy-hyprland` Boot 2 (`aurora-lib-guard.service` SIGTERM at `switch_root`) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j615` (M3 Air 15) | `debian-kde` post-#128 Boot 2 (10.5s) | `debian-kde` post-#128 Boot 1 (`aurora-stage2-commit.service` busy umount `/run/.system-efi`) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j616s` (M4 Pro 16) | `fedora-kde` (30.0s / 15.8s) | `debian-kde` post-#128 & `arch-kde` post-#128 (early reboot before initrd attach; `arch-kde` boots into initrd with stripped `rhgb` cmdline) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j713` (M4 Air) | `debian-kde` post-#128 (24.7s / 10.2s) | `nixos-kde` pre-#128 (`0.1.13` initrd hang) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `k114s` (M5 Pro) | Boot 1 & 2 reach DM (`fedora-kde` 28.2s/14.8s, `debian-kde` 19.2s/12.2s) | Both flag `speakerguardd-v2-provision.service` `status=2/INVALIDARGUMENT` before OOBE user creation | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
+| `j700` (MacBook Neo) | — | Skipped (unplugged at 12% battery during window) | [20261220-firstboot-qa-matrix.md](evidence/firstboot-qa/20261220-firstboot-qa-matrix.md) |
