@@ -43,3 +43,16 @@ The driver reported the sensor attached and `matching=usable` on all three boots
 I checked all seven captured boot menu copies. The original 52,089 bytes were identical throughout. Only the three staged copies had a 618-byte addition. The original file was restored byte for byte, with SHA-256 prefix `fb8d8d7874cf`. The saved entry remained selected. The final return had an empty next entry, no trial marker and enforcing SELinux. The diagnostics and service records on the two saved boots were identical apart from the boot ID. No finger was tested and no enrolment was changed.
 
 This reproduces the [earlier failure](20261221-beta78-gpu-sep.md#touch-id) on a different kernel. The trial changed both Linux and Aura. It did not exercise the upgraded SEP package or isolate which change caused the failure.
+
+## Same kernel with two boot payloads
+
+At 07:20 AEDT the GPU team repeated the trial with the saved Aura and U-Boot versions. The enrolled fingerprints restored. I compared the two trial records on the same installation. Both used Linux 5bfad0dfa605, aurora-sep 1-37, update-aura 20261124-6 and firmware 27.2. The kernel image, initramfs, J316s device tree and GRUB menu had matching SHA-256 prefixes of `998297aa1aee`, `f21074f03b67`, `9c2dfb1dda00` and `6eed71fa18d0`, respectively. The intervening saved boot restored the enrolment.
+
+| Aura | U-Boot SHA-256 prefix | Driver restore | Positive identity count and device proof | Failed units |
+| --- | --- | --- | --- | --- |
+| 1.0.0b23 | 5395809bf8028d0d | refused | no | 1 |
+| dev-8785b07e4bf4 | 34df061ce229c79a | restored | yes | 0 |
+
+Both trial boots had SELinux enforcing, an empty next entry and the original saved entry. Both reported the sensor attached and matching usable. The difference in restore occurred with identical Linux and initramfs images. Aura and U-Boot varied together, so these trials cannot distinguish their individual effects.
+
+On the saved host the driver reported an explicit identity source and the EFI partition lacked the identity mirror. The signed [Fedora 45 Testing packages](https://github.com/aurora-silicon/fedora-aurora/releases/tag/testing-f45-20261220.1) for aurora-sep 1-40 and its SELinux policy were checked offline. The upgrade starts the mirror service when the driver diagnostic is present. Testing the upgrade on this installation and verifying unlock and sudo still remain open. Neither trial changed the installed packages.
