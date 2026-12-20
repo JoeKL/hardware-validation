@@ -475,9 +475,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
     kernel: 07adaadd88ab
-    note: Stub 27.2. Saved enrolment restored before and after b23 with 5bfad0dfa605.
-      On trial the sensor attached but restore was refused on SEP 1-37. Still need
-      the packaged upgrade, finger unlock and sudo.
+    note: Stub 27.2, SEP 1-37. Same 5bfad0dfa605 kernel and initramfs. Enrolment restored
+      with saved Aura and U-Boot but refused with b23 and its U-Boot. Upgrade, finger
+      unlock and sudo pending.
     state: partial
   touchid-lid-disable:
     aura: 1.0.0b23
