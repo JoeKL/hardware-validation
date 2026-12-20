@@ -201,9 +201,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md
     issue: https://github.com/aurora-silicon/linux/issues/7143
     kernel: 5bfad0dfa605894827e469b224fe379cecf05493
-    note: 27.2. Saved -78 legacy passes the readback. One-shot Aurora on 5bfad0df
-      with Mesa 64e8a270 failed GLES rgba32f_clears, 127 other results matched. Remaining
-      CTS unrun. Saved return verified.
+    note: 27.2. Saved -78 legacy passes the readback. Aurora 5bfad0df with Mesa 64e8a270
+      failed GLES rgba32f_clears in the pair and rgba16f_clears in a separate 13-case
+      process. Both saved returns verified.
     state: partial
   hdcp:
     aura: dev-8785b07e4bf4
