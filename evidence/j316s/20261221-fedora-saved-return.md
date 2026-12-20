@@ -19,3 +19,11 @@ At 02:16:53 two sysfs snapshots matched each other and the boot journal. The App
 The broader journal check flagged nine lines, including AOP, DCP, EDAC and two SPI4 messages. The separate 39b110000.spi controller reported a missing bus clock and failed to probe with -2. It remained unbound. The [panel controller](https://github.com/aurora-silicon/linux/blob/07adaadd88ab/arch/arm64/boot/dts/apple/t600x-j314-j316-control.dtsi#L17-L25) is on SPI4. [Keyboard and trackpad transport](https://github.com/aurora-silicon/linux/blob/07adaadd88ab/arch/arm64/boot/dts/apple/t600x-j314-j316.dtsi#L544-L552) uses SPI3. The same separation was observed [on December 16](20261216-9259190d-272-deep-sleep-diag.md).
 
 At 02:19:43 the running kernel command line named the saved vmlinuz. The graphical target and GDM service were active with one GNOME Shell process. This confirms graphical startup on the headless host. No display was attached for frame pacing or cursor testing. Only the reboot path was exercised here. Power-off and watchdog behavior were outside this run.
+
+## Firmware-controlled trackpad
+
+At 10:19 AEDT the [Fedora 45 control center test](https://github.com/aurora-silicon/fedora-aurora/pull/962#issuecomment-7896656393) ran on the saved 7.3.0+ boot above. The test used [build 50686443500](https://github.com/aurora-silicon/fedora-aurora/actions/runs/50686443500) at e946930365b2. SELinux was enforcing. The installed control center and filesystem RPMs passed verification.
+
+On J316s the driver reported `haptic_press=N`. Reading either click setting and requesting firm pressure or F13 each returned “Firmware controls clicks” with status 1. The click level, keycode and threshold remained unchanged. The helper left neither a saved level nor a module override. No SELinux denials were recorded. The original 51.1 aurora8 packages were restored and verified. The package test regenerated the initramfs twice, including once after restoration. J316s stayed on the same boot.
+
+This checks how the helper handles a firmware-controlled trackpad. It does not verify the panel UI, physical click response or a boot with the rebuilt initramfs.
