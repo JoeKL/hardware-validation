@@ -1,10 +1,10 @@
 # M1 Pro Touch ID with and without existing fingerprints
 
-**Partial on the saved installation.** At 07:04 AEDT on 21 December 2026 the headless 16-inch MacBook Pro (J316s) reported that it restored enrolled fingerprints. This was a read-only status check. Unlock and sudo still need an enrolled finger. [Issue 291](https://github.com/aurora-silicon/hardware-validation/issues/291) also needs a normal package upgrade through Aura b23.
+**Enrolled restore passed on the b23 retest.** The same b23 boot image that refused the enrolled state on SEP 1-37 restored it on 1-40 with a verified EFI partition mirror. The saved boot also restored it after the trial. This headless M1 Pro still needs a finger for unlock and sudo. [Issue 291](https://github.com/aurora-silicon/hardware-validation/issues/291) also covers the normal update-aura upgrade path.
 
 ## Saved Fedora 45
 
-System and OS firmware were both 27.2. Linux 7.3.0+ [07adaadd88ab](https://github.com/aurora-silicon/linux/commit/07adaadd88abfb8a267ce1dbe38487df10395319) ran with Aura dev-8785b07e4bf4, U-Boot 2026.07-g5c0d5fe1a222, aurora-sep 1-37 and update-aura 20261124-6.
+A read-only check at 07:04 AEDT on 21 December 2026 found system and OS firmware both at 27.2. Linux 7.3.0+ [07adaadd88ab](https://github.com/aurora-silicon/linux/commit/07adaadd88abfb8a267ce1dbe38487df10395319) ran with Aura dev-8785b07e4bf4, U-Boot 2026.07-g5c0d5fe1a222, aurora-sep 1-37 and update-aura 20261124-6.
 
 | Read-only observation | Result |
 | --- | --- |
@@ -62,3 +62,20 @@ On the saved host the driver reported an explicit identity source and the EFI pa
 At 07:51 AEDT, after returning to the saved system, I upgraded only aurora-sep and aurora-sep-selinux from 1-37 to 1-40. The GPU run had already ended with enrolled restore working, no failed units and an unchanged saved menu. The RPM test transaction succeeded. I checked all 51 distinct paths from the old and new packages against the installed triggers. None matched the update-aura or GRUB EFI triggers. Both RPM signatures verified on the Mac. The packages came from [Fedora 45 Testing 20261220.1](https://github.com/aurora-silicon/fedora-aurora/releases/tag/testing-f45-20261220.1).
 
 The driver reported an explicit identity before and after the upgrade. The mirror was absent before the transaction. The packaged mirror service exited successfully, and the new file on the mounted ESP matched the expected identity by SHA-256. I verified that the partition matched the device tree. No identity values were logged. The installed update-aura stayed at 20261124-6. The saved kernel, initramfs, boot image, GRUB configuration and custom menu all matched their pre-upgrade hashes. No reboot or finger test took place during this step.
+
+## Matched b23 retest and saved return
+
+At 07:55 AEDT I repeated the original b23 one-shot. I verified the exact boot image (`babb8bc6d537`), kernel, initramfs, tree and all seven boot menu captures against the failed run. All matched. The installed SEP pair was now 1-40. The hash of the new EFI mirror matched the explicit kernel identity before the trial, on b23 and after returning to the saved boot.
+
+| Fedora 45 boot, firmware 27.2 | SEP packages | Restore | Device proof | Failed units |
+| --- | --- | --- | --- | --- |
+| 07:13 Linux 5bfad0dfa605, Aura 1.0.0b23 | 1-37 | refused | absent | 1 |
+| Saved Linux 07adaadd88ab, Aura dev-8785b07e4bf4 before reboot | 1-40 | restored | passed | 0 |
+| 07:55 Linux 5bfad0dfa605, Aura 1.0.0b23 | 1-40 | restored | passed | 0 |
+| 07:56 saved Linux 07adaadd88ab, Aura dev-8785b07e4bf4 | 1-40 | restored | passed | 0 |
+
+On each of the last three boots, the master, owner and user LOAD_CATACOMB calls all returned status 0. The kernel reported three restored identities and a device count of three on each boot. The initial check had expected two based on an earlier count of enrolled fingers. The table compares the same driver counters across boots. It makes no claim about the number of distinct fingers. On b23 the xARM counters showed 11 requests and zero refusals. The sensor attached, matching was usable and aurora-sep-ready succeeded. FEX and Docker remained active.
+
+I removed the one-shot entry on return. The saved boot image, kernel, initramfs and both GRUB files matched the original bytes. SELinux was enforcing, boot success was set, and no trial marker or next entry remained.
+
+This resolves the reproduced restore failure for the tested package pair and b23 image. The saved default stayed on the original Aura. This one-shot did not test a permanent bootloader upgrade or the newer [update-aura guard](https://github.com/aurora-silicon/fedora-aurora/pull/911). No fingerprint was enrolled, deleted or presented.
