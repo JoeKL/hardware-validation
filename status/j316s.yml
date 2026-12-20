@@ -141,12 +141,14 @@ features:
       PASS.
     state: working
   deep-sleep:
-    aura: 1.0.0b23
+    aura: dev-8785b07e4bf4
+    by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377
-    kernel: 59645a82396a8f81a701e40ae0c984e0f50ce4e9
-    note: '27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success
-      0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6
+    kernel: 066102479ff6503f6c779d02cfe38666f50804d2
+    note: FW 27.2. One 15 s rtc1 mem cycle with matched DTB. Same boot, deep entry
+      and exit, boot object and success 0 to 1, fail 0. SEP matching usable on wake.
+      Saved return clean.
     state: working
   desktop-smooth:
     by: RyanTheTide
