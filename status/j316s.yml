@@ -404,13 +404,15 @@ features:
     note: apple-pmu-rtc (rtc1) and 14 hwmon devices active.
     state: working
   speakers:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
+    aura: dev-8785b07e4bf4
+    by: RyanTheTide
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-default-route.md
     issue: https://github.com/aurora-silicon/speakerguardd/issues/415
-    kernel: b06c27f1b913
-    note: speakerguardd-v2 active (silent check only; audible playback deferred for
-      quiet time).
+    kernel: 07adaadd88ab
+    note: 27.2 saved Fedora. SGv2 0.75 active. WirePlumber selected sgv2.voicing.j316
+      (priority 1000). RawSpeakers stayed internal (priority 0). Silent metadata check
+      only. Startup under load and playback remain unverified.
     state: partial
   stub-272:
     aura: 1.0.0b23
