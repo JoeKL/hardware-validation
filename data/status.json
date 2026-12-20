@@ -2355,7 +2355,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2 saved Fedora. SPI3 keyboard, trackpad and Force Click registered. SPI4 panel probe failed. Fedora #962 correctly left firmware-controlled click settings unchanged. No physical key or pressure test.",
+     "note": "27.2 saved Fedora. SPI3 keyboard, trackpad and Force Click registered. SPI4 panel probe failed. Fedora #962 correctly left firmware-controlled click settings unchanged. Rebuilt image includes hid-magicmouse without an override. No physical key or pressure test.",
      "matches_pin": false
     },
     "touchid-internal": {
