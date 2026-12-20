@@ -5574,14 +5574,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 45,
-    "partial": 10,
+    "working": 44,
+    "partial": 11,
     "broken": 0,
     "untested": 6,
     "na": 0,
     "applicable": 61,
     "working_on_pin": 0,
-    "stale_working": 45
+    "stale_working": 44
    },
    "features": {
     "boot": {
@@ -5665,14 +5665,15 @@
      "matches_pin": false
     },
     "gpu": {
-     "state": "working",
+     "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-hidden-cts.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-hidden-cts.md",
-     "kernel": "9e644d8c8d067413fb42a91ca4613e436794a53e",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7143",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-5bf-paired.md",
+     "kernel": "5bfad0dfa605894827e469b224fe379cecf05493",
      "aura": "1.0.0b23",
-     "note": "27.2. Saved Fedora -78 with Mesa 64e8a270 overlay verified GL and Vulkan readback. All 840 CTS outcomes matched J316s, 734 pass, 105 unsupported, one warning. Deep queues and clocks outside this check. Sleep receipt covers earlier b06c27f1.",
+     "note": "27.2. Saved -78 legacy passes the readback. One-shot Aurora on 5bfad0df with Mesa 64e8a270 failed GLES rgba32f_clears, 127 other results matched. Remaining CTS unrun. Saved return verified.",
      "matches_pin": false
     },
     "speakers": {
