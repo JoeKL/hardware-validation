@@ -18326,9 +18326,9 @@
    ],
    "counts": {
     "working": 8,
-    "partial": 0,
+    "partial": 1,
     "broken": 0,
-    "untested": 62,
+    "untested": 61,
     "na": 0,
     "applicable": 70,
     "working_on_pin": 0,
@@ -18355,6 +18355,18 @@
      "kernel": "5c54ae5ad223",
      "aura": "1.0.0b20",
      "note": "eDP-1 2880x1864@60; brightnessctl 55/250/500 readback and DPMS off/on via niri worked; SMC total power follows brightness (0.676 W off to 9.63 W at 500/500).",
+     "matches_pin": false
+    },
+    "camera": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#camera",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261220-camera-pr7008-pr7056.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7057",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261220-camera-pr7008-pr7056.md",
+     "kernel": "38465f177e24",
+     "aura": "1.0.0b23",
+     "note": "Works on J815 starting with linux PR #7008 (meta_exposure + fps60: 60.14 fps, live gain/exposure) and PR #7056 (clean IMX958 16:9/4:3 crops + 1280x960 preset9). Marked partial until merged and H17 AlgoCtrl crash under slow-consumer buffer starvation (#7057) is addressed; aurora-camera-denoise masked (no H17 ANE model yet).",
      "matches_pin": false
     },
     "wifi": {
@@ -18509,14 +18521,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 39,
-    "partial": 11,
+    "working": 40,
+    "partial": 13,
     "broken": 0,
-    "untested": 26,
+    "untested": 23,
     "na": 0,
     "applicable": 76,
     "working_on_pin": 0,
-    "stale_working": 39
+    "stale_working": 40
    },
    "features": {
     "boot": {
@@ -18599,13 +18611,13 @@
     "ext-display": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#ext-display",
-     "date": "2026-12-06",
-     "evidence": "https://github.com/wyr1028/j704-m5-linux-report/blob/945c80b/evidence/display-20261206/README.txt",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/4774",
-     "url": "https://github.com/wyr1028/j704-m5-linux-report/blob/945c80b/evidence/display-20261206/README.txt",
-     "kernel": "1675a62307d2a1033e06be35d8b2a97b06600701",
-     "aura": "1.0.0b19",
-     "note": "USB-C to DisplayPort drives an HKC IG27Q at 2560x1440 120/144 Hz, but window dragging is visibly choppy. At 120 Hz the drag capture's submission interval was median 16.352 ms, P95 33.675 ms; callback timing is not an independent physical scanout measurement. KWin uses the M5 GPU. Native HDMI and multiple external displays remain untested.",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "kernel": "87d21ba70286a32ecef3ab0d64bebcfa9a997ac1",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Native HDMI 1920x1080 at 144 Hz, hardware cursor and smooth Hyprland dragging. Prior USB-C DP/KWin stutter remains open.",
      "matches_pin": false
     },
     "hdmi-out": {
@@ -18684,6 +18696,17 @@
      "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
      "aura": "1.0.0b23",
      "note": "speakerguardd-v2 1.0.0alpha.2-36 + aurora-audio 4.1.aurora2-32 (sgv2.voicing.j704) 440 Hz playback passed with Speaker protection granted/withdrawn",
+     "matches_pin": false
+    },
+    "headphones": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#headphones",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "kernel": "87d21ba70286a32ecef3ab0d64bebcfa9a997ac1",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. PipeWire auto-switch and 3.5 mm playback passed.",
      "matches_pin": false
     },
     "mics": {
@@ -18805,6 +18828,28 @@
      "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
      "aura": "1.0.0b23",
      "note": "AC online, 19 cycles, ~99.7% capacity, charge_control_end_threshold=80 enforced",
+     "matches_pin": false
+    },
+    "magsafe": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#magsafe",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "kernel": "87d21ba70286a32ecef3ab0d64bebcfa9a997ac1",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Charging and amber LED passed. Green LED untested.",
+     "matches_pin": false
+    },
+    "usb-pd": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#usb-pd",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261220-o1vega-87d21ba7.md",
+     "kernel": "87d21ba70286a32ecef3ab0d64bebcfa9a997ac1",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Direct charging on all 3 ports. HP TB3 dock passthrough failed. Fast charge and power to devices untested.",
      "matches_pin": false
     },
     "power-profiles": {
