@@ -45,9 +45,9 @@ features:
     date: '2026-12-21'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md
     kernel: 07adaadd88ab
-    note: Stub 27.2. Saved Fedora 45, U-Boot 5c0d5fe1a222, kernel and Stage 2 hashes
-      unchanged, SELinux enforcing and zero failed units. Separate panel SPI probe
-      error persists.
+    note: Stub 27.2. Saved Fedora 45 reached graphical.target, GDM and GNOME Shell
+      on U-Boot 5c0d5fe1a222. SELinux enforcing, zero failed, kernel and Stage 2 hashes
+      unchanged. Separate panel SPI probe error persists.
     state: working
   boot-attestation:
     aura: 1.0.0b23
