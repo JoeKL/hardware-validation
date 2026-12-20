@@ -445,7 +445,7 @@ features:
     aura: dev-8785b07e4bf4
     date: '2026-12-21'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-saved-sep-ready.md
-    issue: https://github.com/aurora-silicon/fedora-aurora/pull/911
+    issue: https://github.com/aurora-silicon/hardware-validation/issues/291
     kernel: 07adaadd88ab
     note: 'Saved default: aurora-sep-ready PASS, master/owner/user LOAD_CATACOMB status
       0, 3 enclave identities restored, fprintd lists 2 prints. The b23 failure (no
