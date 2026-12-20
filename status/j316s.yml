@@ -199,12 +199,13 @@ features:
   gpu:
     aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889973377
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-cts-offscreen.md
     kernel: 59645a82396a8f81a701e40ae0c984e0f50ce4e9
-    note: '27.2. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware
-      readback on Fedora Mesa -12. The saved 07adaadd and Beta -78 kernels lack this
-      fix. No packaged update tested. Older aurora-sep 1-37 service failed separately
-      on trial and recovered on saved boot.'
+    note: 27.2. The fix trial passed 80/80 GL and Vulkan rows with readback on Mesa
+      -12. Older aurora-sep 1-37 failed separately and recovered on return. Saved
+      07adaadd and Beta -78 lack the fix. Separate saved CTS tool check with Mesa
+      64e8a270 covered 840 cases, 734 pass, 105 unsupported and one warning. No packaged
+      update tested.
     state: working
   hdcp:
     aura: dev-b93a92cf49ae
