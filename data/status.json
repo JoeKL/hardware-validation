@@ -2819,6 +2819,13 @@
      "aura": "dev-8785b07e4bf4",
      "note": "Saved Fedora. No live wired USB keyboard and no usb_kbd mark. U-Boot 5c0d5fe1a222 predates the marker. Attach a wired keyboard before boot and collect same-boot U-Boot and Linux evidence directly and via a dock.",
      "matches_pin": false
+    },
+    "desktop-smooth": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#desktop-smooth",
+     "date": "2026-12-21",
+     "note": "Not measurable remotely: the internal panel is disconnected and no external display is attached (all DRM connectors disconnected on saved 07adaadd88ab, 2026-12-21). Needs a lit display (hands).",
+     "matches_pin": false
     }
    }
   },
@@ -5796,6 +5803,13 @@
      "note": "/dev/sep-bio* present and fprintd enumerates /net/reactivated/Fprint/Device/0 on 735485e60c8c; physical finger match pending (hands). 12-15 BOARD-SYNC: fprintd Device/0 present on 07adaadd; a finger verify needs hands.",
      "matches_pin": false
     },
+    "touchid-external": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#touchid-external",
+     "date": "2026-12-21",
+     "note": "No Magic Keyboard with Touch ID tested on J413 (needs hands: pair one and enrol a finger). External Touch ID is tracked in linux#4426; J473 row is broken (fedora-aurora#828).",
+     "matches_pin": false
+    },
     "touchid-lid-disable": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#touchid-lid-disable",
@@ -6000,13 +6014,13 @@
     "ane": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#ane",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-ane-4532-ab.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-ane-4532-pcore.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/4532",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-ane-4532-ab.md",
-     "kernel": "7.3.0+ (07adaadd88ab saved)",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-ane-4532-pcore.md",
+     "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "ANE works until deep sleep: 0-ulp add/mul/relu on saved 07adaadd. 12-18 provoking A/B (ANE wake before each deep, then s2idle): ane_base fails to reach 0xf (0x30f) on saved 07adaadd and on #6383 (10 ms budget), each 1 run, ~95 s after a deep burst, ANE parked; #6383 logged no slow ramp. Open in linux#4532.",
+     "note": "ANE works until the first deep sleep (fresh boot 60/60 ane_base power-ons <=63 us). After one deep sleep, with no ANE use needed, ane_base takes 0.1-10 ms whenever every P core is in CPU PD and quarantines the ANE past 5 ms (27th wake). It stays fast with a P core awake or P-core CPU PD off. Clearing the P cluster UP_DONE latch at wake did not fix it (one-shot 2026-12-21). Cause open in linux#4532.",
      "matches_pin": false
     },
     "video": {
@@ -6073,6 +6087,13 @@
      "kernel": "b06c27f1b913",
      "aura": "1.0.0b23",
      "note": "Both dwc3-apple controllers (382280000.usb, 502280000.usb) bound; lsusb enumerated.",
+     "matches_pin": false
+    },
+    "tb-p2p": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#tb-p2p",
+     "date": "2026-12-21",
+     "note": "No direct Thunderbolt/USB4 peer cabled to J413: the live J713 <-> J413 tether is USB only (no XDomain, checked 2026-12-17). Needs hands: a TB4/USB4 cable from J413 to a peer Mac (J473 or J616s run thunderbolt-net today).",
      "matches_pin": false
     },
     "usb4-pcie": {
@@ -6212,6 +6233,13 @@
      "kernel": "735485e60c8c",
      "aura": "dev-048369eb64c8",
      "note": "27.2 stub. U-Boot #105 Stage 2 one-shot confirmed mtpkbd ready, Linux adopted 4 retained MTP buffers and restored cleanly. Physical arrow keys in GRUB still pending hands-on verification. 12-15 BOARD-SYNC: Not re-rowed on 07adaadd yet; open issue above still applies. Hands-free re-row is with MAC-J413.",
+     "matches_pin": false
+    },
+    "boot-kbd-usb": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j413.md#boot-kbd-usb",
+     "date": "2026-12-21",
+     "note": "No USB keyboard attached to J413 (only the USB tether to J713). Needs a hands-on USB keyboard at the boot menu; see u-boot#118.",
      "matches_pin": false
     }
    }
@@ -6376,13 +6404,13 @@
     "speakers": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#speakers",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/20261218-sgv2-saved.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-speakers-425-offline.md",
      "issue": "https://github.com/aurora-silicon/speakerguardd/issues/425",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/20261218-sgv2-saved.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-speakers-425-offline.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2, saved SGV2 0.75. Speaker device error, grant released after 185 ms, heartbeat age 195 ms, PCM closed. 0 s audible. J616s neighbour stream started but its mic was muted. No acoustic credit.",
+     "note": "27.2, saved SGV2 0.75. The 12-18 release after 185 ms followed a speaker PCM open failure (ENODEV) while the greeter held the display, as in #425. speakerguardd#436 (merged 12-20, not in 0.75) withholds grants on sink errors. Seat0 now belongs to the active user with PCM access. Acoustic row pending a sound window.",
      "matches_pin": false
     },
     "headphones": {
@@ -6444,13 +6472,13 @@
     "touchid-external": {
      "state": "broken",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#touchid-external",
-     "date": "2026-12-16",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/issues/828#issuecomment-7739900244",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-touchid-external-setprotocol.md",
      "issue": "https://github.com/aurora-silicon/fedora-aurora/issues/828",
      "url": "https://github.com/aurora-silicon/fedora-aurora/issues/828",
-     "kernel": "43398ada4fb7f70f42f52c03cc6c4622f8c75225",
+     "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "J473, stub 27.2, Magic Keyboard 004C:029F over stock BlueZ UHID on linux#6313. SEP bound. Input and Bluetooth capabilities appeared, then identification failed before pairing. No bio node. Automatic pairing off. USB, typing, HIDP and fingerprint operation untested here. Earlier HIDP result was on 7ac46b3b only. See linux#4426.",
+     "note": "J473, stub 27.2, saved kernel (no keyboard Touch ID driver; linux#6313 still draft). Cause of the 12-16 identification failure on #6313: stock BlueZ UHID never selected Report protocol. With bluez 5.88-1.aurora2 (fedora-aurora#836) the keyboard 004C:029F accepts SET_PROTOCOL(Report) in 46 ms on reconnect, input kept. Identification on a #6313 kernel with this BlueZ still to run (no finger needed).",
      "matches_pin": false
     },
     "sep": {
@@ -6819,6 +6847,13 @@
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
      "note": "27.2 stub, saved default. No usb_kbd mark. The separate U-Boot 118 hub check provides no paired keyboard registration or GRUB navigation result.",
+     "matches_pin": false
+    },
+    "desktop-smooth": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#desktop-smooth",
+     "date": "2026-12-21",
+     "note": "Not measurable remotely on 2026-12-21: HDMI-A-1, DP-1 and DP-2 all disconnected on the saved 7.3.0+ boot (DCP HPD 0 since boot), so no lit output for desktop-smooth v2. Needs the external monitor powered and connected (hands); then run v2 control + pointer.",
      "matches_pin": false
     }
    }
@@ -12621,13 +12656,13 @@
     "wake-on-lan": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#wake-on-lan",
-     "date": "2026-12-15",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261215-edge-07adaadd-bsync-sweep.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/6376",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261215-edge-07adaadd-bsync-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "Saved default 07adaadd88ab: WoWLAN magic packet wakes s2idle in 0.45 s (44 s before the 90 s RTC backstop), but not deep sleep, which is the default mem_sleep: brcmfmac logs 'WoWLAN wakes only from suspend-to-idle here' because the T6041 DT lacks apple,wowl-deep-hot-resume (linux#6376).",
+     "note": "Saved default 07adaadd88ab: WoWLAN magic packet wakes s2idle in 0.45 s (12-15), not deep sleep (the default mem_sleep; DT lacks apple,wowl-deep-hot-resume). Fix linux#6719 is a draft at a1fc8764 with no hardware row; earlier heads cold-reset at the deep wake with WoWLAN armed. Needs an exact-head J616s one-shot row.",
      "matches_pin": false
     },
     "sensors-aop": {
@@ -12729,16 +12764,23 @@
      "note": "Firmware 27.2, one-shot U-Boot #141 at 461a9369ff78 (merged 1f43cd77e1c9), boot 74c2a447. Bootstage recorded mtpkbd ready before main_loop and efi_install_fdt. Linux retained live MTP DART bypass, adopted 3 retained buffers at 1.678 s, and registered Apple MTP keyboard (input5) at 1.846 s with 0 faults. Initialization inferred without a keypress on this trial (Limine keys separately confirmed 2026-12-17). Saved boot 05465f90 restored. Signed packaged U-Boot verification pending.",
      "matches_pin": false
     },
+    "boot-kbd-usb": {
+     "state": "untested",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#boot-kbd-usb",
+     "date": "2026-12-21",
+     "note": "No USB keyboard tested in U-Boot or GRUB on J616s yet (needs a hands-on USB keyboard at the boot menu; unattended reboots of M4-class Macs are on hold). See u-boot#118 and u-boot#126.",
+     "matches_pin": false
+    },
     "desktop-smooth": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#desktop-smooth",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261218-desktop-smooth.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md",
      "issue": "https://github.com/aurora-silicon/linux/pull/5668",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261218-desktop-smooth.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "Stub 27.2, internal 120 Hz GNOME 51.1: animation 120.0 Hz (0 >1.5p), pointer 119.93 Hz (1 >1.5p), overview 120 Hz steady; 0 DRM cursor planes (SW cursor fallback). Native KDE and HW cursor plane pending.",
+     "note": "Stub 27.2, internal 120 Hz GNOME 51.1: animation 120.0 Hz, pointer 119.93 Hz, overview 120 Hz steady (12-18). 21 Dec: still 0 DRM cursor planes (3 primary + 3 overlay) on saved 07adaadd88ab; linux#5668 (901786b9) and #6801 (befc14ec) are not in it, so the HW cursor row waits on the fleet promotion. Native KDE pending.",
      "matches_pin": false
     }
    }
@@ -12961,13 +13003,13 @@
     "mics": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j713.md#mics",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/20261218-sgv2-saved.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261221-hwv-airs.md",
      "issue": "https://github.com/aurora-silicon/speakerguardd/issues/430",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/20261218-sgv2-saved.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261221-hwv-airs.md",
      "kernel": "07adaadd88ab",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2, saved SGV2 0.82. 48 kHz built-in capture, 50% sweep clean of full-scale samples, recording saturated at 100%.",
+     "note": "27.2, saved SGV2 0.82. 48 kHz built-in capture, 50% sweep clean. The 100% saturation is in the recording chain: the processed source sgv2.mic.j713 applies the board graph's fixed pre-DSP boost (linear, >10 dB from 300 Hz to 11 kHz in an offline render) and has no limiter, so the s16 take clips while the raw array has headroom. Not a mixer or gain-range bug. Repeat at 100% on sgv2.mic.raw.j713 (or f32) in an audio window.",
      "matches_pin": false
     },
     "mic-lid-disconnect": {
@@ -13530,13 +13572,13 @@
     "boot-kbd-usb": {
      "state": "broken",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j713.md#boot-kbd-usb",
-     "date": "2026-12-16",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261216-boot-kbd.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j713/20261221-hwv-airs.md",
      "issue": "https://github.com/aurora-silicon/u-boot/issues/126",
      "url": "https://github.com/aurora-silicon/u-boot/issues/126",
-     "kernel": "508e6329d3ba",
-     "aura": "1.0.0b20-g28a8bc29",
-     "note": "Hands-on, stub 26.6.2, uboot-aurora 2026.07.aurora12-1: Magic Keyboard 05ac:0321 on a direct cable gives no input in U-Boot or Limine in either port. usb start at => prints No USB controllers found: T8132 clears preboot and U-Boot has no apple,t8132-dwc3 or apple,t8132-atcphy match. 05ac:0321 interface 0 is not a boot keyboard and its ID is not in usb_kbd.c, so it would not bind even with USB.",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "27.2 stub. Saved Stage 2 dev-8785b07e4bf4 carries U-Boot 5c0d5fe1a222 (2026-12-01). It lacks both merged fixes: u-boot#128 (41e3d04173, T8132 dwc3/atcphy host bind) and u-boot#138 (4af74e5366, boot keyboard on interface 1), so the 12-16 hands-on failure (Magic Keyboard 05ac:0321, No USB controllers found) still applies. Retest needs a Stage 2 with U-Boot at or after 4af74e5366 and the keyboard on a direct cable in each port (hands).",
      "matches_pin": false
     },
     "desktop-smooth": {
@@ -16706,9 +16748,9 @@
    ],
    "counts": {
     "working": 64,
-    "partial": 9,
+    "partial": 10,
     "broken": 2,
-    "untested": 5,
+    "untested": 4,
     "na": 0,
     "applicable": 80,
     "working_on_pin": 0,
@@ -17528,6 +17570,18 @@
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#boot-kbd-usb",
      "date": "2026-12-16",
      "note": "No USB keyboard tested in U-Boot or GRUB on K114s yet (needs hands-on USB keyboard at boot menu; see u-boot#100 and u-boot#126).",
+     "matches_pin": false
+    },
+    "desktop-smooth": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#desktop-smooth",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261221-desktop-smooth.md",
+     "issue": "https://github.com/aurora-silicon/linux/pull/5668",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261221-desktop-smooth.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Stub 27.2, internal 120 Hz VRR GNOME 50.6: animation 119.79-119.93 Hz (0-1 >1.5p), pointer 119.79 Hz (1000 moves, 1 >1.5p), overview 120 Hz after the first transition, app_open 120.01 Hz; 0 DRM cursor planes (dcp@48ae00000 iomfb-surfaces absent). glmark2 not installed; window drag, native KDE and HW cursor pending.",
      "matches_pin": false
     }
    }
