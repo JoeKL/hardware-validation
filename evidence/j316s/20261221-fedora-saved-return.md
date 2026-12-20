@@ -1,0 +1,19 @@
+# Saved Fedora return and input registration on J316s
+
+On 21 December 2026 after the [GPU command pool timeout](20261221-fedora-gpu-pool.md), the M1 Pro returned to the saved Fedora 45 installation with a plain supervised reboot. The new boot was available at 02:14:27 AEDT. The peer tether responded before the reboot and no tether reset was necessary. The recovery timer was consumed and acknowledged.
+
+| Check | Before and after reboot |
+| --- | --- |
+| Linux | 7.3.0+ [07adaadd88ab](https://github.com/aurora-silicon/linux/commit/07adaadd88abfb8a267ce1dbe38487df10395319), kernel image SHA-256 prefix 8797f7419806 |
+| Stage 2 | Aura dev-8785b07e4bf4, image SHA-256 prefix 0096324e9263, U-Boot 2026.07-g5c0d5fe1a222 |
+| Firmware | System and OS 27.2 |
+| Boot environment | Saved aurora-ref-7.3.0+, success 1 and no next entry |
+| System | SELinux enforcing, zero failed units |
+
+The boot ID changed. Independent checks at 02:15 and 02:16 confirmed the new boot and the same image digests. The GPU initialized without another command pool timeout in that interval. [Linux #7122](https://github.com/aurora-silicon/linux/issues/7122) remains open. The workload was not repeated.
+
+## Linux input devices
+
+At 02:16:53 two sysfs snapshots matched each other and the boot journal. The Apple SPI keyboard, trackpad and Force Click each had one active event character device under the bound apple-spi driver at 39b10c000.spi. The keyboard registered twice over the boot, with one registration matching its live path. The SMC power/lid device had one event node and a matching journal entry. No DART fault was logged. This checks Linux registration only. Physical keys, pressure and preboot input need separate checks.
+
+The broader journal check flagged nine lines, including AOP, DCP, EDAC and two SPI4 messages. The separate 39b110000.spi controller reported a missing bus clock and failed to probe with -2. It remained unbound. The [panel controller](https://github.com/aurora-silicon/linux/blob/07adaadd88ab/arch/arm64/boot/dts/apple/t600x-j314-j316-control.dtsi#L17-L25) is on SPI4. [Keyboard and trackpad transport](https://github.com/aurora-silicon/linux/blob/07adaadd88ab/arch/arm64/boot/dts/apple/t600x-j314-j316.dtsi#L544-L552) uses SPI3. The same separation was observed [on December 16](20261216-9259190d-272-deep-sleep-diag.md).
