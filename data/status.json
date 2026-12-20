@@ -6276,14 +6276,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 43,
-    "partial": 3,
+    "working": 42,
+    "partial": 4,
     "broken": 1,
     "untested": 4,
     "na": 1,
     "applicable": 51,
     "working_on_pin": 0,
-    "stale_working": 43
+    "stale_working": 42
    },
    "features": {
     "boot": {
@@ -6363,14 +6363,15 @@
      "matches_pin": false
     },
     "gpu": {
-     "state": "working",
+     "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#gpu",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7833211248",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7833211248",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7122",
+     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
+     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
      "aura": "1.0.0b23",
-     "note": "7.3.0-73.fc45.aurora.aarch64 (rtb-1 b06c27f1) + aura v1.0.0b23: Vulkan Apple M2 (G14G B0) / Borealis (Mesa 26.3.0-devel git-e186063e44) verified pre-sleep and post-deep.",
+     "note": "27.2. Saved legacy driver lost GPU access under sustained compute. PR #7126 one-shot completed 80/80 GL and Vulkan rows with fresh hardware readback on Fedora Mesa -12. Fix still pending for the release.",
      "matches_pin": false
     },
     "speakers": {
@@ -6571,12 +6572,12 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7833211248",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7833211248",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
+     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
+     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
      "aura": "1.0.0b23",
-     "note": "7.3.0-73.fc45.aurora.aarch64 (rtb-1 b06c27f1) + aura v1.0.0b23: deep x1 via apple-pmu-rtc PASS (suspend_stats success 1->2, fail 0->0, last_resume=1, rc=0); post-deep Vulkan/ANE/end0/wld0/hci0/USB-A/USB4 live, 0 severe faults.",
+     "note": "27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success 0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.",
      "matches_pin": false
     },
     "reboot": {
