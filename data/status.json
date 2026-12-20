@@ -17451,13 +17451,13 @@
     "wake-on-lan": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#wake-on-lan",
-     "date": "2026-12-14",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261214-wowlan-s2idle-t6050.md",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/linux/issues/3578#issuecomment-7887768437",
      "issue": "https://github.com/aurora-silicon/linux/issues/3578",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261214-wowlan-s2idle-t6050.md",
-     "kernel": "735485e60c8c",
-     "aura": "048369eb64c8",
-     "note": "WoWLAN any keeps association across s2idle+deep; no Wi-Fi traffic wake on T6050 (stock or #6068-style port); needs N1 packet-filter/magic-packet wake cmds",
+     "url": "https://github.com/aurora-silicon/linux/issues/3578#issuecomment-7887768437",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Main T6050 module (#6328, af761a9e, runtime-swapped on saved 07adaadd): armed WoWLAN s2idle never stays asleep (late suspend fails or Alpha MSI wakes in <1 s, before any traffic), unarmed sleeps full; no firmware host-sleep in armed s2idle. Real Wi-Fi magic-packet wake still needs N1 wake-filter commands; deep row on main >= 324edae4 owed. Dock Ethernet WoL passes (12-10).",
      "matches_pin": false
     },
     "sensors-aop": {
