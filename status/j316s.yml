@@ -344,12 +344,13 @@ features:
       3 encode (3,377,445 B, decode rc=0) PASS.
     state: working
   reboot:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: One-shot trial boot (b4ed4e6c) and saved return reboot (e73ac709, boot_success=1,
-      Enforcing, 0 failed) clean.
+    aura: dev-8785b07e4bf4
+    by: RyanTheTide
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-saved-return.md
+    kernel: 07adaadd88ab
+    note: Stub 27.2. Supervised plain reboot to saved Fedora 45 after linux#7122.
+      Fresh boot, deadman acknowledged, success 1, next empty. No tether reset.
     state: working
   refresh:
     by: RyanTheTide
