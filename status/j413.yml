@@ -147,12 +147,12 @@ features:
     state: working
   deep-sleep:
     aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: deep x1 via rtcwake -d rtc1 -m mem -s 20 PASS (rc=0, suspend_stats 1->2,
-      fail=0, same boot_id=5b9d0c2c; post-wake wld0/hci0/accel0/video0/speakerguardd-v2/Vulkan
-      OK).
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md
+    kernel: d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe
+    note: 27.2 M2. Each one-shot on 48a30421 and d23e7a96 passed rtc1 deep 15 s, success
+      0 to 1, failures 0, same boot, GL and Vulkan readbacks matched on resume. Saved
+      -78 restored.
     state: working
   device-security:
     aura: 1.0.0b23
