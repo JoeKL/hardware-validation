@@ -2327,12 +2327,12 @@
     "wifi": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#wifi",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "wld0 (brcmfmac) post-deep gateway ping PASS (5785 MHz, -72 dBm, 324 MBit/s).",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-wifi-after-qa.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-wifi-after-qa.md",
+     "kernel": "07adaadd88ab",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Saved Fedora after QA. Gateway ping bound to wld0 received 3/3 replies at 5.900 ms average. 5785 MHz, -70 dBm, 400 MBit/s TX link rate. No sleep on this boot. See evidence for separate post-wake tests.",
      "matches_pin": false
     },
     "bluetooth": {
