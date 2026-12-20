@@ -59,6 +59,12 @@ After 21:37 every lab-Mac QA boot uses the self-returning safe one-shot (aurora-
 | `j615` | M3 Air 15 | `arch-kde` | `payload-arch-kde-50632422832` (kernel -82) | alarm-aurora#869 as initrd drop-in | ✅ **PASS** | PASS (11.8s) | PASS (9.5s) | lib-guard finished on both boots |
 | `j316s` | M1 Pro | `arch-gnome` | `payload-arch-gnome-50632430828` (kernel -82) | none | ❌ FAIL (bug) | FAIL (24.5s) | FAIL (22.0s) | `aurora-lib-guard.service` on both boots (payload predates alarm-aurora#869, merged 01:45) |
 
+| `j473` | M2 mini | `fedora-minimal` | `payload-fedora-minimal-50642178723` (first post-#128 Fedora) | none | ✅ **PASS** | PASS (14.8s) | PASS (11.3s) | `7.3.0-78.fc45`, SELinux Enforcing, 0 failed units |
+| `j615` | M3 Air 15 | `fedora-gnome` | `payload-fedora-gnome-50642176075` | none | ✅ **PASS** | PASS (17.0s) | PASS (15.2s) | `7.3.0-78.fc45`, 0 failed units |
+| `j316s` | M1 Pro | `fedora-minimal` | `payload-fedora-minimal-50642178723` | none | ✅ **PASS** | PASS (12.8s) | PASS (10.6s) | `7.3.0-78.fc45`, 0 failed units |
+
+VM leg on `payload-debian-gnome-50618660187`: ✅ **PASS** (boot 1 262.7s, boot 2 126.8s, both power cuts recovered).
+
 VM leg (QEMU TCG, 16K) on `payload-debian-kde-50618658100`: ✅ **PASS**. Boot 1 281.6s, boot 2 66.1s, and both power cuts recovered (during CHANGING_FSID_V2: 461.1s; mid-firstboot: 190.0s). Two earlier attempts were inconclusive because build-host load (130-200) pushed the guest past the device timeout and the budget.
 
 
