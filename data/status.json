@@ -8368,25 +8368,25 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 52,
-    "partial": 8,
+    "working": 53,
+    "partial": 7,
     "broken": 0,
     "untested": 4,
     "na": 0,
     "applicable": 64,
     "working_on_pin": 0,
-    "stale_working": 52
+    "stale_working": 53
    },
    "features": {
     "boot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#boot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Packaged F45 fedora-aurora#905 (7.3.0-73.fc45.aurora.aarch64, rtb-1 b06c27f1) + Aura 1.0.0b23 one-shot PASS (notes OK, 2008 modules incl. apfs load/unload, Enforcing, 0 failed, restored byte-exact).",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Promoted signed F45 default 7.3.0-79 (5d87fa79150a): clean boot ffba6f01, default cmdline, Enforcing, 0 failed units, boot_success=1.",
      "matches_pin": false
     },
     "stub-272": {
@@ -8401,15 +8401,14 @@
      "matches_pin": false
     },
     "display": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#display",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "issue": "https://github.com/aurora-silicon/linux/pull/6724",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Packaged F45 fedora-aurora#905 (7.3.0-73, rtb-1 b06c27f1 incl. #6724) + Aura 1.0.0b23 one-shot PASS: eDP-1 2880x1864 dpms=On 20/20 bl_power=0 across boot and 2 lit deep wakes (BOTH_WAKE_WINDOWS_CONSISTENT, 0 DCP faults). Saved default 07adaadd88ab restored; pending signed Testing promotion to default.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Promoted signed F45 default 7.3.0-79 (5d87fa79150a, incl. #6724) PASS: eDP-1 2880x1864 enabled dpms=On brightness=26/500 bl_power=0 across boot, s2idle x1, and deep x2 (0 DCP/kernel faults; pairs with Dec 18 b23 matched-DT proof on #905).",
      "matches_pin": false
     },
     "notch": {
@@ -8462,12 +8461,12 @@
     "gpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#gpu",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Apple M3 (G15G C0) Borealis Vulkan 1.4.363 + glmark2 10977/11367/11378 (use-vbo 7980 FPS) + desktop-smooth v2 PASS across deep x2, 0 GPU faults.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Apple M3 (G15G C0) Borealis Vulkan 1.4.370 (Mesa 27.0.0-devel git-6ef90e9804) verified post-s2idle+deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "gpu-rt-mesh": {
@@ -8484,13 +8483,13 @@
     "speakers": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#speakers",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
      "issue": "https://github.com/aurora-silicon/speakerguardd/issues/415",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "speakerguardd-v2.service active, Volume: 0.00 [MUTED] (silent check only on b06c27f1; audible playback deferred for quiet time).",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Promoted F45 default 7.3.0-79 + speakerguardd-v2 0.90 (8fda6b07): service active, 0 journal errors, 0 gate refusals, 0 qualification failures, Volume: 0.00 [MUTED] (audible check deferred for quiet hours).",
      "matches_pin": false
     },
     "headphones": {
@@ -8562,12 +8561,12 @@
     "wifi": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#wifi",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "wld0 UP (brcmfmac_wcc, AU regdom) with live SSH across boot and deep x2 on packaged F45 b06c27f1.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "wld0 UP LOWER_UP across reboot, s2idle x1, and deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "wifi-6ghz": {
@@ -8584,12 +8583,12 @@
     "bluetooth": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#bluetooth",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Bluetooth Powered=yes verified pre-sleep and recovered cleanly after deep sleep.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Bluetooth controller Powered: yes verified post-s2idle+deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "input": {
@@ -8605,12 +8604,12 @@
     "touchid-internal": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#touchid-internal",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "aurora-sep 23/23 PASS (ready_ms=620, restore=restored), fprintd online with 2 enrolled fingerprints on b06c27f1 + aura 1.0.0b23.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "fprintd online with 2 enrolled fingerprints post-s2idle+deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "touchid-external": {
@@ -8639,12 +8638,12 @@
     "sep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#sep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "aurora-sep status 23/23 PASS (0 warn, 0 fail): 29e400000.sep, 12 endpoints, keystore=open, xart=enabled, hwrng live.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "/dev/sep-{attest,bio,bio-rearm,key,pnon} present post-s2idle+deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "secure-boot": {
@@ -8773,34 +8772,34 @@
     "s2idle": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#s2idle",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "2/2 rtc1 (apple-pmu-rtc) freeze wakes PASS (suspend_stats 0->1->2) with camera capture PASS after each wake.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "rtcwake -d rtc1 -m freeze -s 10 PASS on promoted F45 default 7.3.0-79 (same boot_id ffba6f01, 0 faults).",
      "matches_pin": false
     },
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "2 consecutive rtc1 (apple-pmu-rtc) deep cycles PASS on packaged F45 b06c27f1 + Aura 1.0.0b23 (boot object resumes 0->1->2, suspend_stats 2/0, BOTH_WAKE_WINDOWS_CONSISTENT, post-deep display/MTP/glmark2/0 faults).",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "rtcwake -d rtc1 -m mem -s 15 x2 PASS on promoted F45 default 7.3.0-79 (same boot_id ffba6f01, suspend_stats 3/0, eDP-1/Wi-Fi/BT/GPU/SEP/ANE all recovered, 0 faults).",
      "matches_pin": false
     },
     "reboot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#reboot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Clean reboot into packaged F45 b06c27f1 + Aura 1.0.0b23 and clean restore reboot to saved default.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Clean reboot 1dbbddee -> ffba6f01 on promoted F45 default 7.3.0-79 (5d87fa79150a), Enforcing, 0 failed units, boot_success=1.",
      "matches_pin": false
     },
     "nvram": {
@@ -8817,23 +8816,23 @@
     "nvme": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#nvme",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "url": "https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "nvme_apple root + ESP + /boot partitions active across boot and deep x2 on packaged F45 b06c27f1.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "nvme0n1/nvme0n2/nvme0n3 online across reboot, s2idle x1, and deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "ane": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#ane",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "T8122 /dev/accel/accel0 bound to 310000000.ane (ane_t6021), bosize bounds check PASS.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "/dev/accel/accel0 bound and present post-s2idle+deep x2 on promoted F45 default 7.3.0-79.",
      "matches_pin": false
     },
     "video": {
