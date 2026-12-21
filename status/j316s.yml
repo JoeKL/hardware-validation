@@ -476,7 +476,7 @@ features:
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
     kernel: 066102479ff6503f6c779d02cfe38666f50804d2
     note: 27.2. Enrolled identities restored across deep sleep. On saved 07adaadd88ab
-      four fingerprint packages were held. Corrected preview selected all four. Packaged
+      four fingerprint packages were held. Stored DNF plan paired all four. Packaged
       upgrade, finger unlock and sudo pending.
     state: partial
   touchid-lid-disable:
