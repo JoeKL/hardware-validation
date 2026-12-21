@@ -1,0 +1,981 @@
+[    0.389523] <host> kernel: Booting Linux on physical CPU 0x0000000000 [0x612f0280]
+[    0.389552] <host> kernel: Linux version 7.3.0-78.fc45.aurora.aarch64 (root@e18dd8df44ce) (clang version 23.1.6 (Fedora 23.1.6-1.fc45), LLD 23.1.6) #1 SMP PREEMPT_DYNAMIC Sun Dec 20 13:53:17 UTC 2026
+[    0.389561] <host> kernel: random: crng init done
+[    0.389567] <host> kernel: Machine model: Apple MacBook Pro (16-inch, M1 Max, 2021)
+[    0.389574] <host> kernel: efi: EFI v2.11 by Das U-Boot
+[    0.389580] <host> kernel: efi: RTPROP=0x107c5d34040 SMBIOS 3.0=0x107c6e0c000 INITRD=0x107c5c03040 MEMRESERVE=0x107c5c02040 
+[    0.389588] <host> kernel: OF: reserved mem: 0x00000107caf64000..0x00000107caf67fff (16 KiB) nomap non-reusable aurora-sep-mbl@107caf64000
+[    0.389595] <host> kernel: OF: reserved mem: 0x00000107caf5c000..0x00000107caf63fff (32 KiB) nomap non-reusable aurora-sep-sks-out@107caf5c000
+[    0.389601] <host> kernel: OF: reserved mem: 0x00000107caf54000..0x00000107caf5bfff (32 KiB) nomap non-reusable aurora-sep-sks-in@107caf54000
+[    0.389607] <host> kernel: OF: reserved mem: 0x00000107caf4c000..0x00000107caf53fff (32 KiB) nomap non-reusable aurora-sep-xarm-out@107caf4c000
+[    0.389613] <host> kernel: OF: reserved mem: 0x00000107caf44000..0x00000107caf4bfff (32 KiB) nomap non-reusable aurora-sep-xarm-in@107caf44000
+[    0.389619] <host> kernel: OF: reserved mem: 0x00000107caf14000..0x00000107caf43fff (192 KiB) nomap non-reusable aurora-sep-shmem@107caf14000
+[    0.389626] <host> kernel: OF: reserved mem: 0x000001000c9c8000..0x000001000c9cbfff (16 KiB) nomap non-reusable aurora-sep-dart@1000c9c8000
+[    0.389632] <host> kernel: OF: reserved mem: 0x000001000c9c0000..0x000001000c9c3fff (16 KiB) nomap non-reusable aurora-sep-dart@1000c9c0000
+[    0.389640] <host> kernel: OF: reserved mem: 0x000001000c9b8000..0x000001000c9bbfff (16 KiB) nomap non-reusable aurora-sep-dart@1000c9b8000
+[    0.389647] <host> kernel: OF: reserved mem: 0x000001000c9d0000..0x000001000c9d3fff (16 KiB) nomap non-reusable aurora-sep-dart@1000c9d0000
+[    0.389653] <host> kernel: OF: reserved mem: 0x000001000c9b0000..0x000001000c9b3fff (16 KiB) nomap non-reusable aurora-sep-dart@1000c9b0000
+[    0.389660] <host> kernel: OF: reserved mem: 0x0000010005e70000..0x0000010005e93fff (144 KiB) nomap non-reusable os-log@10005e70000
+[    0.389667] <host> kernel: OF: reserved mem: 0x0000010005e4c000..0x0000010005e6ffff (144 KiB) nomap non-reusable os-log@10005e4c000
+[    0.389673] <host> kernel: OF: reserved mem: 0x0000010005e28000..0x0000010005e4bfff (144 KiB) nomap non-reusable os-log@10005e28000
+[    0.389679] <host> kernel: OF: reserved mem: 0x0000010005e04000..0x0000010005e27fff (144 KiB) nomap non-reusable os-log@10005e04000
+[    0.389685] <host> kernel: OF: reserved mem: 0x0000010005de0000..0x0000010005e03fff (144 KiB) nomap non-reusable os-log@10005de0000
+[    0.389691] <host> kernel: OF: reserved mem: 0x0000010001f9c000..0x00000100022c3fff (3232 KiB) nomap non-reusable asc-firmware@10001f9c000
+[    0.389697] <host> kernel: OF: reserved mem: 0x0000010000ce0000..0x000001000161bfff (9456 KiB) nomap non-reusable asc-firmware@10000ce0000
+[    0.389704] <host> kernel: OF: reserved mem: 0x0000010005e94000..0x0000010005e97fff (16 KiB) nomap non-reusable asc-firmware@10005e94000
+[    0.389710] <host> kernel: OF: reserved mem: 0x0000010001c8c000..0x0000010001c8ffff (16 KiB) nomap non-reusable asc-firmware@10001c8c000
+[    0.389715] <host> kernel: OF: reserved mem: 0x0000010000a44000..0x0000010000a5bfff (96 KiB) nomap non-reusable asc-firmware@10000a44000
+[    0.389720] <host> kernel: OF: reserved mem: 0x00000107caee4000..0x00000107caee7fff (16 KiB) nomap non-reusable sio-firmware-data@107caee4000
+[    0.389726] <host> kernel: OF: reserved mem: 0x00000107caee8000..0x00000107caeebfff (16 KiB) nomap non-reusable sio-firmware-data@107caee8000
+[    0.389733] <host> kernel: OF: reserved mem: 0x00000107caeec000..0x00000107caeeffff (16 KiB) nomap non-reusable sio-firmware-data@107caeec000
+[    0.389739] <host> kernel: OF: reserved mem: 0x00000107caef0000..0x00000107caf0ffff (128 KiB) nomap non-reusable sio-firmware-data@107caef0000
+[    0.389745] <host> kernel: OF: reserved mem: 0x00000107caf10000..0x00000107caf13fff (16 KiB) nomap non-reusable sio-firmware-data@107caf10000
+[    0.389750] <host> kernel: OF: reserved mem: 0x00000100022c4000..0x00000100023bbfff (992 KiB) nomap non-reusable asc-firmware@100022c4000
+[    0.389756] <host> kernel: OF: reserved mem: 0x0000010001678000..0x0000010001693fff (112 KiB) nomap non-reusable asc-firmware@10001678000
+[    0.389763] <host> kernel: OF: reserved mem: 0x000001000a2f8000..0x000001000a8a7fff (5824 KiB) map non-reusable sep-firmware
+[    0.389769] <host> kernel: OF: reserved mem: 0x0000010001ef8000..0x0000010001f9bfff (656 KiB) nomap non-reusable asc-firmware@10001ef8000
+[    0.389775] <host> kernel: OF: reserved mem: 0x0000010000c8c000..0x0000010000cdffff (336 KiB) nomap non-reusable asc-firmware@10000c8c000
+[    0.389780] <host> kernel: OF: reserved mem: 0x00000107fff74000..0x00000107fff77fff (16 KiB) nomap non-reusable uat-pagetables-l2
+[    0.389785] <host> kernel: OF: reserved mem: 0x00000107d1acc000..0x00000107d8d8ffff (117520 KiB) nomap non-reusable framebuffer@107d1acc000
+[    0.389791] <host> kernel: OF: reserved mem: 0x00000107cf4c8000..0x00000107d04c7fff (16384 KiB) nomap non-reusable region89@107cf4c8000
+[    0.389799] <host> kernel: OF: reserved mem: 0x00000107d04c8000..0x00000107d07c7fff (3072 KiB) nomap non-reusable dcpext1_data@107d04c8000
+[    0.389804] <host> kernel: OF: reserved mem: 0x00000107d07c8000..0x00000107d17c7fff (16384 KiB) nomap non-reusable @107d07c8000
+[    0.389811] <host> kernel: OF: reserved mem: 0x00000107d17c8000..0x00000107d1ac7fff (3072 KiB) nomap non-reusable dcpext0_data@107d17c8000
+[    0.389816] <host> kernel: OF: reserved mem: 0x00000107d1ac8000..0x00000107d1acbfff (16 KiB) nomap non-reusable region157@107d1ac8000
+[    0.389822] <host> kernel: OF: reserved mem: 0x00000107d8d90000..0x00000107d8e4ffff (768 KiB) nomap non-reusable region95@107d8d90000
+[    0.389828] <host> kernel: OF: reserved mem: 0x00000107d8e50000..0x00000107d919ffff (3392 KiB) nomap non-reusable region94@107d8e50000
+[    0.389833] <host> kernel: OF: reserved mem: 0x00000107d91a0000..0x00000107da19ffff (16384 KiB) nomap non-reusable region57@107d91a0000
+[    0.389839] <host> kernel: OF: reserved mem: 0x00000107da1a0000..0x00000107da49ffff (3072 KiB) nomap non-reusable dcp_data@107da1a0000
+[    0.389846] <host> kernel: OF: reserved mem: 0x0000010001dc4000..0x0000010001ef7fff (1232 KiB) nomap non-reusable asc-firmware@10001dc4000
+[    0.389851] <host> kernel: OF: reserved mem: 0x0000010001c90000..0x0000010001dc3fff (1232 KiB) nomap non-reusable asc-firmware@10001c90000
+[    0.389856] <host> kernel: OF: reserved mem: 0x0000010000b50000..0x0000010000c8bfff (1264 KiB) nomap non-reusable asc-firmware@10000b50000
+[    0.389862] <host> kernel: OF: reserved mem: 0x00000107cb21c000..0x00000107cb21ffff (16 KiB) map non-reusable flash@107cb21c000
+[    0.389867] <host> kernel: OF: reserved mem: 0x00000107caf78000..0x00000107caf7bfff (16 KiB) map non-reusable flash@107caf78000
+[    0.389873] <host> kernel: OF: reserved mem: 0x0000010005b64000..0x0000010005bdffff (496 KiB) map non-reusable flash@10005b64000
+[    0.389879] <host> kernel: OF: reserved mem: 0x00000107fff70000..0x00000107fff73fff (16 KiB) nomap non-reusable uat-handoff@10
+[    0.389885] <host> kernel: OF: reserved mem: 0x00000107fff78000..0x00000107fffb7fff (256 KiB) nomap non-reusable uat-pagetables@20
+[    0.389891] <host> kernel: OF: reserved mem: 0x00000107fffb8000..0x00000107fffbbfff (16 KiB) nomap non-reusable uat-ttbs@30
+[    0.389897] <host> kernel: OF: reserved mem: 0x00000107caf7c000..0x00000107cb217fff (2672 KiB) nomap non-reusable isp-heap@0
+[    0.389903] <host> kernel: cma: Reserved 64 MiB at 0x000001000ca00000
+[    0.389908] <host> kernel: spin-table CPUs can park: the boot object brings them back
+[    0.389914] <host> kernel: Zone ranges:
+[    0.389919] <host> kernel:   DMA      [mem 0x0000010000a44000-0x00000107fffbbfff]
+[    0.389925] <host> kernel:   DMA32    empty
+[    0.389930] <host> kernel:   Normal   empty
+[    0.389936] <host> kernel: Movable zone start for each node
+[    0.389941] <host> kernel: Early memory node ranges
+[    0.389947] <host> kernel:   node   0: [mem 0x0000010000a44000-0x0000010000a5bfff]
+[    0.389953] <host> kernel:   node   0: [mem 0x0000010000b50000-0x000001000161bfff]
+[    0.389959] <host> kernel:   node   0: [mem 0x0000010001678000-0x0000010001693fff]
+[    0.389964] <host> kernel:   node   0: [mem 0x0000010001c8c000-0x00000100023bbfff]
+[    0.389969] <host> kernel:   node   0: [mem 0x00000100023bc000-0x0000010005c63fff]
+[    0.389975] <host> kernel:   node   0: [mem 0x0000010005c64000-0x0000010005c67fff]
+[    0.389981] <host> kernel:   node   0: [mem 0x0000010005c68000-0x0000010005ddffff]
+[    0.389986] <host> kernel:   node   0: [mem 0x0000010005de0000-0x0000010005e97fff]
+[    0.389992] <host> kernel:   node   0: [mem 0x0000010005e98000-0x00000100094d7fff]
+[    0.389997] <host> kernel:   node   0: [mem 0x00000100094d8000-0x000001000a2f7fff]
+[    0.390008] <host> kernel:   node   0: [mem 0x000001000a2f8000-0x000001000a8a7fff]
+[    0.390013] <host> kernel:   node   0: [mem 0x000001000a8a8000-0x000001000a8ebfff]
+[    0.390018] <host> kernel:   node   0: [mem 0x000001000a8ec000-0x000001000c943fff]
+[    0.390023] <host> kernel:   node   0: [mem 0x000001000c944000-0x000001000c9b3fff]
+[    0.390028] <host> kernel:   node   0: [mem 0x000001000c9b4000-0x000001000c9b7fff]
+[    0.390034] <host> kernel:   node   0: [mem 0x000001000c9b8000-0x000001000c9bbfff]
+[    0.390040] <host> kernel:   node   0: [mem 0x000001000c9bc000-0x000001000c9bffff]
+[    0.390046] <host> kernel:   node   0: [mem 0x000001000c9c0000-0x000001000c9c3fff]
+[    0.390052] <host> kernel:   node   0: [mem 0x000001000c9c4000-0x000001000c9c7fff]
+[    0.390058] <host> kernel:   node   0: [mem 0x000001000c9c8000-0x000001000c9cbfff]
+[    0.390064] <host> kernel:   node   0: [mem 0x000001000c9cc000-0x000001000c9cffff]
+[    0.390069] <host> kernel:   node   0: [mem 0x000001000c9d0000-0x000001000c9d3fff]
+[    0.390075] <host> kernel:   node   0: [mem 0x000001000c9d4000-0x000001072cffffff]
+[    0.390080] <host> kernel:   node   0: [mem 0x000001072d000000-0x000001072d003fff]
+[    0.390085] <host> kernel:   node   0: [mem 0x000001072d004000-0x00000107c5c53fff]
+[    0.390090] <host> kernel:   node   0: [mem 0x00000107c5c54000-0x00000107c5c57fff]
+[    0.390096] <host> kernel:   node   0: [mem 0x00000107c5c58000-0x00000107c5c97fff]
+[    0.390101] <host> kernel:   node   0: [mem 0x00000107c5c98000-0x00000107c5c9bfff]
+[    0.390106] <host> kernel:   node   0: [mem 0x00000107c5c9c000-0x00000107c5d33fff]
+[    0.390111] <host> kernel:   node   0: [mem 0x00000107c5d34000-0x00000107c5d5bfff]
+[    0.390116] <host> kernel:   node   0: [mem 0x00000107c5d5c000-0x00000107c6e0bfff]
+[    0.390121] <host> kernel:   node   0: [mem 0x00000107c6e0c000-0x00000107c6e0ffff]
+[    0.390126] <host> kernel:   node   0: [mem 0x00000107c6e10000-0x00000107cadcffff]
+[    0.390132] <host> kernel:   node   0: [mem 0x00000107cadd0000-0x00000107caddffff]
+[    0.390137] <host> kernel:   node   0: [mem 0x00000107cade0000-0x00000107caedffff]
+[    0.390142] <host> kernel:   node   0: [mem 0x00000107caee4000-0x00000107caf67fff]
+[    0.390147] <host> kernel:   node   0: [mem 0x00000107caf78000-0x00000107caf7bfff]
+[    0.390153] <host> kernel:   node   0: [mem 0x00000107caf7c000-0x00000107cb217fff]
+[    0.390158] <host> kernel:   node   0: [mem 0x00000107cb21c000-0x00000107cb21ffff]
+[    0.390163] <host> kernel:   node   0: [mem 0x00000107cf4c8000-0x00000107da49ffff]
+[    0.390169] <host> kernel:   node   0: [mem 0x00000107fff70000-0x00000107fffbbfff]
+[    0.390174] <host> kernel: Initmem setup node 0 [mem 0x0000010000a44000-0x00000107fffbbfff]
+[    0.390180] <host> kernel: On node 0, zone DMA: 657 pages in unavailable ranges
+[    0.390185] <host> kernel: On node 0, zone DMA: 61 pages in unavailable ranges
+[    0.390190] <host> kernel: On node 0, zone DMA: 23 pages in unavailable ranges
+[    0.390195] <host> kernel: On node 0, zone DMA: 382 pages in unavailable ranges
+[    0.390200] <host> kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.390205] <host> kernel: On node 0, zone DMA: 4 pages in unavailable ranges
+[    0.390211] <host> kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.390216] <host> kernel: On node 0, zone DMA: 4266 pages in unavailable ranges
+[    0.390222] <host> kernel: On node 0, zone DMA: 14004 pages in unavailable ranges
+[    0.390228] <host> kernel: On node 0, zone DMA: 17 pages in unavailable ranges
+[    0.390236] <host> kernel: percpu: Embedded 9 pages/cpu s106968 r8192 d32296 u147456
+[    0.390241] <host> kernel: pcpu-alloc: s106968 r8192 d32296 u147456 alloc=9*16384
+[    0.390248] <host> kernel: pcpu-alloc: [0] 00 [0] 01 [0] 02 [0] 03 [0] 04 [0] 05 [0] 06 [0] 07 
+[    0.390253] <host> kernel: pcpu-alloc: [0] 08 [0] 09 
+[    0.390258] <host> kernel: Detected VIPT I-cache on CPU0
+[    0.390264] <host> kernel: CPU features: detected: Address authentication (IMP DEF algorithm)
+[    0.390269] <host> kernel: CPU features: detected: Virtualization Host Extensions
+[    0.390275] <host> kernel: CPU features: detected: Spectre-v4
+[    0.390281] <host> kernel: CPU features: detected: Spectre-BHB
+[    0.390286] <host> kernel: CPU features: detected: Apple IMPDEF PMUv3 Traps
+[    0.390291] <host> kernel: alternatives: applying boot alternatives
+[    0.390297] <host> kernel: Kernel command line: BOOT_IMAGE=(hd0,gpt9)/vmlinuz-7.3.0-78.fc45.aurora.aarch64 root=UUID=<uuid> ro rootflags=subvol=root rhgb quiet loglevel=3 rd.udev.log_level=3 systemd.show_status=auto rootflags=subvol=root aurora.compute_preempt=1 aurora.g13_g14_support=0 drm_aurora.g13_g14_support=1
+[    0.390303] <host> kernel: Unknown kernel command line parameters "rhgb", will be passed to user space.
+[    0.390308] <host> kernel: printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+[    0.390314] <host> kernel: Dentry cache hash table entries: 4194304 (order: 11, 33554432 bytes, linear)
+[    0.390319] <host> kernel: Inode-cache hash table entries: 2097152 (order: 10, 16777216 bytes, linear)
+[    0.390324] <host> kernel: software IO TLB: SWIOTLB bounce buffer size adjusted to 31MB
+[    0.390329] <host> kernel: software IO TLB: area num 16.
+[    0.390334] <host> kernel: software IO TLB: SWIOTLB bounce buffer size roundup to 32MB
+[    0.390340] <host> kernel: software IO TLB: mapped [mem 0x00000107bcd74000-0x00000107bed74000] (32MB)
+[    0.390346] <host> kernel: Built 1 zonelists, mobility grouping on.  Total pages: 2053160
+[    0.390351] <host> kernel: mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.390356] <host> kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=10, Nodes=1
+[    0.390362] <host> kernel: allocated 66322432 bytes of page_ext
+[    0.390367] <host> kernel: ftrace: allocating 53906 entries in 53 pages
+[    0.390373] <host> kernel: ftrace: allocated 53 pages with 4 groups
+[    0.390378] <host> kernel: Dynamic Preempt: full
+[    0.390385] <host> kernel: rcu: Preemptible hierarchical RCU implementation.
+[    0.390391] <host> kernel: rcu:         RCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=10.
+[    0.390396] <host> kernel:         Trampoline variant of Tasks RCU enabled.
+[    0.390402] <host> kernel:         Rude variant of Tasks RCU enabled.
+[    0.390408] <host> kernel:         Tracing variant of Tasks RCU enabled.
+[    0.390413] <host> kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[    0.390418] <host> kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=10
+[    0.390423] <host> kernel: RCU Tasks: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=10.
+[    0.390429] <host> kernel: RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=10.
+[    0.390435] <host> kernel: NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.390441] <host> kernel: Root IRQ handler: aic_handle_irq
+[    0.390446] <host> kernel: Root FIQ handler: aic_handle_fiq
+[    0.390451] <host> kernel: irq_apple_aic: Using Fast IPIs
+[    0.390456] <host> kernel: irq_apple_aic: Initialized with 1806/4096 IRQs * 1/8 die(s), 7 FIQs, 32 vIPIs
+[    0.390462] <host> kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.390467] <host> kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    0.390472] <host> kernel: arch_timer: cp15 timer running at 24.00MHz (hyp-virt).
+[    0.390478] <host> kernel: clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.390483] <host> kernel: sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[    0.390488] <host> kernel: Console: colour dummy device 80x25
+[    0.390495] <host> kernel: printk: legacy console [tty0] enabled
+[    0.390503] <host> kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=24000)
+[    0.390509] <host> kernel: pid_max: default: 32768 minimum: 301
+[    0.390516] <host> kernel: landlock: Up and running.
+[    0.390521] <host> kernel: Yama: becoming mindful.
+[    0.390527] <host> kernel: SELinux:  Initializing.
+[    0.390533] <host> kernel: LSM support for eBPF active
+[    0.390538] <host> kernel: Mount-cache hash table entries: 65536 (order: 5, 524288 bytes, linear)
+[    0.390544] <host> kernel: Mountpoint-cache hash table entries: 65536 (order: 5, 524288 bytes, linear)
+[    0.390550] <host> kernel: VFS: Finished mounting rootfs on nullfs
+[    0.390556] <host> kernel: rcu: Hierarchical SRCU implementation.
+[    0.390562] <host> kernel: rcu:         Max phase no-delay instances is 400.
+[    0.390570] <host> kernel: Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+[    0.390576] <host> kernel: Remapping and enabling EFI services.
+[    0.390583] <host> kernel: smp: Bringing up secondary CPUs ...
+[    0.390590] <host> kernel: Detected VIPT I-cache on CPU1
+[    0.390595] <host> kernel: CPU1: Booted secondary processor 0x0000000001 [0x612f0280]
+[    0.390602] <host> kernel: Detected VIPT I-cache on CPU2
+[    0.390609] <host> kernel: CPU2: Booted secondary processor 0x0000010100 [0x612f0290]
+[    0.390615] <host> kernel: Detected VIPT I-cache on CPU3
+[    0.390621] <host> kernel: CPU3: Booted secondary processor 0x0000010101 [0x612f0290]
+[    0.390628] <host> kernel: Detected VIPT I-cache on CPU4
+[    0.390634] <host> kernel: CPU4: Booted secondary processor 0x0000010102 [0x612f0290]
+[    0.390640] <host> kernel: Detected VIPT I-cache on CPU5
+[    0.390645] <host> kernel: CPU5: Booted secondary processor 0x0000010103 [0x612f0290]
+[    0.390652] <host> kernel: Detected VIPT I-cache on CPU6
+[    0.390658] <host> kernel: CPU6: Booted secondary processor 0x0000010200 [0x612f0290]
+[    0.390664] <host> kernel: Detected VIPT I-cache on CPU7
+[    0.390669] <host> kernel: CPU7: Booted secondary processor 0x0000010201 [0x612f0290]
+[    0.390676] <host> kernel: Detected VIPT I-cache on CPU8
+[    0.390682] <host> kernel: CPU8: Booted secondary processor 0x0000010202 [0x612f0290]
+[    0.390689] <host> kernel: Detected VIPT I-cache on CPU9
+[    0.390695] <host> kernel: CPU9: Booted secondary processor 0x0000010203 [0x612f0290]
+[    0.390701] <host> kernel: smp: Brought up 1 node, 10 CPUs
+[    0.390707] <host> kernel: SMP: Total of 10 processors activated.
+[    0.390713] <host> kernel: CPU: All CPU(s) started at EL2
+[    0.390719] <host> kernel: CPU features: detected: ARMv8.4 Translation Table Level
+[    0.390724] <host> kernel: CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.390731] <host> kernel: CPU features: detected: Common not Private translations
+[    0.390737] <host> kernel: CPU features: detected: CRC32 instructions
+[    0.390743] <host> kernel: CPU features: detected: Data independent timing control (DIT)
+[    0.390749] <host> kernel: CPU features: detected: E0PD
+[    0.390755] <host> kernel: CPU features: detected: Enhanced Virtualization Traps
+[    0.390762] <host> kernel: CPU features: detected: Generic authentication (IMP DEF algorithm)
+[    0.390768] <host> kernel: CPU features: detected: RCpc load-acquire (LDAPR)
+[    0.390774] <host> kernel: CPU features: detected: LSE atomic instructions
+[    0.390781] <host> kernel: CPU features: detected: Privileged Access Never
+[    0.390786] <host> kernel: CPU features: detected: RAS Extension Support
+[    0.390792] <host> kernel: CPU features: detected: Speculation barrier (SB)
+[    0.390798] <host> kernel: CPU features: detected: Stage-2 Force Write-Back
+[    0.390803] <host> kernel: CPU features: detected: TLB range maintenance instructions
+[    0.390809] <host> kernel: CPU features: detected: 4K userspace translation granule
+[    0.390815] <host> kernel: CPU features: detected: XNX
+[    0.390821] <host> kernel: CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.390827] <host> kernel: CPU features: detected: Known broken GICv3 SEIS implementation
+[    0.390832] <host> kernel: alternatives: applying system-wide alternatives
+[    0.390838] <host> kernel: CPU features: detected: ACTLR virtualization (IMPDEF, Apple)
+[    0.390844] <host> kernel: CPU features: detected: x86 floating-point mode (Apple AFP)
+[    0.390851] <host> kernel: CPU features: detected: x86 parity and adjust flags (Apple APFLG)
+[    0.390857] <host> kernel: CPU features: detected: Matrix coprocessor (Apple AMX)
+[    0.390862] <host> kernel: CPU features: detected: ICV_DIR_EL1 trapping
+[    0.390869] <host> kernel: CPU features: detected: Scalar FP upper-lane preservation (Apple PRSV)
+[    0.390875] <host> kernel: CPU features: detected: TSO memory model (Apple)
+[    0.390881] <host> kernel: Memory: 32168400K/32850560K available (18368K kernel code, 3026K rwdata, 13296K rodata, 2304K init, 704K bss, 538288K reserved, 65536K cma-reserved)
+[    0.390888] <host> kernel: devtmpfs: initialized
+[    0.390894] <host> kernel: posixtimers hash table entries: 8192 (order: 3, 131072 bytes, linear)
+[    0.390899] <host> kernel: futex hash table entries: 4096 (262144 bytes on 1 NUMA nodes, total 256 KiB, linear).
+[    0.390905] <host> kernel: 5808 pages in range for non-PLT usage
+[    0.390910] <host> kernel: 128688 pages in range for PLT usage
+[    0.390916] <host> kernel: capture_privacy: mode 0 (off: desktops show their own indicator), style auto, panel off: revoke, camera: auto
+[    0.390922] <host> kernel: DMI: SMBIOS 3.7.0 present.
+[    0.390928] <host> kernel: DMI: Apple Inc. MacBook Pro (16-inch, M1 Max)/J316c, BIOS aura 1.0.0b23 / U-Boot 2026.07-aurora-src.20261220091928-ge0389 07/01/2026
+[    0.390933] <host> kernel: DMI: Memory slots populated: 1/1
+[    0.390939] <host> kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.390945] <host> kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.390952] <host> kernel: audit: initializing netlink subsys (disabled)
+[    0.390957] <host> kernel: audit: type=2000 audit(0.009:1): state=initialized audit_enabled=0 res=1
+[    0.390963] <host> kernel: thermal_sys: Registered thermal governor 'fair_share'
+[    0.390970] <host> kernel: thermal_sys: Registered thermal governor 'bang_bang'
+[    0.390975] <host> kernel: thermal_sys: Registered thermal governor 'step_wise'
+[    0.390981] <host> kernel: thermal_sys: Registered thermal governor 'user_space'
+[    0.390986] <host> kernel: thermal_sys: Registered thermal governor 'power_allocator'
+[    0.390992] <host> kernel: cpuidle: using governor ladder
+[    0.390998] <host> kernel: cpuidle: using governor menu
+[    0.391019] <host> kernel: hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.391025] <host> kernel: ASID allocator initialised with 256 entries
+[    0.391030] <host> kernel: Serial: AMBA PL011 UART driver
+[    0.391036] <host> kernel: /soc/cio@701ac0000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@38/connector
+[    0.391042] <host> kernel: /soc/i2c@39b040000/usb-pd@38/connector: Fixed dependency cycle(s) with /soc/cio@701ac0000
+[    0.391048] <host> kernel: /soc/dcp@289c00000/typec-routes/route@0: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@38/connector
+[    0.391054] <host> kernel: /soc/i2c@39b040000/usb-pd@38/connector: Fixed dependency cycle(s) with /soc/dcp@289c00000/typec-routes/route@0
+[    0.391060] <host> kernel: /soc/dcp@28cc00000/typec-routes/route@0: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@38/connector
+[    0.391067] <host> kernel: /soc/i2c@39b040000/usb-pd@38/connector: Fixed dependency cycle(s) with /soc/dcp@28cc00000/typec-routes/route@0
+[    0.391072] <host> kernel: /soc/usb@702280000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@38/connector
+[    0.391078] <host> kernel: /soc/phy@703000000: Fixed dependency cycle(s) with /soc/usb@702280000
+[    0.391084] <host> kernel: /soc/phy@703000000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@38/connector
+[    0.391093] <host> kernel: /soc/i2c@39b040000/usb-pd@38/connector: Fixed dependency cycle(s) with /soc/phy@703000000
+[    0.391099] <host> kernel: /soc/usb@702280000: Fixed dependency cycle(s) with /soc/phy@703000000
+[    0.391105] <host> kernel: /soc/i2c@39b040000/usb-pd@38/connector: Fixed dependency cycle(s) with /soc/usb@702280000
+[    0.391110] <host> kernel: /soc/cio@b01ac0000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3f/connector
+[    0.391116] <host> kernel: /soc/i2c@39b040000/usb-pd@3f/connector: Fixed dependency cycle(s) with /soc/cio@b01ac0000
+[    0.391122] <host> kernel: /soc/dcp@289c00000/typec-routes/route@1: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3f/connector
+[    0.391128] <host> kernel: /soc/i2c@39b040000/usb-pd@3f/connector: Fixed dependency cycle(s) with /soc/dcp@289c00000/typec-routes/route@1
+[    0.391134] <host> kernel: /soc/dcp@28cc00000/typec-routes/route@1: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3f/connector
+[    0.391139] <host> kernel: /soc/i2c@39b040000/usb-pd@3f/connector: Fixed dependency cycle(s) with /soc/dcp@28cc00000/typec-routes/route@1
+[    0.391145] <host> kernel: /soc/usb@b02280000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3f/connector
+[    0.391151] <host> kernel: /soc/phy@b03000000: Fixed dependency cycle(s) with /soc/usb@b02280000
+[    0.391157] <host> kernel: /soc/phy@b03000000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3f/connector
+[    0.391162] <host> kernel: /soc/i2c@39b040000/usb-pd@3f/connector: Fixed dependency cycle(s) with /soc/phy@b03000000
+[    0.391168] <host> kernel: /soc/usb@b02280000: Fixed dependency cycle(s) with /soc/phy@b03000000
+[    0.391174] <host> kernel: /soc/i2c@39b040000/usb-pd@3f/connector: Fixed dependency cycle(s) with /soc/usb@b02280000
+[    0.391180] <host> kernel: /soc/cio@f01ac0000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3b/connector
+[    0.391185] <host> kernel: /soc/i2c@39b040000/usb-pd@3b/connector: Fixed dependency cycle(s) with /soc/cio@f01ac0000
+[    0.391191] <host> kernel: /soc/dcp@289c00000/typec-routes/route@2: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3b/connector
+[    0.391197] <host> kernel: /soc/i2c@39b040000/usb-pd@3b/connector: Fixed dependency cycle(s) with /soc/dcp@289c00000/typec-routes/route@2
+[    0.391203] <host> kernel: /soc/dcp@28cc00000/typec-routes/route@2: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3b/connector
+[    0.391209] <host> kernel: /soc/i2c@39b040000/usb-pd@3b/connector: Fixed dependency cycle(s) with /soc/dcp@28cc00000/typec-routes/route@2
+[    0.391215] <host> kernel: /soc/usb@f02280000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3b/connector
+[    0.391221] <host> kernel: /soc/phy@f03000000: Fixed dependency cycle(s) with /soc/usb@f02280000
+[    0.391227] <host> kernel: /soc/phy@f03000000: Fixed dependency cycle(s) with /soc/i2c@39b040000/usb-pd@3b/connector
+[    0.391233] <host> kernel: /soc/i2c@39b040000/usb-pd@3b/connector: Fixed dependency cycle(s) with /soc/phy@f03000000
+[    0.391238] <host> kernel: /soc/usb@f02280000: Fixed dependency cycle(s) with /soc/phy@f03000000
+[    0.391244] <host> kernel: /soc/i2c@39b040000/usb-pd@3b/connector: Fixed dependency cycle(s) with /soc/usb@f02280000
+[    0.391250] <host> kernel: /soc/pcie@590000000: Fixed dependency cycle(s) with /soc/pcie@590000000
+[    0.391255] <host> kernel: /soc/pcie@590000000/pci@0,0: Fixed dependency cycle(s) with /soc/pcie@590000000/pci@0,0
+[    0.391261] <host> kernel: /soc/pcie@590000000/pci@1,0: Fixed dependency cycle(s) with /soc/pcie@590000000/pci@1,0
+[    0.391267] <host> kernel: /soc/audio-controller@39b540000: Fixed dependency cycle(s) with /soc/dcp@289c00000
+[    0.391273] <host> kernel: /soc/dcp@289c00000: Fixed dependency cycle(s) with /soc/audio-controller@39b540000
+[    0.391279] <host> kernel: /soc/phy@1303000000: Fixed dependency cycle(s) with /soc/dcp@289c00000
+[    0.391285] <host> kernel: /soc/dcp@289c00000: Fixed dependency cycle(s) with /soc/phy@1303000000
+[    0.391291] <host> kernel: /soc/audio-controller@39b580000: Fixed dependency cycle(s) with /soc/dcp@28cc00000
+[    0.391296] <host> kernel: /soc/dcp@28cc00000: Fixed dependency cycle(s) with /soc/audio-controller@39b580000
+[    0.391302] <host> kernel: /soc/usb4-pcie-tunnel-0/pcie@730000000: Fixed dependency cycle(s) with /soc/usb4-pcie-tunnel-0/pcie@730000000
+[    0.391308] <host> kernel: /soc/usb4-pcie-tunnel-0/pcie@730000000/pci@0,0: Fixed dependency cycle(s) with /soc/usb4-pcie-tunnel-0/pcie@730000000/pci@0,0
+[    0.391314] <host> kernel: /soc/usb4-pcie-tunnel-1/pcie@b30000000: Fixed dependency cycle(s) with /soc/usb4-pcie-tunnel-1/pcie@b30000000
+[    0.391320] <host> kernel: /soc/usb4-pcie-tunnel-1/pcie@b30000000/pci@0,0: Fixed dependency cycle(s) with /soc/usb4-pcie-tunnel-1/pcie@b30000000/pci@0,0
+[    0.391326] <host> kernel: /soc/usb4-pcie-tunnel-2/pcie@f30000000: Fixed dependency cycle(s) with /soc/usb4-pcie-tunnel-2/pcie@f30000000
+[    0.391332] <host> kernel: /soc/usb4-pcie-tunnel-2/pcie@f30000000/pci@0,0: Fixed dependency cycle(s) with /soc/usb4-pcie-tunnel-2/pcie@f30000000/pci@0,0
+[    0.391337] <host> kernel: /soc/dcp@289c00000: Fixed dependency cycle(s) with /soc/phy@f03000000
+[    0.391343] <host> kernel: /soc/dcp@289c00000: Fixed dependency cycle(s) with /soc/phy@b03000000
+[    0.391349] <host> kernel: /soc/dcp@289c00000: Fixed dependency cycle(s) with /soc/phy@703000000
+[    0.391355] <host> kernel: /soc/dcp@28cc00000: Fixed dependency cycle(s) with /soc/phy@f03000000
+[    0.391360] <host> kernel: /soc/dcp@28cc00000: Fixed dependency cycle(s) with /soc/phy@b03000000
+[    0.391366] <host> kernel: /soc/dcp@28cc00000: Fixed dependency cycle(s) with /soc/phy@703000000
+[    0.391372] <host> kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.391378] <host> kernel: HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.391384] <host> kernel: HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.391389] <host> kernel: HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.391395] <host> kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.391400] <host> kernel: HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.391406] <host> kernel: iommu: Default domain type: Translated
+[    0.391411] <host> kernel: iommu: DMA domain TLB invalidation policy: strict mode
+[    0.391417] <host> kernel: SCSI subsystem initialized
+[    0.391423] <host> kernel: usbcore: registered new interface driver usbfs
+[    0.391429] <host> kernel: usbcore: registered new interface driver hub
+[    0.391435] <host> kernel: usbcore: registered new device driver usb
+[    0.391440] <host> kernel: pps_core: LinuxPPS API ver. 1 registered
+[    0.391446] <host> kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.391452] <host> kernel: EDAC MC: Ver: 3.0.0
+[    0.391458] <host> kernel: efivars: Registered efivars operations
+[    0.391463] <host> kernel: Advanced Linux Sound Architecture Driver Initialized.
+[    0.391469] <host> kernel: NetLabel: Initializing
+[    0.391474] <host> kernel: NetLabel:  domain hash size = 128
+[    0.391481] <host> kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.391486] <host> kernel: NetLabel:  unlabeled traffic allowed by default
+[    0.391492] <host> kernel: vgaarb: loaded
+[    0.391553] <host> kernel: apple-pmgr-pwrstate 28e080000.power-management:power-controller@360: always-on domain atc3_pcie is off at boot, turning it on
+[    0.391588] <host> kernel: apple-pmgr-pwrstate 292280000.power-management:power-controller@78: always-on domain msg is off at boot, turning it on
+[    0.391617] <host> kernel: apple-pmgr-pwrstate 292280000.power-management:power-controller@a0: always-on domain atc3_usb_aon is off at boot, turning it on
+[    0.391624] <host> kernel: clocksource: Switched to clocksource arch_sys_counter
+[    0.391634] <host> kernel: VFS: Disk quotas dquot_6.6.0
+[    0.391639] <host> kernel: VFS: Dquot-cache hash table entries: 2048 (16384 bytes)
+[    0.391769] <host> kernel: apple-sleep 28e080000.sleep-controller: sleep data derived for this SoC, untested: deep sleep is off (apple_sleep.deep=1 offers it), and a sleep stops before the commit (dry run)
+[    0.391864] <host> kernel: apple-sleep 28e080000.sleep-controller: deep sleep available, not the default: boot object resumes 0
+[    0.391961] <host> kernel: platform 40d100000.video-codec: Adding to iommu group 0
+[    0.392066] <host> kernel: platform 285c04000.ane: Adding to iommu group 1
+[    0.392163] <host> kernel: platform 28e700000.pmp: Adding to iommu group 2
+[    0.392261] <host> kernel: platform 293980000.dma-controller: Adding to iommu group 3
+[    0.392364] <host> kernel: platform 293c00000.aop: Adding to iommu group 4
+[    0.392464] <host> kernel: platform 38bc00000.dcp: Adding to iommu group 5
+[    0.392556] <host> kernel: platform 396400000.sep: Adding to iommu group 6
+[    0.392649] <host> kernel: platform 384000000.isp: Adding to iommu group 7
+[    0.392733] <host> kernel: platform 287080000.avd: Adding to iommu group 8
+[    0.392838] <host> kernel: platform 289c00000.dcp: Adding to iommu group 9
+[    0.392930] <host> kernel: platform soc:display-subsystem: Adding to iommu group 10
+[    0.393035] <host> kernel: platform 28cc00000.dcp: Adding to iommu group 11
+[    0.393133] <host> kernel: platform 702280000.usb: Adding to iommu group 12
+[    0.393231] <host> kernel: platform b02280000.usb: Adding to iommu group 13
+[    0.393328] <host> kernel: platform f02280000.usb: Adding to iommu group 14
+[    0.393428] <host> kernel: platform 311000000.video-codec: Adding to iommu group 15
+[    0.393516] <host> kernel: platform 409000000.jpeg: Adding to iommu group 16
+[    0.393599] <host> kernel: platform 409008000.jpeg: Adding to iommu group 17
+[    0.393693] <host> kernel: platform 40b000000.scaler: Adding to iommu group 18
+[    0.393779] <host> kernel: platform 489000000.video-codec: Adding to iommu group 19
+[    0.393865] <host> kernel: platform 505000000.scaler: Adding to iommu group 20
+[    0.393950] <host> kernel: platform 507100000.video-codec: Adding to iommu group 21
+[    0.393957] <host> kernel: NET: Registered PF_INET protocol family
+[    0.393963] <host> kernel: IP idents hash table entries: 262144 (order: 7, 2097152 bytes, linear)
+[    0.393969] <host> kernel: tcp_listen_portaddr_hash hash table entries: 16384 (order: 4, 262144 bytes, linear)
+[    0.393975] <host> kernel: Table-perturb hash table entries: 65536 (order: 4, 262144 bytes, linear)
+[    0.393982] <host> kernel: TCP established hash table entries: 262144 (order: 7, 2097152 bytes, linear)
+[    0.393988] <host> kernel: TCP bind hash table entries: 65536 (order: 7, 2097152 bytes, linear)
+[    0.393993] <host> kernel: TCP: Hash tables configured (established 262144 bind 65536)
+[    0.393999] <host> kernel: MPTCP token hash table entries: 32768 (order: 6, 786432 bytes, linear)
+[    0.394011] <host> kernel: UDP hash table entries: 16384 (order: 6, 1048576 bytes, linear)
+[    0.394017] <host> kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.394023] <host> kernel: RPC: Registered named UNIX socket transport module.
+[    0.394028] <host> kernel: RPC: Registered udp transport module.
+[    0.394034] <host> kernel: RPC: Registered tcp transport module.
+[    0.394039] <host> kernel: RPC: Registered tcp-with-tls transport module.
+[    0.394045] <host> kernel: RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.394050] <host> kernel: PCI: CLS 0 bytes, default 64
+[    0.394056] <host> kernel: Trying to unpack rootfs image as initramfs...
+[    0.394061] <host> kernel: kvm [1]: nv: 571 coarse grained trap handlers
+[    0.394067] <host> kernel: kvm [1]: nv: 710 fine grained trap handlers
+[    0.394073] <host> kernel: kvm [1]: IPA Size Limit: 42 bits
+[    0.394078] <host> kernel: kvm [1]: Non-architectural vgic, tainting kernel
+[    0.394084] <host> kernel: kvm [1]: GICv3: no GICV resource entry
+[    0.394089] <host> kernel: kvm [1]: disabling GICv2 emulation
+[    0.394095] <host> kernel: kvm [1]: GICv3 sysreg trapping enabled ([G0G1D], reduced performance)
+[    0.394101] <host> kernel: kvm [1]: GIC system register CPU interface enabled
+[    0.394106] <host> kernel: kvm [1]: vgic interrupt IRQ33
+[    0.394112] <host> kernel: kvm [1]: VHE mode initialized successfully
+[    0.394117] <host> kernel: Initialise system trusted keyrings
+[    0.394123] <host> kernel: workingset: timestamp_bits=46 (anon: 41) max_order=21 bucket_order=0 (anon: 0)
+[    0.394129] <host> kernel: NFS: Registering the id_resolver key type
+[    0.394134] <host> kernel: Key type id_resolver registered
+[    0.394140] <host> kernel: Key type id_legacy registered
+[    0.394146] <host> kernel: nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    0.394151] <host> kernel: nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    0.394157] <host> kernel: cryptd: max_cpu_qlen set to 1000
+[    0.394163] <host> kernel: NET: Registered PF_ALG protocol family
+[    0.394168] <host> kernel: Key type asymmetric registered
+[    0.394174] <host> kernel: Asymmetric key parser 'x509' registered
+[    0.394179] <host> kernel: Asymmetric key parser 'pkcs8' registered
+[    0.394185] <host> kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    0.394192] <host> kernel: io scheduler mq-deadline registered
+[    0.394198] <host> kernel: io scheduler kyber registered
+[    0.394203] <host> kernel: io scheduler bfq registered
+[    0.394209] <host> kernel: ledtrig-cpu: registered to indicate activity on CPUs
+[    0.394302] <host> kernel: apple-pmgr-clocks clock-controller: registered 208 clocks (173 clkcfg, 5 nco) for 1 die(s) (base die 0, mmio=ro)
+[    0.394391] <host> kernel: apple-pmgr-misc 28e20c000.power-management: PMP manages fabric and DCS p-states
+[    0.394399] <host> kernel: aurora: boot chain unverified, advisory (6 measurements, last stage stage1/off, stage1 dev, uefi secure boot off, lockdown from it: no)
+[    0.394487] <host> kernel: apple-pmp-report 28e3c0000.pmp_report: memory floor 0x2002000300000000: waiting for the PMP before admission
+[    0.394495] <host> kernel: 39b200000.serial: ttySAC0 MMIO32:0x000000039b200000 (irq = 84, base_baud = 0) is a APPLE S5L
+[    0.394501] <host> kernel: 29252c000.serial: ttyDC0 MMIO32:0x000000029252c000 (irq = 0, base_baud = 0) is a Apple DockChannel UART
+[    0.394507] <host> kernel: [drm] Initialized simpledrm 1.0.0 for 107d1acc000.framebuffer on minor 0
+[    0.394513] <host> kernel: fbcon: Deferring console take-over
+[    0.394606] <host> kernel: simple-framebuffer 107d1acc000.framebuffer: [drm] fb0: simpledrmdrmfb frame buffer device
+[    0.394614] <host> kernel: mousedev: PS/2 mouse device common for all mice
+[    0.394620] <host> kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    0.394626] <host> kernel: device-mapper: uevent: version 1.0.3
+[    0.394632] <host> kernel: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[    0.394638] <host> kernel: hid: raw HID events driver (C) Jiri Kosina
+[    0.394643] <host> kernel: watchdog: NMI not fully supported
+[    0.394649] <host> kernel: watchdog: Hard watchdog permanently disabled
+[    0.394655] <host> kernel: hw perfevents: enabled with apple_icestorm_pmu PMU driver, 10 (0,000003ff) counters available
+[    0.394661] <host> kernel: hw perfevents: enabled with apple_firestorm_pmu PMU driver, 10 (0,000003ff) counters available
+[    0.394772] <host> kernel: apple-pmu-rtc 2920a1300.spmi:pmic@f:rtc: registered as rtc1
+[    0.394780] <host> kernel: Initializing XFRM netlink socket
+[    0.394785] <host> kernel: NET: Registered PF_INET6 protocol family
+[    0.394791] <host> kernel: Segment Routing with IPv6
+[    0.394797] <host> kernel: In-situ OAM (IOAM) with IPv6
+[    0.394802] <host> kernel: mip6: Mobile IPv6
+[    0.394808] <host> kernel: NET: Registered PF_PACKET protocol family
+[    0.394813] <host> kernel: Key type dns_resolver registered
+[    0.394819] <host> kernel: registered taskstats version 1
+[    0.394825] <host> kernel: Loading compiled-in X.509 certificates
+[    0.394832] <host> kernel: Freeing initrd memory: 44112K
+[    0.394838] <host> kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 7c0393d32c316c82b90a2290c3b2a991abf8a368'
+[    0.394843] <host> kernel: Key type .fscrypt registered
+[    0.394849] <host> kernel: Key type fscrypt-provisioning registered
+[    0.394854] <host> kernel: Key type encrypted registered
+[    0.394860] <host> kernel: ima: No TPM chip found, activating TPM-bypass!
+[    0.394866] <host> kernel: ima: Allocated hash algorithm: sha256
+[    0.394871] <host> kernel: integrity: secureboot mode disabled
+[    0.394877] <host> kernel: ima: No architecture policies found
+[    0.394968] <host> kernel: platform 39b400000.dma-controller: Adding to iommu group 22
+[    0.395063] <host> kernel: platform 39bc00000.sio: Adding to iommu group 23
+[    0.395150] <host> kernel: platform 39b060000.crypto: Adding to iommu group 24
+[    0.395245] <host> kernel: macsmc-rtc macsmc-rtc: registered as rtc0
+[    0.395331] <host> kernel: macsmc-rtc macsmc-rtc: setting system clock to 2026-12-20T22:01:37 UTC (1797804097)
+[    0.395339] <host> kernel: clk: Disabling unused clocks
+[    0.395344] <host> kernel: PM: genpd: Disabling unused power domains
+[    0.395350] <host> kernel: ALSA device list:
+[    0.395355] <host> kernel:   No soundcards found.
+[    0.395361] <host> kernel: Freeing unused kernel memory: 2304K
+[    0.395366] <host> kernel: Checked W+X mappings: passed, no W+X pages found
+[    0.395372] <host> kernel: Run /init as init process
+[    0.395377] <host> kernel:   with arguments:
+[    0.395383] <host> kernel:     /init
+[    0.395389] <host> kernel:     rhgb
+[    0.395395] <host> kernel:   with environment:
+[    0.395400] <host> kernel:     HOME=/
+[    0.395406] <host> kernel:     TERM=linux
+[    0.395412] <host> systemd[1]: Successfully made /usr/ read-only.
+[    0.395421] <host> systemd[1]: systemd 262.2-1.fc45 running in system mode (+PAM +AUDIT +SELINUX -APPARMOR +IMA +IPE +SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +LIBARCHIVE)
+[    0.395428] <host> systemd[1]: Detected architecture arm64.
+[    0.395435] <host> systemd[1]: Running in initrd.
+[    0.395441] <host> systemd[1]: Hostname set to <<host>>.
+[    0.395447] <host> systemd[1]: bpf-restrict-fs: LSM BPF program attached
+[    0.395458] <host> systemd[1]: Queued start job for default target initrd.target.
+[    0.395465] <host> systemd[1]: Expecting device dev-disk-by\x2duuid-<uuid>.device - /dev/disk/by-uuid/<uuid>...
+[    0.395472] <host> systemd[1]: Reached target initrd-usr-fs.target - Initrd /usr File System.
+[    0.395478] <host> systemd[1]: Reached target slices.target - Slice Units.
+[    0.395484] <host> systemd[1]: Reached target swap.target - Swaps.
+[    0.395490] <host> systemd[1]: Reached target timers.target - Timer Units.
+[    0.395496] <host> systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[    0.395503] <host> systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[    0.395509] <host> systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[    0.395516] <host> systemd[1]: Listening on systemd-udevd-varlink.socket - udev Varlink Socket.
+[    0.395522] <host> systemd[1]: Reached target sockets.target - Socket Units.
+[    0.395528] <host> systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+[    0.395535] <host> systemd[1]: memstrack.service - Memstrack Anylazing Service skipped, no trigger condition checks were met.
+[    0.395541] <host> systemd[1]: Starting systemd-journald.service - Journal Service...
+[    0.395547] <host> systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[    0.395554] <host> systemd[1]: systemd-pcrphase-initrd.service - TPM PCR Barrier (initrd) skipped, unmet condition check ConditionSecurity=measured-os
+[    0.395560] <host> systemd[1]: Starting systemd-vconsole-setup.service - Virtual Console Setup...
+[    0.395566] <host> systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+[    0.395573] <host> systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[    0.395579] <host> kernel: i2c_dev: i2c /dev entries driver
+[    0.395585] <host> kernel: fuse: init (API version 7.46)
+[    0.395591] <host> systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+[    0.395597] <host> systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+[    0.395603] <host> systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+[    0.395610] <host> systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+[    0.395630] <host> systemd-journald[192]: Collecting audit messages is disabled.
+[    0.395647] <host> systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+[    0.395653] <host> systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+[    0.395660] <host> systemd[1]: Reached target local-fs-pre.target - Preparation for Local File Systems.
+[    0.395667] <host> systemd[1]: Reached target local-fs.target - Local File Systems.
+[    0.396029] <host> systemd[1]: Started systemd-journald.service - Journal Service.
+[    0.542024] <host> kernel: nvme-apple 393cc0000.nvme: RTKit: syslog message: apcie.c:954: power up done[0]: PMU=Ocarina, PWR=0
+[    0.542184] <host> kernel: nvme-apple 393cc0000.nvme: RTKit: syslog message: apcie.c:954: power up done[1]: PMU=Ocarina, PWR=0
+[    0.558018] <host> kernel: nvme nvme0: passthrough uses implicit buffer lengths
+[    0.561013] <host> kernel:  nvme0n1: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12
+[    0.771035] <host> kernel: apple_aop 293c00000.aop: Validated external data region at IOVA 0x40000, size 0x4000
+[    0.781021] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: AOP_oslog_init.cpp:112: Start AOP OSLog init
+[    0.782012] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: P_os_log_support.cpp:98: AOP os log initialized
+[    0.806027] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: ALSVD6286.cpp:142: [ALS1] VD6286 -- Found device with ID: 0x1c, chipID=0x54e0dd7, cfsn=0x701054e0d
+[    0.806146] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: ALSVD6286.cpp:147: [ALS1] VD6286 device found. Calibration Override:0
+[    0.819047] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: iggerController.cpp:118: VTCntl::ConfigBufferSize = 40960
+[    0.819170] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: ClientInfo.cpp:185: exp "inCallbackAction(it.key(), inRef)" fail, RunActionOnClientManagers(), ln 1
+[    0.824029] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: udioPDMNodeBase.cpp:167: PDMDev<pdm0> wake notification. Prev AP state 1
+[    0.828011] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: iggerController.cpp:136: VoiceTrig ready!! <AppleAOPVoiceTriggerController v600.15 built: Oct  3 202613:
+[    0.828138] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: ClientInfo.cpp:185: exp "inCallbackAction(it.key(), inRef)" fail, RunActionOnClientManagers(), ln 1
+[    0.828237] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: Controller.cpp:155: RTKitAudioFramework v610.1 ('cntl' built Oct  3 2026 13:47:50) ready!! {12 node
+[    0.828394] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: SPU_init.cpp:548: ===( AOP IS READY )===
+[    0.838010] <host> kernel: aop_voicetrigger aop_voicetrigger.7.auto: engine state 0x72656479
+[    0.858017] <host> kernel: raid6: using neon recovery algorithm
+[    0.858042] <host> kernel: raid6: skipped pq benchmark and selected neonx8
+[    0.859008] <host> kernel: xor: measuring software checksum speed
+[    0.859025] <host> kernel:    eor3            : 60904 MB/sec
+[    0.859034] <host> kernel:    32regs          : 45889 MB/sec
+[    0.860006] <host> kernel:    8regs           : 38423 MB/sec
+[    0.860018] <host> kernel: xor: using function: eor3 (60904 MB/sec)
+[    0.883022] <host> kernel: Btrfs loaded, zoned=yes, fsverity=no
+[    0.978011] <host> kernel: apple-display-crossbar 70304c000.mux: Switched dpphy to disconnected state
+[    0.979244] <host> kernel: apple-display-crossbar 70304c000.mux: Switched dpin0 to disconnected state
+[    0.983858] <host> kernel: apple-display-crossbar 70304c000.mux: Switched dpin1 to disconnected state
+[    0.988038] <host> kernel: apple-display-crossbar b0304c000.mux: Switched dpphy to disconnected state
+[    0.991942] <host> kernel: apple-display-crossbar b0304c000.mux: Switched dpin0 to disconnected state
+[    0.996766] <host> kernel: apple-display-crossbar b0304c000.mux: Switched dpin1 to disconnected state
+[    1.002183] <host> kernel: cpu cpu0: EM: created perf domain
+[    1.010687] <host> kernel: apple-display-crossbar f0304c000.mux: Switched dpphy to disconnected state
+[    1.011982] <host> kernel: apple-display-crossbar f0304c000.mux: Switched dpin0 to disconnected state
+[    1.012101] <host> kernel: apple-display-crossbar f0304c000.mux: Switched dpin1 to disconnected state
+[    1.012703] <host> kernel: cpu cpu2: EM: created perf domain
+[    1.013189] <host> kernel: apple-display-crossbar 130304c000.mux: Switched dpphy to disconnected state
+[    1.013371] <host> kernel: apple-display-crossbar 130304c000.mux: Switched dpin0 to disconnected state
+[    1.014121] <host> kernel: apple-display-crossbar 130304c000.mux: Switched dpin1 to disconnected state
+[    1.014542] <host> kernel: cpu cpu6: EM: created perf domain
+[    1.014857] <host> kernel: energy_model: updating cpu0 cpu_cap=456 old capacity=714
+[    1.014864] <host> kernel: ane 285c04000.ane: DART containment armed: 0
+[    1.015215] <host> kernel: [drm] Initialized ane 1.0.0 for 285c04000.ane on minor 0
+[    1.015220] <host> kernel: ane 285c04000.ane: loaded ane
+[    1.015496] <host> kernel: apple-sio 39bc00000.sio: SIO protocol v10
+[    1.047008] <host> kernel: macsmc-reboot macsmc-reboot: Last shutdown cause (MESS): 0x2a
+[    1.056417] <host> kernel: macsmc-reboot macsmc-reboot: Handling reboot and poweroff requests via SMC
+[    1.062701] <host> kernel: apple_pmp 28e700000.pmp: PMP firmware and endpoint ready
+[    1.069012] <host> kernel: macsmc-gpio macsmc-gpio: First GPIO key: gP01 (0x67503031)
+[    1.088026] <host> kernel: apple-admac 293980000.dma-controller: Audio DMA Controller
+[    1.094037] <host> kernel: apple-admac 39b400000.dma-controller: Audio DMA Controller
+[    1.106017] <host> kernel: pcie-apple 590000000.pcie: host bridge /soc/pcie@590000000 ranges:
+[    1.106385] <host> kernel: pcie-apple 590000000.pcie:      MEM 0x05a0000000..0x05bfffffff -> 0x05a0000000
+[    1.106641] <host> kernel: pcie-apple 590000000.pcie:      MEM 0x05c0000000..0x05ffffffff -> 0x00c0000000
+[    1.414130] <host> kernel: apple_pmp 28e700000.pmp: RTKit: syslog message: io.cpp:61: PMP started
+[    1.524279] <host> kernel: pcie-apple 590000000.pcie: ECAM at [mem 0x590000000-0x590ffffff] for [bus 00-04]
+[    1.524696] <host> kernel: pcie-apple 590000000.pcie: PCI host bridge to bus 0000:00
+[    1.524885] <host> kernel: pci_bus 0000:00: root bus resource [bus 00-04]
+[    1.525155] <host> kernel: pci_bus 0000:00: root bus resource [mem 0x5a0000000-0x5bfffffff pref]
+[    1.525329] <host> kernel: pci_bus 0000:00: root bus resource [mem 0x5c0000000-0x5ffffffff] (bus address [0xc0000000-0xffffffff])
+[    1.525501] <host> kernel: pci 0000:00:00.0: [106b:100c] type 01 class 0x060400 PCIe Root Port
+[    1.525742] <host> kernel: pci 0000:00:00.0: PCI bridge to [bus 01]
+[    1.525933] <host> kernel: pci 0000:00:00.0: PME# supported from D0 D3hot D3cold
+[    1.526230] <host> kernel: OF: /soc/pcie@590000000: no iommu-map translation for id 0x0 on (null)
+[    1.526257] <host> kernel: pci 0000:00:01.0: [106b:100c] type 01 class 0x060400 PCIe Root Port
+[    1.526600] <host> kernel: pci 0000:00:01.0: PCI bridge to [bus 02]
+[    1.526904] <host> kernel: pci 0000:00:01.0: PME# supported from D0 D3hot D3cold
+[    1.527228] <host> kernel: OF: /soc/pcie@590000000: no iommu-map translation for id 0x8 on (null)
+[    1.530069] <host> kernel: pci 0000:01:00.0: [14e4:4433] type 00 class 0x028000 PCIe Endpoint
+[    1.530463] <host> kernel: pci 0000:01:00.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[    1.530801] <host> kernel: pci 0000:01:00.0: BAR 2 [mem 0x00000000-0x00ffffff 64bit]
+[    1.531149] <host> kernel: pci 0000:01:00.0: supports D1 D2
+[    1.531476] <host> kernel: pci 0000:01:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[    1.532690] <host> kernel: pci 0000:01:00.0: Adding to iommu group 25
+[    1.532888] <host> kernel: pci 0000:01:00.1: [14e4:5f71] type 00 class 0x028000 PCIe Endpoint
+[    1.533188] <host> kernel: pci 0000:01:00.1: BAR 0 [mem 0x00000000-0x00007fff 64bit]
+[    1.533516] <host> kernel: pci 0000:01:00.1: BAR 2 [mem 0x00000000-0x003fffff 64bit]
+[    1.533840] <host> kernel: pci 0000:01:00.1: supports D1 D2
+[    1.535172] <host> kernel: pci 0000:01:00.1: PME# supported from D0 D1 D2 D3hot D3cold
+[    1.535499] <host> kernel: pci 0000:01:00.1: Adding to iommu group 25
+[    1.535822] <host> kernel: pci 0000:01:00.0: ASPM: default states L1
+[    1.536161] <host> kernel: pci_bus 0000:01: busn_res: [bus 01-04] end is updated to 01
+[    1.536506] <host> kernel: pci 0000:02:00.0: [17a0:9755] type 00 class 0x080501 PCIe Endpoint
+[    1.536877] <host> kernel: pci 0000:02:00.0: BAR 0 [mem 0x00000000-0x00000fff]
+[    1.538320] <host> kernel: pci 0000:02:00.0: supports D1 D2
+[    1.538566] <host> kernel: pci 0000:02:00.0: PME# supported from D1 D2 D3hot D3cold
+[    1.538799] <host> kernel: pci 0000:02:00.0: Adding to iommu group 26
+[    1.539053] <host> kernel: pci 0000:02:00.0: ASPM: default states L1
+[    1.539286] <host> kernel: pci_bus 0000:02: busn_res: [bus 02-04] end is updated to 02
+[    1.539550] <host> kernel: pci 0000:00:00.0: bridge window [mem 0x5c0000000-0x5c14fffff]: assigned
+[    1.539779] <host> kernel: pci 0000:00:01.0: bridge window [mem 0x5c1500000-0x5c15fffff]: assigned
+[    1.540019] <host> kernel: pci 0000:01:00.0: BAR 2 [mem 0x5c0000000-0x5c0ffffff 64bit]: assigned
+[    1.540257] <host> kernel: pci 0000:01:00.1: BAR 2 [mem 0x5c1000000-0x5c13fffff 64bit]: assigned
+[    1.540492] <host> kernel: pci 0000:01:00.0: BAR 0 [mem 0x5c1400000-0x5c140ffff 64bit]: assigned
+[    1.540727] <host> kernel: pci 0000:01:00.1: BAR 0 [mem 0x5c1410000-0x5c1417fff 64bit]: assigned
+[    1.540961] <host> kernel: pci 0000:00:00.0: PCI bridge to [bus 01]
+[    1.573899] <host> kernel: pci 0000:00:00.0:   bridge window [mem 0x5c0000000-0x5c14fffff]
+[    1.587701] <host> kernel: pci 0000:02:00.0: BAR 0 [mem 0x5c1500000-0x5c1500fff]: assigned
+[    1.592738] <host> kernel: pci 0000:00:01.0: PCI bridge to [bus 02]
+[    1.601549] <host> kernel: pci 0000:00:01.0:   bridge window [mem 0x5c1500000-0x5c15fffff]
+[    1.607628] <host> kernel: pci_bus 0000:00: resource 4 [mem 0x5a0000000-0x5bfffffff pref]
+[    1.607845] <host> kernel: pci_bus 0000:00: resource 5 [mem 0x5c0000000-0x5ffffffff]
+[    1.609528] <host> kernel: pci_bus 0000:01: resource 1 [mem 0x5c0000000-0x5c14fffff]
+[    1.611737] <host> kernel: pci_bus 0000:02: resource 1 [mem 0x5c1500000-0x5c15fffff]
+[    1.611911] <host> kernel: OF: /soc/pcie@590000000: no iommu-map translation for id 0x0 on (null)
+[    1.611923] <host> kernel: pcieport 0000:00:00.0: PME: Signaling with IRQ 144
+[    1.612173] <host> kernel: pcieport 0000:00:00.0: AER: enabled with IRQ 144
+[    1.615409] <host> kernel: OF: /soc/pcie@590000000: no iommu-map translation for id 0x8 on (null)
+[    1.615600] <host> kernel: pcieport 0000:00:01.0: PME: Signaling with IRQ 146
+[    1.615731] <host> kernel: pcieport 0000:00:01.0: AER: enabled with IRQ 146
+[    1.616439] <host> kernel: pcieport 0000:00:01.0: mask Replay Timer Timeout Correctable Errors due to 0000:02:00.0 hardware defect
+[    1.617446] <host> kernel: pci 0000:01:00.0: default LTR max snoop/no-snoop set to 3.146 ms (0x10031003)
+[    1.618039] <host> kernel: pci 0000:02:00.0: default LTR max snoop/no-snoop set to 3.146 ms (0x10031003)
+[    1.618605] <host> kernel: apple-sio-aes-crypto 39b060000.crypto: will run requests pump with realtime priority
+[    1.618838] <host> kernel: apple-sio-aes-crypto 39b060000.crypto: AES engine rev 3 ready (readiness 0x00003f80, 32-bit DMA, ECB/CBC/CTR, priority 150)
+[    1.620387] <host> kernel: apple-display-crossbar 130304c000.mux: Switched dpphy to dispext0,0
+[    1.620555] <host> kernel: apple-dcp 289c00000.dcp: typec_mux_set() returned: 0
+[    1.620873] <host> kernel: apple-dcp 38bc00000.dcp: Detected display with notch of 74 pixel (shown)
+[    1.620991] <host> kernel: platform 38bc00000.dcp:piodma: Adding to iommu group 27
+[    1.623114] <host> kernel: apple-drm soc:display-subsystem: bound 38bc00000.dcp (ops dcp_comp_ops [appledrm])
+[    1.623279] <host> kernel: platform 289c00000.dcp:piodma: Adding to iommu group 28
+[    1.623392] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: ck_PCC2DBlm_v5.cpp:4267: IOMFB LACS_ERROR: DCP took too long to respond to LAS stats
+[    1.623486] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: ck_PCC2DBlm_v5.cpp:4307: IOMFB: BLM LTS data hasn't been read in more than 10 secs
+[    1.626017] <host> kernel: apple-drm soc:display-subsystem: bound 289c00000.dcp (ops dcp_comp_ops [appledrm])
+[    1.627004] <host> kernel: input: Apple HDMI HDMI/DP as /devices/platform/soc/39b540000.audio-controller/sound/card8/input0
+[    1.628195] <host> kernel: apple-drm soc:display-subsystem: bound 39b540000.audio-controller (ops dcpaud_comp_ops [appledrm])
+[    1.628496] <host> kernel: platform 28cc00000.dcp:piodma: Adding to iommu group 29
+[    1.631014] <host> kernel: apple-drm soc:display-subsystem: bound 28cc00000.dcp (ops dcp_comp_ops [appledrm])
+[    1.634005] <host> kernel: input: Apple USB-C DisplayPort HDMI/DP as /devices/platform/soc/39b580000.audio-controller/sound/card9/input1
+[    1.636008] <host> kernel: apple-drm soc:display-subsystem: bound 39b580000.audio-controller (ops dcpaud_comp_ops [appledrm])
+[    1.643008] <host> kernel: apple-dcp 38bc00000.dcp: AFK[ep:20]: failed to extract init props: -2
+[    1.643148] <host> kernel: apple-dcp 38bc00000.dcp: AFK[ep:20]: failed to extract init props: -2
+[    1.651012] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: PPipeDCP_H13P.cpp:15561: IOMFB updateFrequencies EDT ERROR: getClockFrequency(0) (237333328) < videoClock 521064960! Giving up on frequencies.
+[    1.652085] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: UPPipeDCP_H13P.cpp:1720: IOMFB: videoClock is zero, defaulting to 521065000
+[    1.654011] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: PPipeDCP_H13P.cpp:15774: 
+                                DCP: [RIN] Not enabling kIOMFBSupportRelbufInfoCb for clients
+[    1.656025] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: PPipeDCP_H13P.cpp:15561: IOMFB updateFrequencies EDT ERROR: getClockFrequency(0) (237333328) < videoClock 521064960! Giving up on frequencies.
+[    1.659056] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: CAHandler.cpp:257: IOMFB load_ca_data: Unrecognized data version 0 (expected 1 or 2)
+[    1.672013] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:3293: IOMFB:create_default_fb_surface: Creating default FB surface failed - width = 3456, height = 2234
+[    1.674033] <host> kernel: apple-dcp 28cc00000.dcp: RTKit: syslog message: PPipeDCP_H13P.cpp:15774: 
+                                DCP: [RIN] Not enabling kIOMFBSupportRelbufInfoCb for clients
+[    1.674127] <host> kernel: apple-dcp 289c00000.dcp: RTKit: syslog message: PPipeDCP_H13P.cpp:15774: 
+                                DCP: [RIN] Not enabling kIOMFBSupportRelbufInfoCb for clients
+[    1.674236] <host> kernel: apple-dcp 28cc00000.dcp: RTKit: syslog message: ck_Config_H13P.cpp:2056: program_frame_size: timing not valid, can't set VidClkFreq/InVidClkFreq
+[    1.674320] <host> kernel: apple-dcp 289c00000.dcp: RTKit: syslog message: ck_Config_H13P.cpp:2056: program_frame_size: timing not valid, can't set VidClkFreq/InVidClkFreq
+[    1.679050] <host> kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: ck_PCC2DBlm_v5.cpp:4267: IOMFB LACS_ERROR: DCP took too long to respond to LAS stats
+[    1.686796] <host> kernel: apple-dcp 289c00000.dcp: dcp_fixed_hdmi_reconnect: DP2HDMI HPD connected:0
+[    1.703036] <host> kernel: [drm] Initialized apple 1.0.0 for soc:display-subsystem on minor 1
+[    1.705039] <host> kernel: fbcon: Deferring console take-over
+[    1.705049] <host> kernel: apple-drm soc:display-subsystem: [drm] fb0: appledrmfb frame buffer device
+[    1.747043] <host> kernel: drm_aurora 406400000.gpu: Tier 3 firmware 27.2 booted (Apple G13C (M1 Max), 4 clusters x 8 cores, idle_off=true, auto_pm=enabled)
+[    1.747582] <host> kernel: [drm] Initialized aurora-agx 3.3.0 for 406400000.gpu on minor 0
+[    1.747611] <host> kernel: drm_aurora 406400000.gpu: Aurora GPU probe [5/5]: Apple G13C (M1 Max) ready (tier=1, hal=100, asids=1..=63, firmware profile 27.2.0, DT apple,firmware-version present)
+[    1.776052] <host> kernel: spi-hid-apple-of spi2.0: limiting the number of devices to 4
+[    1.790054] <host> kernel: input: Apple SPI Keyboard as /devices/platform/soc/39b10c000.spi/spi_master/spi2/spi2.0/001C:05AC:0343.0001/input/input2
+[    1.806022] <host> kernel: hid-generic 001C:05AC:0343.0001: input,hidraw0: SPI HID v3.52 Keyboard [Apple SPI Keyboard] on spi2.0 (1)
+[    1.806364] <host> kernel: input: Apple SPI Trackpad Mouse as /devices/platform/soc/39b10c000.spi/spi_master/spi2/spi2.0/001C:05AC:0343.0002/input/input3
+[    1.811028] <host> kernel: hid-generic 001C:05AC:0343.0002: input,hidraw1: SPI HID v3.52 Mouse [Apple SPI Trackpad] on spi2.0 (2)
+[    1.811372] <host> kernel: hid-generic 001C:05AC:0343.0003: hidraw2: SPI HID v3.52 Device [Apple SPI Actuator] on spi2.0 (3)
+[    1.980146] <host> kernel: sdhci-pci 0000:02:00.0: SDHCI controller found [17a0:9755] (rev 1)
+[    1.980717] <host> kernel: sdhci-pci 0000:02:00.0: enabling device (0000 -> 0002)
+[    1.989047] <host> kernel: input: Apple SPI Keyboard as /devices/platform/soc/39b10c000.spi/spi_master/spi2/spi2.0/001C:05AC:0343.0001/input/input4
+[    2.009754] <host> kernel: mmc0: SDHCI controller on PCI [0000:02:00.0] using ADMA 64-bit
+[    2.026028] <host> kernel: apple 001C:05AC:0343.0001: input,hidraw0: SPI HID v3.52 Keyboard [Apple SPI Keyboard] on spi2.0 (1)
+[    2.030017] <host> kernel: hid-apple-mtp-haptic 001C:05AC:0343.0003: hidraw2: SPI HID v3.52 Device [Apple SPI Actuator] on spi2.0 (3)
+[    2.046023] <host> kernel: input: Apple SPI Trackpad Force Click as /devices/platform/soc/39b10c000.spi/spi_master/spi2/spi2.0/001C:05AC:0343.0002/input/input6
+[    2.046066] <host> kernel: magicmouse 001C:05AC:0343.0002: initialised MTP haptics
+[    2.046382] <host> kernel: input: Apple SPI Trackpad as /devices/platform/soc/39b10c000.spi/spi_master/spi2/spi2.0/001C:05AC:0343.0002/input/input5
+[    2.050174] <host> kernel: magicmouse 001C:05AC:0343.0002: input,hidraw1: SPI HID v3.52 Mouse [Apple SPI Trackpad] on spi2.0 (2)
+[    2.144042] <host> kernel: apple-pmp-report 28e3c0000.pmp_report: memory floor owner admitted: PACC0 update +0x10848, CPU clients 3, initial 0x0, DVFS-STATE 0x20000000000/0x0/0x20000000000/0x0; governor 0x2002000300000000 cpu>=80% gpu>=40% x2 hold 500 ms
+[    2.154035] <host> kernel: EXT4-fs (nvme0n1p9): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
+[    2.162283] <host> kernel: EXT4-fs (nvme0n1p9): mounted filesystem <uuid> r/w with ordered data mode. Quota mode: none.
+[    2.182020] <host> kernel: EXT4-fs (nvme0n1p9): unmounting filesystem <uuid>.
+[    2.230023] <host> kernel: BTRFS: device label AURORA_ROOT devid 1 transid 1437 /dev/nvme0n1p10 (259:10) scanned by mount (879)
+[    2.231047] <host> kernel: BTRFS info (device nvme0n1p10): first mount of filesystem <uuid>
+[    2.231071] <host> kernel: BTRFS info (device nvme0n1p10): using crc32c checksum algorithm
+[    2.239020] <host> kernel: BTRFS info (device nvme0n1p10): enabling ssd optimizations
+[    2.239039] <host> kernel: BTRFS info (device nvme0n1p10): turning on async discard
+[    2.239051] <host> kernel: BTRFS info (device nvme0n1p10): enabling free space tree
+[    2.583036] <host> systemd-journald[192]: Received SIGTERM from PID 1 (systemd).
+[    3.209328] <host> kernel: audit: type=1404 audit(1797804099.843:2): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[    3.209366] <host> kernel: SELinux:  Permission firmware_load in class system not defined in policy.
+[    3.209376] <host> kernel: SELinux:  Permission kexec_image_load in class system not defined in policy.
+[    3.209389] <host> kernel: SELinux:  Permission kexec_initramfs_load in class system not defined in policy.
+[    3.209396] <host> kernel: SELinux:  Permission policy_load in class system not defined in policy.
+[    3.209404] <host> kernel: SELinux:  Permission x509_certificate_load in class system not defined in policy.
+[    3.209412] <host> kernel: SELinux:  Permission map_create_as in class bpf not defined in policy.
+[    3.209419] <host> kernel: SELinux:  Permission prog_load_as in class bpf not defined in policy.
+[    3.209430] <host> kernel: SELinux:  Permission allowed in class io_uring not defined in policy.
+[    3.209437] <host> kernel: SELinux:  Class memfd_file not defined in policy.
+[    3.209450] <host> kernel: SELinux: the above unknown classes and permissions will be allowed
+[    3.209456] <host> kernel: SELinux:  policy capability network_peer_controls=1
+[    3.209463] <host> kernel: SELinux:  policy capability open_perms=1
+[    3.209469] <host> kernel: SELinux:  policy capability extended_socket_class=1
+[    3.209476] <host> kernel: SELinux:  policy capability always_check_network=0
+[    3.209482] <host> kernel: SELinux:  policy capability cgroup_seclabel=1
+[    3.209489] <host> kernel: SELinux:  policy capability nnp_nosuid_transition=1
+[    3.209497] <host> kernel: SELinux:  policy capability genfs_seclabel_symlinks=1
+[    3.209503] <host> kernel: SELinux:  policy capability ioctl_skip_cloexec=0
+[    3.209509] <host> kernel: SELinux:  policy capability userspace_initial_context=0
+[    3.209516] <host> kernel: SELinux:  policy capability netlink_xperm=0
+[    3.209523] <host> kernel: SELinux:  policy capability netif_wildcard=0
+[    3.209531] <host> kernel: SELinux:  policy capability genfs_seclabel_wildcard=0
+[    3.209537] <host> kernel: SELinux:  policy capability functionfs_seclabel=0
+[    3.209543] <host> kernel: SELinux:  policy capability memfd_class=0
+[    3.209550] <host> kernel: SELinux:  policy capability bpf_token_perms=0
+[    3.209557] <host> kernel: audit: type=1403 audit(1797804099.928:3): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[    3.209564] <host> systemd[1]: Successfully loaded SELinux policy in 86.158ms.
+[    3.209575] <host> systemd[1]: Relabeled /dev/, /dev/shm/, /run/ in 12.362ms.
+[    3.209583] <host> systemd[1]: systemd 262.2-1.fc45 running in system mode (+PAM +AUDIT +SELINUX -APPARMOR +IMA +IPE +SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +LIBARCHIVE)
+[    3.209591] <host> systemd[1]: Detected architecture arm64.
+[    3.209599] <host> systemd[1]: bpf-restrict-fs: LSM BPF program attached
+[    3.209606] <host> kernel: zram: Added device: zram0
+[    3.209613] <host> systemd[1]: initrd-switch-root.service: Deactivated successfully.
+[    3.209620] <host> systemd[1]: Stopped initrd-switch-root.service - Switch Root.
+[    3.209627] <host> systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+[    3.209634] <host> systemd[1]: Created slice system-kmsconvt.slice - Slice /system/kmsconvt.
+[    3.209643] <host> systemd[1]: Created slice system-systemd\x2dfsck.slice - Slice /system/systemd-fsck.
+[    3.209650] <host> systemd[1]: Created slice system-systemd\x2dgrowfs.slice - Slice /system/systemd-growfs.
+[    3.209658] <host> systemd[1]: Created slice system-systemd\x2dzram\x2dsetup.slice - Slice /system/systemd-zram-setup.
+[    3.209665] <host> systemd[1]: Created slice user.slice - User and Session Slice.
+[    3.209672] <host> systemd[1]: systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch skipped, unmet condition check ConditionPathExists=!/run/plymouth/pid
+[    3.209680] <host> systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[    3.209688] <host> systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+[    3.209696] <host> systemd[1]: Expecting device dev-disk-by\x2duuid-<uuid>.device - /dev/disk/by-uuid/<uuid>...
+[    3.209703] <host> systemd[1]: Expecting device dev-disk-by\x2duuid-<uuid>.device - /dev/disk/by-uuid/<uuid>...
+[    3.209711] <host> systemd[1]: Expecting device dev-disk-by\x2duuid-<uuid>.device - /dev/disk/by-uuid/<uuid>...
+[    3.209719] <host> systemd[1]: Expecting device dev-disk-by\x2duuid-<uuid>.device - /dev/disk/by-uuid/<uuid>...
+[    3.209726] <host> systemd[1]: Expecting device dev-zram0.device - /dev/zram0...
+[    3.209733] <host> systemd[1]: Reached target clonesetup.target - Local dm-clone Devices.
+[    3.209740] <host> systemd[1]: Reached target getty.target - Login Prompts.
+[    3.209750] <host> systemd[1]: Reached target imports.target - Image Downloads.
+[    3.209757] <host> systemd[1]: Stopped target initrd-switch-root.target - Switch Root.
+[    3.209764] <host> systemd[1]: Stopped target initrd-fs.target - Initrd File Systems.
+[    3.209771] <host> systemd[1]: Stopped target initrd-root-fs.target - Initrd Root File System.
+[    3.209778] <host> systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[    3.209785] <host> systemd[1]: Reached target slices.target - Slice Units.
+[    3.209792] <host> systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[    3.209800] <host> systemd[1]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+[    3.209810] <host> systemd[1]: Listening on systemd-coredump.socket - Process Core Dump Socket.
+[    3.209817] <host> systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[    3.209824] <host> systemd[1]: Listening on systemd-cryptenroll.socket - Disk Encryption Enrollment Service Socket.
+[    3.209832] <host> systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+[    3.209838] <host> systemd[1]: Listening on systemd-hostnamed.socket - Hostname Service Socket.
+[    3.209848] <host> systemd[1]: Listening on systemd-journald-audit.socket - Journal Audit Socket.
+[    3.209855] <host> systemd[1]: Listening on systemd-mute-console.socket - Console Output Muting Service Socket.
+[    3.209865] <host> systemd[1]: Listening on systemd-oomd.socket - Userspace Out-Of-Memory (OOM) Killer Socket.
+[    3.209872] <host> systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-os
+[    3.209882] <host> systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[    3.209890] <host> systemd[1]: Listening on systemd-repart.socket - Disk Repartitioning Service Socket.
+[    3.209898] <host> systemd[1]: Listening on systemd-report-basic.socket - Report System Basic Metrics Socket.
+[    3.209907] <host> systemd[1]: Listening on systemd-report-cgroup.socket - CGroup Report Varlink Socket.
+[    3.209914] <host> systemd[1]: Listening on systemd-report-files.socket - Report Files Metrics Socket.
+[    3.209921] <host> systemd[1]: Listening on systemd-report-sign-plain.socket - Report Signing Socket (Local Software Key).
+[    3.209928] <host> systemd[1]: systemd-report-sign-tpm2.socket - Report Signing Socket (TPM2) skipped, unmet condition check ConditionSecurity=measured-uki
+[    3.209936] <host> systemd[1]: systemd-report-sign-tsm.socket - Report Signing Socket (configfs-tsm) skipped, unmet condition check ConditionSecurity=cvm
+[    3.209943] <host> systemd[1]: Listening on systemd-report.socket - System Report Socket.
+[    3.209949] <host> systemd[1]: Listening on systemd-resolved-monitor.socket - Resolve Monitor Varlink Socket.
+[    3.209956] <host> systemd[1]: Listening on systemd-resolved-varlink.socket - Resolve Service Varlink Socket.
+[    3.209963] <host> systemd[1]: Listening on systemd-storage-block.socket - Simple Block Device Backed Storage Provider.
+[    3.209970] <host> systemd[1]: Listening on systemd-storage-fs.socket - Simple File System Backed Storage Provider.
+[    3.209980] <host> systemd[1]: Listening on systemd-sysinstall.socket - System Install Tool.
+[    3.209988] <host> systemd[1]: systemd-sysupdate-notify-pcrlock.socket - Recompute TPM PCR Policy on Completed System Update skipped, unmet condition check ConditionSecurity=measured-uki
+[    3.209998] <host> systemd[1]: Listening on systemd-sysupdate.socket - System Updates.
+[    3.210008] <host> systemd[1]: Listening on systemd-userdbd.socket - User Database Manager Socket.
+[    3.210015] <host> systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[    3.210025] <host> systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[    3.210035] <host> systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[    3.210044] <host> systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[    3.210054] <host> systemd[1]: aurora-initrd-root.service: Deactivated successfully.
+[    3.210067] <host> systemd[1]: Stopped aurora-initrd-root.service.
+[    3.210077] <host> systemd[1]: Starting aurora-m5-sleep-policy.service - Lid policy for kernel-selected deep sleep...
+[    3.210087] <host> systemd[1]: auth-rpcgss-module.service - Kernel Module supporting RPCSEC_GSS skipped, unmet condition check ConditionPathExists=/etc/krb5.keytab
+[    3.210097] <host> systemd[1]: fips-crypto-policy-overlay.service - Bind-mount FIPS crypto-policy in FIPS mode skipped, unmet condition check ConditionKernelCommandLine=fips=1
+[    3.210110] <host> systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+[    3.210121] <host> systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[    3.210134] <host> systemd[1]: modprobe@drm.service - Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+[    3.210144] <host> systemd[1]: modprobe@efi_pstore.service - Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+[    3.210157] <host> systemd[1]: modprobe@fuse.service - Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+[    3.210168] <host> systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+[    3.210181] <host> systemd[1]: plymouth-switch-root.service: Deactivated successfully.
+[    3.210191] <host> systemd[1]: Stopped plymouth-switch-root.service - Plymouth switch root service.
+[    3.210205] <host> systemd[1]: systemd-boot-clear-sysfail.service - Clear SysFail Entry If The Boot Is Successful skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/LoaderEntrySysFail-<uuid>
+[    3.210220] <host> systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-<uuid>
+[    3.210230] <host> systemd[1]: Starting systemd-journald.service - Journal Service...
+[    3.210240] <host> systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[    3.210250] <host> systemd[1]: Starting systemd-network-generator.service - Generate Network Units from Kernel Command Line...
+[    3.210260] <host> systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+[    3.210270] <host> systemd[1]: systemd-pcrosseparator.service - TPM PCR OS Separator skipped, unmet condition check ConditionSecurity=measured-os
+[    3.210283] <host> systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+[    3.210293] <host> systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+[    3.210306] <host> systemd[1]: systemd-pcrnvdone.service - TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+[    3.210317] <host> systemd[1]: Reached target cryptsetup.target - Local Encrypted Volumes.
+[    3.210327] <host> systemd[1]: systemd-pcrproduct.service - TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+[    3.210337] <host> systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+[    3.210350] <host> systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[    3.210360] <host> systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[    3.210373] <host> systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[    3.210383] <host> systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[    3.210393] <host> kernel: BTRFS info (device nvme0n1p10 state M): use zstd compression, level 1
+[    3.210402] <host> systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[    3.210412] <host> systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+[    3.210423] <host> systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+[    3.210436] <host> systemd[1]: Finished systemd-network-generator.service - Generate Network Units from Kernel Command Line.
+[    3.210446] <host> systemd[1]: Finished aurora-m5-sleep-policy.service - Lid policy for kernel-selected deep sleep.
+[    3.210458] <host> systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[    3.210468] <host> systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, unmet condition check ConditionNeedsUpdate=/etc
+[    3.210481] <host> systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+[    3.210491] <host> systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+[    3.210501] <host> systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[    3.210514] <host> systemd[1]: systemd-tpm2-setup.service - TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+[    3.210525] <host> systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+[    3.210538] <host> systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+[    3.210565] <host> systemd-journald[990]: Collecting audit messages is enabled.
+[    3.210594] <host> systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+[    3.210605] <host> kernel: audit: type=1130 audit(1797804100.439:4): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-udev-load-credentials comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[    3.211046] <host> systemd[1]: Started systemd-journald.service - Journal Service.
+[    3.211112] <host> kernel: audit: type=1130 audit(1797804100.441:5): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-journald comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[    3.320152] <host> systemd-journald[990]: Received client request to flush runtime journal.
+[    3.320340] <host> kernel: audit: type=1130 audit(1797804100.477:6): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-sysctl comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[    3.320424] <host> kernel: audit: type=1130 audit(1797804100.490:7): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-tmpfiles-setup-dev-early comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[    3.320491] <host> kernel: audit: type=1334 audit(1797804100.494:8): prog-id=48 op=LOAD
+[    3.320556] <host> kernel: audit: type=1130 audit(1797804100.495:9): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-random-seed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[    3.320624] <host> kernel: audit: type=1130 audit(1797804100.495:10): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=aurora-power-defaults comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[    3.340069] <host> kernel: zram0: detected capacity change from 0 to 16777216
+[    3.360031] <host> kernel: Adding 8388592k swap on /dev/zram0.  Priority:100 extents:1 across:8388592k SSDsc
+[    3.479033] <host> kernel: mc: Linux media interface: v0.10
+[    3.547008] <host> kernel: videodev: Linux video capture interface: v2.00
+[    3.553007] <host> kernel: input: Apple SMC power/lid events as /devices/platform/soc/290400000.smc/macsmc-input/input/input7
+[    3.591016] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: udioPDMNodeBase.cpp:132: PDMDev<pdm0> LPClkCfg=Src:pll ,Freq:2400000
+[    3.597358] <host> kernel: apple_aop 293c00000.aop: RTKit: syslog message: udioPDMNodeBase.cpp:739: PDMDev<pdm0> off ->xi0 , 0->2400000 AP state 1
+[    3.602618] <host> kernel: apple-prores 311000000.video-codec: ProRes codec, id 0x10001
+[    3.603192] <host> kernel: apple-prores 489000000.video-codec: ProRes codec, id 0x10001
+[    3.604379] <host> kernel: avd 287080000.avd: booting hw version: 30001
+[    3.606800] <host> kernel: avd 287080000.avd: using open-queue transport (15 frames in flight)
+[    3.622019] <host> kernel: 2 fixed-partitions partitions found on MTD device spi0.0
+[    3.622089] <host> kernel: Creating 2 MTD partitions on "spi0.0":
+[    3.622124] <host> kernel: 0x000000700000-0x000000800000 : "nvram"
+[    3.624009] <host> kernel: apple-isp 384000000.isp: apple,firmware-compat 27.2.0 uses the 26.6.2 layout
+[    3.632168] <host> kernel: apple-stockholm 6-0c: NCI 1.0 controller, manufacturer 0x04, firmware ba0102b2, 5 RF interfaces; parked off
+[    3.632398] <host> kernel: 0x000000000000-0x000000700000 : "firmware"
+[    3.661011] <host> kernel: apple-scaler 40b000000.scaler: MSR hardware-version 12, id 0xb001f, stale status 0x0
+[    3.666010] <host> kernel: cs42l84 2-004b: Cirrus Logic CS42L84, Revision: 36
+[    3.684345] <host> kernel: apple-scaler 505000000.scaler: MSR hardware-version 12, id 0xb001f, stale status 0x0
+[    3.692060] <host> kernel: apple-jpeg 409000000.jpeg: JPEG encoder, HWREV 0xd1013
+[    3.715012] <host> kernel: apple-ave 40d100000.video-codec: firmware build 26B123 (TEXT 0x13c000 CRC 24812842, DATA 0x134000)
+[    3.721006] <host> kernel: EXT4-fs (nvme0n1p9): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
+[    3.724439] <host> kernel: apple-jpeg 409008000.jpeg: JPEG encoder, HWREV 0xd1013
+[    3.729785] <host> kernel: apple-ave 507100000.video-codec: firmware build 26B123 (TEXT 0x13c000 CRC 24812842, DATA 0x134000)
+[    3.729893] <host> kernel: BTRFS: device label aurora-data devid 1 transid 1124 /dev/nvme0n1p11 (259:11) scanned by mount (1138)
+[    3.731018] <host> kernel: EXT4-fs (nvme0n1p9): mounted filesystem <uuid> r/w with ordered data mode. Quota mode: none.
+[    3.734007] <host> kernel: BTRFS info (device nvme0n1p11): first mount of filesystem <uuid>
+[    3.734039] <host> kernel: BTRFS info (device nvme0n1p11): using crc32c checksum algorithm
+[    3.737006] <host> kernel: Bluetooth: Core ver 2.22
+[    3.738005] <host> kernel: NET: Registered PF_BLUETOOTH protocol family
+[    3.738021] <host> kernel: Bluetooth: HCI device and connection manager initialized
+[    3.738027] <host> kernel: Bluetooth: HCI socket layer initialized
+[    3.738037] <host> kernel: Bluetooth: L2CAP socket layer initialized
+[    3.738047] <host> kernel: Bluetooth: SCO socket layer initialized
+[    3.745008] <host> kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    3.748136] <host> kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    3.748147] <host> kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    3.755006] <host> kernel: BTRFS info (device nvme0n1p11): enabling ssd optimizations
+[    3.755025] <host> kernel: BTRFS info (device nvme0n1p11): turning on async discard
+[    3.755039] <host> kernel: BTRFS info (device nvme0n1p11): enabling free space tree
+[    3.755045] <host> kernel: BTRFS info (device nvme0n1p11): use zstd compression, level 1
+[    3.789068] <host> kernel: usbcore: registered new interface driver brcmfmac
+[    3.789195] <host> kernel: brcmfmac 0000:01:00.0: enabling device (0000 -> 0002)
+[    3.802029] <host> kernel: brcmfmac: brcmf_fw_alloc_request: using brcm/brcmfmac4387c2-pcie for chip BCM4387/7
+[    3.907044] <host> kernel: input: MacBook Pro J316 Headphone Jack as /devices/platform/sound/sound/card1/input8
+[    4.001048] <host> kernel: hci_bcm4377 0000:01:00.1: enabling device (0000 -> 0002)
+[    4.065006] <host> kernel: apple-dcp 38bc00000.dcp: no loader brightness reported; backlight starts at 250 nits without a panel change
+[    4.180672] <host> kernel: apple_sep 396400000.sep: SEP platform profile: T6000/J316s
+[    4.211011] <host> kernel: apple_sep 396400000.sep: xART guard off: the enclave may rewrite any session record
+[    4.211570] <host> kernel: apple_sep 396400000.sep: xART: APFS-resolved .gl extent (base 0x4d4000); 170 slots, 13 live records, max revision 4267, 0 malformed, 0 duplicate, 0 repaired; writes ENABLED
+[    4.211806] <host> kernel: apple_sep 396400000.sep: trusted-keys: registering "trusted" key type backed by the SEP ref-key seal
+[    4.212030] <host> kernel: Key type trusted registered
+[    4.212050] <host> kernel: trusted_key: trusted_key: source 'applesep' registered
+[    4.262290] <host> kernel: NET: Registered PF_QIPCRTR protocol family
+[    4.384062] <host> kernel: tun: Universal TUN/TAP device driver, 1.6
+[    4.556555] <host> kernel: Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[    4.556619] <host> kernel: Bluetooth: BNEP filters: protocol multicast
+[    4.556636] <host> kernel: Bluetooth: BNEP socket layer initialized
+[    4.610032] <host> kernel: apple-isp 384000000.isp: ch 0: sensor 0x558, 6 configs, platform 0x3, setfile apple/isp_1921_01XX.dat
+[    4.610912] <host> kernel: apple-isp 384000000.isp: ch 0: per-module LSC 15x15 (8-bit)
+[    4.647019] <host> kernel: Bluetooth: hci0: HCI LE Coded PHY feature bit is set, but its usage is not supported.
+[    4.724317] <host> kernel: brcmfmac 0000:01:00.0: using bidirectional receive DMA
+[    4.729116] <host> kernel: Bluetooth: MGMT ver 1.23
+[    4.810131] <host> kernel: brcmfmac: brcmf_c_process_txcap_blob: TxCap blob found, loading
+[    4.813047] <host> kernel: brcmfmac: brcmf_c_process_cal_blob: Calibration blob provided by platform, loading
+[    4.831028] <host> kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4387/7 wl0: Aug 11 2026 16:07:12 version 20.10.1215.0.8.7.211 FWID 01-46bb1917
+[    4.833105] <host> kernel: apple_sep 396400000.sep: sks: capability word 2, IPC header version 2
+[    4.835023] <host> kernel: apple_sep 396400000.sep: ready in 624 ms: 12 endpoints (cntl sbio scrd sse hdcp xars sks xarm hibe pnon skdl stac), key store open
+[    5.041345] <host> kernel: apple_sep 396400000.sep: sks: ref-key identity unlock refused (status -8)
+[    5.043225] <host> kernel: apple_sep 396400000.sep: trusted-keys: seal failed (EIO); the machine ref-key may not be established yet
+[    5.043496] <host> kernel: trusted_key: key_seal failed (-5)
+[    5.097031] <host> kernel: brcmfmac: brcmf_cfg80211_update_country: country DE set in firmware (DE rev 0)
+[    5.179011] <host> kernel: snd-soc-macaudio sound: Speaker protection interface: Speaker Protection (lease); Speaker Volume Unlock refused
+[    5.179715] <host> kernel: brcmfmac 0000:01:00.0 wld0: renamed from wlan0
+[    5.198008] <host> kernel: apple_sep 396400000.sep: Touch ID: waits for the first password since this boot (as macOS after a restart); every verify is refused until then
+[    6.895169] <host> kernel: Bluetooth: RFCOMM TTY layer initialized
+[    6.895233] <host> kernel: Bluetooth: RFCOMM socket layer initialized
+[    6.895245] <host> kernel: Bluetooth: RFCOMM ver 1.11
+[    7.755026] <host> kernel: brcmfmac: brcmf_cfg80211_update_country: country DE already set in firmware (DE rev 0)
+[   12.260107] <host> kernel: khugepaged: mTHP collapse does not support max_ptes_none values other than 0 or 2047, defaulting to 0.
+[   12.975424] <host> kernel: apple_sep 396400000.sep: Touch ID: armed by the first password since this boot (an account with no fingerprints yet; a lockout, if any, stays)
+[   14.520013] <host> kernel: warning: `kdeconnectd' uses wireless extensions which will stop working for Wi-Fi 7 hardware; use nl80211
+[   14.794228] <host> kernel: snd-soc-macaudio sound: Speaker protection granted
+[   21.895599] <host> kernel: snd-soc-macaudio sound: Speaker protection withdrawn: released by the owner
+[  143.435044] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  144.004038] <host> kernel: snd-soc-macaudio sound: Speaker protection granted
+[  144.827011] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  144.985025] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  145.267852] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  145.376063] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8020
+[  145.480058] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  145.545103] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x100000
+[  147.775054] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  148.590012] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  149.556024] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  150.955026] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  151.115035] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  151.398051] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  151.505044] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8020
+[  151.507034] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  152.449029] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  153.918056] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  154.725205] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  158.125011] <host> kernel: snd-soc-macaudio sound: Speaker protection withdrawn: released by the owner
+[  160.049059] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  160.685055] <host> kernel: snd-soc-macaudio sound: Speaker protection granted
+[  161.451051] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  161.610049] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  161.895235] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  162.002043] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8020
+[  162.004015] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  162.448030] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  164.400248] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  165.211219] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  168.606025] <host> kernel: snd-soc-macaudio sound: Speaker protection withdrawn: released by the owner
+[  194.198038] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  194.802056] <host> kernel: snd-soc-macaudio sound: Speaker protection granted
+[  195.600041] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  195.760041] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  196.049145] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0xa0
+[  196.154071] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8000
+[  196.155036] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  196.450030] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  198.650043] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0xa0
+[  198.760058] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x20
+[  199.439918] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  200.232042] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  201.635037] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  201.795043] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  202.077043] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  202.189033] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8020
+[  202.191039] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  202.448191] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  204.582042] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  205.390035] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  208.803185] <host> kernel: snd-soc-macaudio sound: Speaker protection withdrawn: released by the owner
+[  219.432022] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  219.959053] <host> kernel: snd-soc-macaudio sound: Speaker protection granted
+[  220.762036] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  220.924076] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  221.208914] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  221.317044] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8020
+[  221.319033] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  221.445092] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  223.712063] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  224.520032] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  226.057039] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  228.839044] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  228.999156] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x200000
+[  229.284190] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  229.391055] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x8020
+[  229.497039] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x0
+[  229.562617] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x100000
+[  230.405063] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceElec.cpp:1162:         Elec: Elec Cause 0x80
+[  231.210033] <host> kernel: macsmc 290400000.smc: RTKit: syslog message: aceCommon.cpp:4364: Notf: A3 uvdmDone
+[  236.371110] <host> kernel: snd-soc-macaudio sound: Speaker protection withdrawn: released by the owner
+[  683.490414] <host> ktest[12818]: MARK capture start drm-aurora-t6001 on 7.3.0-78.fc45.aurora.aarch64
+[  683.512385] <host> ktest[12837]: TOPO crtcs 0:3456x2234 1:off 2:off | eDP-1@crtc-0[0] | planes 35@crtc-0
+[  686.506886] <host> ktest[12911]: MARK capture stop drm-aurora-t6001
