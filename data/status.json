@@ -8368,14 +8368,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 52,
-    "partial": 8,
+    "working": 53,
+    "partial": 7,
     "broken": 0,
     "untested": 4,
     "na": 0,
     "applicable": 64,
     "working_on_pin": 0,
-    "stale_working": 52
+    "stale_working": 53
    },
    "features": {
     "boot": {
@@ -8641,13 +8641,12 @@
     "secure-boot": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#secure-boot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "issue": "https://github.com/aurora-silicon/aurora-platform/issues/57",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "5 measurements in /proc/device-tree/chosen/aurora,boot-security/measurement@0..4, lockdown=[none]; enforcement rollout tracked in aurora-platform#57.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "7.3.0-79: 5 measurements in aurora,boot-security, lockdown=[none] (enforcement rollout aurora-platform#57)",
      "matches_pin": false
     },
     "device-security": {
@@ -8663,13 +8662,12 @@
     "boot-attestation": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#boot-attestation",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "issue": "https://github.com/aurora-silicon/aurora-platform/issues/57",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "/dev/sep-attest present with 5 boot-security measurements on b06c27f1 + aura 1.0.0b23; verifier rollout tracked in aurora-platform#57.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "7.3.0-79: /dev/sep-attest live with 5 boot measurements (verifier rollout aurora-platform#57)",
      "matches_pin": false
     },
     "smc": {
@@ -8838,15 +8836,14 @@
      "matches_pin": false
     },
     "video-enc": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#video-enc",
      "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/linux/issues/7297",
-     "issue": "https://github.com/aurora-silicon/linux/issues/7297",
-     "url": "https://github.com/aurora-silicon/linux/issues/7297",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-video-enc-79-published.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-video-enc-79-published.md",
      "kernel": "5d87fa79150a",
      "aura": "dev-8785b07e4bf4",
-     "note": "ffmpeg h264_v4l2m2m/hevc_v4l2m2m (1-plane NV12) PASS on 7.3.0-79; GStreamer v4l2h264enc/v4l2h265enc (2-plane NM12) SIGSEGV on non-mod-16 heights (1080p, 360p) since linux#6820 (fedora-aurora#1043 fix in CI)",
+     "note": "7.3.0-79 + published F45 Testing gstreamer1-plugins-good-1.28.10-2.fc45.aurora2 (fedora-aurora#1043 / fixes linux#7297): 9/9 AVE HW encodes (incl. 10-bit P010_10LE 360p/1080p HEVC) + 2/2 AVD HW decodes exact, 0 faults",
      "matches_pin": false
     },
     "jpeg": {
@@ -9007,23 +9004,23 @@
     "bench-cpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#bench-cpu",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Geekbench 6.7.1 CPU PASS on 7.3.0-73 (b06c27f1), 0 severe faults: https://browser.geekbench.com/v6/cpu/19612535",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "7.3.0-79 balanced Geekbench 6.7.1 CPU https://browser.geekbench.com/v6/cpu/19624233, 0 faults",
      "matches_pin": false
     },
     "bench-gpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#bench-gpu",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Geekbench 6.7.1 Vulkan (https://browser.geekbench.com/v6/compute/7020426) and OpenCL rusticl (https://browser.geekbench.com/v6/compute/7020428) PASS on Apple M3 (G15G C0), 0 severe faults.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "7.3.0-79 balanced Geekbench 6.7.1 Vulkan (Borealis) https://browser.geekbench.com/v6/compute/7023429 + OpenCL (rusticl) https://browser.geekbench.com/v6/compute/7023431, 0 faults",
      "matches_pin": false
     },
     "boot-kbd-internal": {
