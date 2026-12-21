@@ -1,0 +1,23 @@
+# Fedora 45 upgrade preview on the J316s M1 Pro
+
+On 21 December 2026, DNF offered the updated graphics stack but held back all ten installed PipeWire packages, four fingerprint packages and two UPower packages. A read-only preview with a corrected set of version locks offered all 30 requested upgrades. **No packages were installed.** The saved installation remained on [Linux 07adaadd88ab](https://github.com/aurora-silicon/linux/commit/07adaadd88abfb8a267ce1dbe38487df10395319), 7.3.0+, firmware 27.2 and Aura dev-8785b07e4bf4.
+
+## What changed in the preview
+
+The installed file has 21 package locks. DNF stored a comment field on each entry. The fleet preview omitted those fields during serialization, so its TOML equality check correctly refused to proceed. After preserving the fields, the older preview still targeted PipeWire 1.6.11-1.fc45.aurora6 and expected UPower 1.91.5-7. [Fedora 45 Testing 20261220.2](https://github.com/aurora-silicon/fedora-aurora/releases/tag/testing-f45-20261220.2) serves PipeWire 1.6.12-1.fc45.aurora2 and UPower 1.91.5-8 instead.
+
+| DNF view | Selected upgrades out of 30 | Still held |
+| --- | ---: | --- |
+| Installed version locks | 14 | PipeWire, fingerprint packages and UPower |
+| Preserved comments, previous fleet targets | 20 | PipeWire |
+| Preserved comments and current targets | 30 | None of these 30 |
+
+The last two previews used the same cached metadata with a temporary read-only view of the proposed locks. Both kept five unrelated locks and released the four fingerprint and two UPower locks in that view. The final view selected the published versions for the ten PipeWire locks. The full-system preview selected the same 30 upgrades and replacements. Each focused preview also proposed aurora-stub-tools as a dependency.
+
+The first attempt with an empty user cache stopped at repository signature verification. I used the system's normal trust configuration and refreshed metadata with DNF in assume-no mode. All previews stopped before installation. I checked the signed repository metadata and all 16 replacement RPM signatures independently. The installed package inventory, real version locks, kernel boot configuration, Stage 2 and initramfs hashes stayed unchanged. SELinux was enforcing and no system units failed.
+
+## Open hardware tests
+
+- [Touch ID](20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6) restored enrolled identities across deep sleep. The saved installation had aurora-sep 1-40, libfprint 1.94.100 aurora11 and fprintd 1.94.5 aurora3. The corrected preview selected 1-41, aurora15 and aurora5 respectively. The normal upgrade, unlock and sudo with a real finger remain open in [#291](https://github.com/aurora-silicon/hardware-validation/issues/291).
+- [SpeakerGuard](20261221-speaker-startup.md#pipewire-memory-policy-on-the-saved-boot) 0.88 was offered with the installed locks even though PipeWire remained on 1.6.11-1.fc45.aurora5. Verify the running filter after the upgrade and repeat the protected startup test under [#415](https://github.com/aurora-silicon/speakerguardd/issues/415). No audio stream was opened.
+- All six installed Mesa packages could move from 26.3.0-46 to 27.0.0-12 with the current locks. The [saved desktop control](20261221-fedora-saved-return.md#after-the-restart) and [private graphics test after deep sleep](20261221-295-deep.md) passed. The updated desktop on aurora-agx still needs a live GLX and EGL check under [#295](https://github.com/aurora-silicon/hardware-validation/issues/295).
