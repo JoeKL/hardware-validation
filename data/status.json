@@ -22520,14 +22520,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 51,
-    "partial": 4,
+    "working": 49,
+    "partial": 6,
     "broken": 0,
     "untested": 2,
     "na": 0,
     "applicable": 57,
     "working_on_pin": 0,
-    "stale_working": 51
+    "stale_working": 49
    },
    "features": {
     "boot": {
@@ -22555,23 +22555,24 @@
     "display": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#display",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "card1-eDP-1 connected 2408x1506 (7 modes), apple-panel-bl 42/525.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "ext-display": {
-     "state": "working",
+     "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#ext-display",
-     "date": "2026-12-20",
-     "evidence": "https://github.com/aurora-silicon/linux/pull/6817#issuecomment-7839701989",
-     "url": "https://github.com/aurora-silicon/linux/pull/6817#issuecomment-7839701989",
-     "kernel": "9ff183db50b7",
-     "aura": "1.0.0b23",
-     "note": "rtb-1 linux#6817 (head 9ff183db50b7, merged 87d21ba70286) + aura 1.0.0b23: external DP-1 (2560x1440@144 Hz) + eDP-1 passed 3x pre-deep GTK4 fullscreen enter/exit, 1x deep sleep (success=1 fail=0), and post-wake fullscreen enter/exit with identical FB retention snapshots, 0 DCP rejects/PRIME ENOMEM/severe faults, SELinux Enforcing.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7093",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "Works; some boots with the monitor attached come up at 640x480 or without a picture. linux#7245 adds the recovery, cause unknown.",
      "matches_pin": false
     },
     "display-audio": {
@@ -22600,12 +22601,12 @@
     "gpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#gpu",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Apple A18 Pro (G17P B1) Borealis Mesa 27.0.0-devel verified pre- and post-deep sleep.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "gpu-rt-mesh": {
@@ -22644,12 +22645,12 @@
     "mics": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#mics",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/20261218-sgv2-saved.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/20261218-sgv2-saved.md",
-     "kernel": "07adaadd88ab",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2, saved SGV2 0.75. 48 kHz built-in capture, matched L/R sweeps at both levels, ambient -44.9 dBFS, peak -2.9 dBFS, zero full-scale samples.",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "mic-lid-disconnect": {
@@ -22666,12 +22667,12 @@
     "camera": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#camera",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "apple-isp /dev/video0 10-frame MMAP (31,104,000 B) PASS 4/4: pre-sleep, after s2idle #1, after s2idle #2, and after deep #1.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "capture-privacy-overlay": {
@@ -22688,12 +22689,12 @@
     "wifi": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#wifi",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Post-deep neo-wifi0 gateway ping OK (2462 MHz, -47 dBm, 104.0 MBit/s).",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "wifi-6ghz": {
@@ -22710,12 +22711,12 @@
     "bluetooth": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#bluetooth",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "Post-deep hci0 (mt7932_bt_pcie) Powered=yes.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "input": {
@@ -22826,14 +22827,15 @@
      "matches_pin": false
     },
     "usb-pd": {
-     "state": "working",
+     "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#usb-pd",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "2 Type-C ports and 2 tps6598x PD controllers active.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7091",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "May not charge from a USB-C monitor or dock, and may then ignore a charger in the other port.",
      "matches_pin": false
     },
     "power-profiles": {
@@ -22895,23 +22897,23 @@
     "s2idle": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#s2idle",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "2/2 rtc0 freeze wakes PASS (suspend_stats 0->1->2, fail=0) with camera capture PASS after each wake.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "1/1 rtc0 mem wake PASS (suspend_stats 2->3, fail=0, D3hot_err=0) with Wi-Fi, BT, Vulkan, and camera all recovered.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "reboot": {
@@ -23049,12 +23051,12 @@
     "sensors-aop": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#sensors-aop",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "AOP IIO sensor aop-sensors-als active and readable.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md",
+     "kernel": "c05d7b655ab9",
+     "aura": "dev-8785b07e4bf4",
+     "note": "PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).",
      "matches_pin": false
     },
     "cam-privacy-led": {
