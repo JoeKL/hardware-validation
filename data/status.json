@@ -10015,12 +10015,12 @@
     "boot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j516s.md#boot",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md",
-     "kernel": "c8ac7b988c5a",
-     "aura": "1.0.0b22.1",
-     "note": "27.2 stub. KDE Wayland on ALARM #787 with its J516s DTB, matching modules and isolated root. U-Boot 6d88db74b3d5. Legacy speakersafetyd failed as on the saved system. No encrypted unlock step.",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/aura/pull/983#issuecomment-7895973548",
+     "url": "https://github.com/aurora-silicon/aura/pull/983#issuecomment-7895973548",
+     "kernel": "c0afbd055f33",
+     "aura": "1.0.0b23",
+     "note": "7.3.0-1-81-ARCH (c0afbd055f33) + Stage 1 1.0.0b17-gf52d8324 -> Stage 2 1.0.0b23 (aura#983 head 12b0c3e58689, merged 1a73c44b6373): 3/3 one-shot T6030 boots PASS (default native eDP-1 3456x2234 + drm_aurora + kwin_wayland, simpledrm fb fallback, GPU opt-out) with SPI Touch ID status=okay and apple_sep ready in 619-621 ms; 0 WARN/Oops/BUG.",
      "matches_pin": false
     },
     "stub-272": {
@@ -10158,12 +10158,12 @@
     "gpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j516s.md#gpu",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#display-and-graphics",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#display-and-graphics",
-     "kernel": "c8ac7b988c5a",
-     "aura": "1.0.0b22.1",
-     "note": "27.2 stub. Packaged Mesa 53d0ae50e0, accelerated OpenGL 4.6, Vulkan 1.4.370 and 4096/4096 GLES pixels. GLX required removing a local override in the snapshot.",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/mesa/pull/3327#issuecomment-7897547528",
+     "url": "https://github.com/aurora-silicon/mesa/pull/3327#issuecomment-7897547528",
+     "kernel": "c0afbd055f33",
+     "aura": "1.0.0b23",
+     "note": "7.3.0-1-81-ARCH (c0afbd055f33) + aura 1.0.0b23 + mesa#3327 (head b9b5f2f67999, merged c4c4ae6f10e0): G15S B1 Borealis dEQP-VK 340/340 supported PASS (api.smoke 8/8, texture.explicit_lod.2d.sizes 288/288, texture.shadow.2d.nearest 32/32, texelfetch 6/6, texturegrad 6/6) plus native compiler suites (agx3_graphics_compile_test, agx3_tex_core 8264/8264, agx_tests 3167/3167); 0 GPU/MMU faults.",
      "matches_pin": false
     },
     "gpu-rt-mesh": {
@@ -10292,25 +10292,25 @@
     "input": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j516s.md#input",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#keyboard-initialization",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7068#issuecomment-7897866037",
      "issue": "https://github.com/aurora-silicon/linux/issues/4021",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#keyboard-initialization",
-     "kernel": "c8ac7b988c5a",
-     "aura": "1.0.0b22.1",
-     "note": "27.2 stub. Linux initialized MTP keyboard, actuator, trackpad, Force Click and haptics. Touch became ready after the method 2 retry. No physical key, gesture or force test.",
+     "url": "https://github.com/aurora-silicon/linux/pull/7068#issuecomment-7897866037",
+     "kernel": "635b9a27ba23",
+     "aura": "1.0.0b23",
+     "note": "linux#7068 (head 635b9a27ba23, merged d48151ea3261) + aura 1.0.0b23: 37a400000.mtp adopted cleanly and dockchannel-hid stm/keyboard/actuator/multi-touch ready (Apple MTP keyboard, multi-touch, Force Click), 0 errors; physical key, gesture, and force test still pending.",
      "matches_pin": false
     },
     "touchid-internal": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j516s.md#touchid-internal",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#other-results-and-limits",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7114#issuecomment-7897837912",
      "issue": "https://github.com/aurora-silicon/linux/issues/4021",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#other-results-and-limits",
-     "kernel": "c8ac7b988c5a",
-     "aura": "1.0.0b22.1",
-     "note": "27.2 stub. SEP biometric device present with first-password gate. Enrollment, unlock and sudo verification untested.",
+     "url": "https://github.com/aurora-silicon/linux/pull/7114#issuecomment-7897837912",
+     "kernel": "b7aa1c7ed184",
+     "aura": "1.0.0b23",
+     "note": "linux#7114 (head b7aa1c7ed184, merged d34dc931864a) + aura 1.0.0b23: /dev/sep-bio IOC_GET_INFO PASS (version=5, sensor_present=1, enrolled=0, capacity=3) and 564/564 off-stack IOC_LIST calls PASS with clean tail zeroing; enrollment, unlock, and sudo remain untested.",
      "matches_pin": false
     },
     "touchid-external": {
@@ -10338,12 +10338,12 @@
     "sep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j516s.md#sep",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#other-results-and-limits",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#other-results-and-limits",
-     "kernel": "c8ac7b988c5a",
-     "aura": "1.0.0b22.1",
-     "note": "27.2 stub. 12 endpoints ready in 619 ms. Identity source unchanged. Attestation and biometric use remain separate.",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7114#issuecomment-7897837912",
+     "url": "https://github.com/aurora-silicon/linux/pull/7114#issuecomment-7897837912",
+     "kernel": "b7aa1c7ed184",
+     "aura": "1.0.0b23",
+     "note": "linux#7114 (head b7aa1c7ed184, merged d34dc931864a) + aura 1.0.0b23: apple_sep 29e400000.sep ready in 619 ms with 12 endpoints, key store open, and /dev/sep-{bio,bio-rearm,attest,key,pnon} registered cleanly; 0 WARN/Oops/BUG.",
      "matches_pin": false
     },
     "secure-boot": {
@@ -10560,12 +10560,12 @@
     "video-enc": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j516s.md#video-enc",
-     "date": "2026-12-17",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-stock-ave-hsi.md#ave-and-mctf",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-stock-ave-hsi.md#ave-and-mctf",
-     "kernel": "9305301a4961",
-     "aura": "1.0.0b20-g10f2289c",
-     "note": "27.2 stub, saved kernel. Apple AVE H.264 and HEVC each decoded 30/30 synthetic 1080p frames. MCTF preserved timestamps with no blank frames and reduced static temporal noise to 0.46×. Final kernel retest pending.",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/7111#issuecomment-7897805626",
+     "url": "https://github.com/aurora-silicon/linux/pull/7111#issuecomment-7897805626",
+     "kernel": "d2476ba33454",
+     "aura": "1.0.0b23",
+     "note": "linux#7111 (head d2476ba33454, merged db05e9c6e162) + aura 1.0.0b23: apple-ave (/dev/video16, MCTF /dev/video17) passed 140/140 V4L2 M2M CMD_STOP/CMD_START drain cycles (30+30 H.264/HEVC immediate STOP, 12+12 restart, 6 empty-queue, 25+25 concurrent H.264+HEVC) and ffmpeg 720p30 h264_v4l2m2m (1005K) and hevc_v4l2m2m (1010K) encodes; 0 AVE/dmesg errors.",
      "matches_pin": false
     },
     "jpeg": {
@@ -22553,12 +22553,12 @@
     "boot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#boot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/aura/pull/983#issuecomment-7895574338",
+     "url": "https://github.com/aurora-silicon/aura/pull/983#issuecomment-7895574338",
+     "kernel": "c0afbd055f33",
      "aura": "1.0.0b23",
-     "note": "7.3.0-73.fc45.aurora.aarch64 (rtb-1 b06c27f1) + CTXR aura 1.0.0b23 + U-Boot 2b7cca5bb0c8: Enforcing, 0 failed, apfs.ko modprobe roundtrip OK, 0 severe kernel faults.",
+     "note": "7.3.0-77.fc44.aurora.aarch64 (c0afbd055f33) + Stage 2 1.0.0b23 (aura#983 head 12b0c3e58689, merged 1a73c44b6373, Stage 1 1.0.0b8): one-shot trial boot into Linux in 12 s; aurora-hw-smoke.sh neo --laptop PASS (kernel, usrmerge, card1 apple-drm, renderD128 drm_aurora, apple-panel-bl, PipeWire sinks) and sensorless Touch ID SPI DT contract verified, 0 errors.",
      "matches_pin": false
     },
     "stub-272": {
@@ -22586,12 +22586,12 @@
     "ext-display": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j700.md#ext-display",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-20",
+     "evidence": "https://github.com/aurora-silicon/linux/pull/6817#issuecomment-7839701989",
+     "url": "https://github.com/aurora-silicon/linux/pull/6817#issuecomment-7839701989",
+     "kernel": "9ff183db50b7",
      "aura": "1.0.0b23",
-     "note": "card1-DP-1 connected 2560x1440 (34 modes) on b06c27f1; fullscreen 3x pre-deep + post-wake + bounded FB retirement also verified on rtb-1 linux#6817.",
+     "note": "rtb-1 linux#6817 (head 9ff183db50b7, merged 87d21ba70286) + aura 1.0.0b23: external DP-1 (2560x1440@144 Hz) + eDP-1 passed 3x pre-deep GTK4 fullscreen enter/exit, 1x deep sleep (success=1 fail=0), and post-wake fullscreen enter/exit with identical FB retention snapshots, 0 DCP rejects/PRIME ENOMEM/severe faults, SELinux Enforcing.",
      "matches_pin": false
     },
     "display-audio": {
