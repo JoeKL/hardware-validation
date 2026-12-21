@@ -13642,16 +13642,96 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 0,
-    "partial": 0,
+    "working": 3,
+    "partial": 4,
     "broken": 0,
-    "untested": 74,
+    "untested": 67,
     "na": 0,
     "applicable": 74,
     "working_on_pin": 0,
-    "stale_working": 0
+    "stale_working": 3
    },
-   "features": {}
+   "features": {
+    "ext-display": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#ext-display",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#external-display",
+     "issue": "https://github.com/aurora-silicon/linux/pull/6962",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#external-display",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Stock -85 lacks the handoff. With the local #6962 DTB backport, the owner verified USB-C DP Alt Mode at 2560x1440 about 180 Hz.",
+     "matches_pin": false
+    },
+    "hdmi-out": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#hdmi-out",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#native-hdmi",
+     "issue": "https://github.com/aurora-silicon/linux/pull/4186",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#native-hdmi",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Stock -85 lacks native HDMI. The local driver and DTB backport restored 2560x1440 at about 60 Hz at boot and after unplug/replug, confirmed by the owner and kernel modeset logs.",
+     "matches_pin": false
+    },
+    "mics": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#mics",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#microphone",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#microphone",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Default sgv2.mic.j604 48 kHz capture; HQAI present and LP hidden in PipeWire.",
+     "matches_pin": false
+    },
+    "secure-boot": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#secure-boot",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#security-feature-availability",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#security-feature-availability",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Five measurement nodes visible; UEFI Secure Boot is disabled in Setup Mode, lockdown none. Enforcing chain unverified.",
+     "matches_pin": false
+    },
+    "ane": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#ane",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#neural-engine",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#neural-engine",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. H16 ABI 3, accel0 open, ANE denoise executed both test models with full changed output.",
+     "matches_pin": false
+    },
+    "video-enc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#video-enc",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#video-encoding-and-noise-filtering",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#video-encoding-and-noise-filtering",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. Apple AVE H.264 and HEVC decoded 60/60 frames each. AVE MCTF output fed both hardware encoders at 1080p and decoded 12/12 frames per codec.",
+     "matches_pin": false
+    },
+    "sdcard": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j604.md#sdcard",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#sdxc-reader",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j604/20261221-alarm-85-live.md#sdxc-reader",
+     "kernel": "14684aee7579824f311c42ad54018e6d62ac089a",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2. GL9755 bound. One insertion timed out; a later reinsert enumerated a 116 GiB SDXC card at SDR104 after transient -110 errors. Owner confirmed access; first-insert reliability remains open.",
+     "matches_pin": false
+    }
+   }
   },
   "j715": {
    "name": "MacBook Air 15\" M4",
@@ -18351,14 +18431,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 8,
+    "working": 42,
     "partial": 1,
     "broken": 0,
-    "untested": 61,
+    "untested": 27,
     "na": 0,
     "applicable": 70,
     "working_on_pin": 0,
-    "stale_working": 8
+    "stale_working": 42
    },
    "features": {
     "boot": {
@@ -18372,6 +18452,17 @@
      "note": "Cold boot from macOS 27.2.1 (stub 27.2) into Aurora 45 / niri 26.04 Wayland desktop; systemctl --failed empty (system and user).",
      "matches_pin": false
     },
+    "stub-272": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#stub-272",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Stub and system firmware both 27.2 (Aura Stage 2 1.0.0b23-9-g1a73c44b).",
+     "matches_pin": false
+    },
     "display": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#display",
@@ -18381,6 +18472,72 @@
      "kernel": "5c54ae5ad223",
      "aura": "1.0.0b20",
      "note": "eDP-1 2880x1864@60; brightnessctl 55/250/500 readback and DPMS off/on via niri worked; SMC total power follows brightness (0.676 W off to 9.63 W at 500/500).",
+     "matches_pin": false
+    },
+    "notch": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#notch",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). apple-dcp 286e00000.dcp detects 64 px notch (shown, 2880x1864).",
+     "matches_pin": false
+    },
+    "ext-display": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#ext-display",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). USB-C to HDMI adapter: owner confirmed the picture; DP-2 on an active CRTC, KWin desktop extended at 1920x1080@60 (38 modes); reconnects after hibernation and deep sleep.",
+     "matches_pin": false
+    },
+    "display-audio": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#display-audio",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Owner heard sound from an HDMI monitor via a USB-C to HDMI adapter (stereo only; multichannel not tried); jack and ELD present, back after hibernation and deep sleep.",
+     "matches_pin": false
+    },
+    "gpu": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#gpu",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Borealis Vulkan on Apple M5 (G17G C0); top pstate 12 / 1578 MHz under load; headless vkmark 21276 baseline, 20629 after hibernation, 14769 after deep sleep.",
+     "matches_pin": false
+    },
+    "speakers": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#speakers",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Owner heard sound from the built-in speakers through speakerguardd v2 (6 amps, guard active); cards back after hibernation and deep sleep.",
+     "matches_pin": false
+    },
+    "mics": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#mics",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). AppleJ815Mic (HQAI, card 0) 48 kHz 3-channel capture via PipeWire verified (94208 frames, RMS 8.5, 166484/282624 non-zero samples).",
      "matches_pin": false
     },
     "camera": {
@@ -18406,6 +18563,17 @@
      "note": "wlp1s0f0 on the 5 GHz AP 5 GHz ch36 160 MHz (936 Mb/s rx), power save on; nmcli radio off, then on 360 s later, re-associated automatically; whole session over Wi-Fi.",
      "matches_pin": false
     },
+    "bluetooth": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#bluetooth",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Factory address, powered, 10 s scan found 13 devices; stays up through hibernation and deep sleep. No device paired.",
+     "matches_pin": false
+    },
     "input": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#input",
@@ -18415,6 +18583,72 @@
      "kernel": "5c54ae5ad223",
      "aura": "1.0.0b20",
      "note": "Apple MTP keyboard, Apple MTP multi-touch Force Click, Apple MTP multi-touch in /proc/bus/input/devices; internal keyboard and trackpad used for login and desktop.",
+     "matches_pin": false
+    },
+    "touchid-internal": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#touchid-internal",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Owner enrolled the right index finger (fprintd); fprintd-verify match, sudo by fingerprint alone (no password available), locked Plasma screen unlocked by fingerprint.",
+     "matches_pin": false
+    },
+    "sep": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#sep",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). apple_sep 30a600000.sep ready in 829 ms (12 endpoints, key store open, xART 12 live records, 0 malformed), /dev/sep-{bio,key,attest,pnon} live, /dev/hwrng read 64 B; survives deep sleep and hibernation.",
+     "matches_pin": false
+    },
+    "smc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#smc",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). macsmc_hwmon exposes 59/59 temp, 34/34 voltage, 27/27 current, 41/41 power channels (0 read errors); 18 CPU die thermal zones (sustainable_power=15000) bound to cpufreq-cpu0/cpu1; 20 s 10-thread load 34.2-36.2 C -> 102.2 C (52.07 W peak) and cooled cleanly; AC online and RTC wake verified.",
+     "matches_pin": false
+    },
+    "battery": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#battery",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Charge limit 80% (85 written and read back, then restored); charger online, battery held at 88% with 0 mA, Not charging; owner saw charging (amber LED) before the limit.",
+     "matches_pin": false
+    },
+    "magsafe": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#magsafe",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). MagSafe supply online; owner saw the LED amber while charging and green once charging stopped at the charge limit.",
+     "matches_pin": false
+    },
+    "usb-pd": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#usb-pd",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). tps6598x PD controllers (3-08, 3-0a, 3-0c) bound, port0 sink PD 2.0 + port0-partner, tps6598x_source_psy_3_08 live (20.0 V, 1.74 A).",
      "matches_pin": false
     },
     "power-profiles": {
@@ -18450,6 +18684,50 @@
      "note": "apple_idle driver: cpu0 state0/state1 WFI, latency 1 us each; usage/time counters advance (no deeper state exposed).",
      "matches_pin": false
     },
+    "perf-pmu": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#perf-pmu",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). perf counts cycles/instructions on both core types: P 4.19 GHz IPC 5.45, E 2.70 GHz IPC 4.12.",
+     "matches_pin": false
+    },
+    "sme": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#sme",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). AT_HWCAP2 SME=1 SME2=1 (sme/sme2/sme2p1, 64-byte SVL); userspace rdsvl/smstart/zero {za}/smstop verified (svl=64 bytes).",
+     "matches_pin": false
+    },
+    "mte": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#mte",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). 1046832 KiB mte-tag-storage, AT_HWCAP2 MTE=1, prctl PR_MTE_TCF_SYNC rc=0; PROT_MTE irg/stg valid read (0x5a) and synchronous mismatched-tag fault (SIGSEGV si_code=9) verified.",
+     "matches_pin": false
+    },
+    "s2idle": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#s2idle",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). 10.6 s RTC-alarm s2idle suspend and wake (success=1 fail=0) with speakerguardd-v2 active, 0 oops, 0 failed units.",
+     "matches_pin": false
+    },
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#deep-sleep",
@@ -18459,6 +18737,182 @@
      "kernel": "5c54ae5ad223",
      "aura": "1.0.0b20",
      "note": "mem_sleep = s2idle [deep]; systemctl suspend entered deep sleep (PM: suspend entry (deep)); 20-min sleep and short sleep both resumed by key, Wi-Fi re-associated; post-wake screen-off idle 0.700 W vs 0.650 W.",
+     "matches_pin": false
+    },
+    "reboot": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#reboot",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Clean reboots across test kernels and apple_wdt (/dev/watchdog0) live.",
+     "matches_pin": false
+    },
+    "nvram": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#nvram",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). /dev/mtd/by-name/nvram (/dev/mtd3, 1 MiB) readable via aurora-nvram read (36 variables parsed; read-only check).",
+     "matches_pin": false
+    },
+    "nvme": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#nvme",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). APPLE SSD AP0512Z (465.9 GiB, 32.85 C), TRIM advertised (4K/2T), 256 MiB O_DIRECT read 10.3 GB/s; survives s2idle, deep sleep, and hibernation.",
+     "matches_pin": false
+    },
+    "ane": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#ane",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Camera-denoise network on the ANE matches the reference output (100.00% luma within 1); parks 3 s after the run; works after hibernation and deep sleep.",
+     "matches_pin": false
+    },
+    "video": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#video",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). avd (501080000.avd, /dev/video10) via GStreamer v4l2codecs decodes 640x480 streams bit-exact vs ffmpeg software decode (max_diff=0): H.264 v4l2slh264dec (30/30, 30 IRQs), HEVC v4l2slh265dec (30/30, 30 IRQs), VP9 v4l2slvp9dec (30/30, 60 IRQs).",
+     "matches_pin": false
+    },
+    "av1": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#av1",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). avd (501080000.avd, /dev/video10) via GStreamer v4l2slav1dec decodes 15/15 640x480 AV1 frames bit-exact vs ffmpeg software decode (max_diff=0, 31 IRQs).",
+     "matches_pin": false
+    },
+    "video-enc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#video-enc",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). AVE: H.264 Baseline, H.264 and HEVC with B-frames encodes pass; MCTF pre-filter not exercised.",
+     "matches_pin": false
+    },
+    "jpeg": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#jpeg",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Both engines: encode 720p/1080p 4/4 (worst luma 42.6 dB); hardware decode vs software decoder Y 77.1 dB, max diff 1.",
+     "matches_pin": false
+    },
+    "prores": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#prores",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). Encode 10x 1080p NV16, ffmpeg decodes them (worst luma 66.4 dB); hardware decode of a 1080p 422 HQ frame vs software Y 66.7 dB, max diff 1.",
+     "matches_pin": false
+    },
+    "scaler": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#scaler",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). apple-scaler (305000000.scaler, MSR23, /dev/video17) via GStreamer v4l2convert scales 15/15 640x480 NV12 frames to 320x240 NV12 (1705845/1728000 non-zero bytes).",
+     "matches_pin": false
+    },
+    "usb": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#usb",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). 3 Type-C ports (port0-port2, PD rev 2.0) and 2 Thunderbolt/USB4 domains (409ac0000.acio, 401ac0000.acio) bound; survive s2idle, deep sleep, and hibernation.",
+     "matches_pin": false
+    },
+    "sensors-aop": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#sensors-aop",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr4187-hibernation-validation.md",
+     "kernel": "ad0d84f4f9dd",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #4187 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). All 6 AOP IIO sensors live: ALS 130 lux / 4790 K, lid angle 96 deg, accel 1.00 g at rest, gyro; after hibernation and deep sleep.",
+     "matches_pin": false
+    },
+    "kbd-backlight": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#kbd-backlight",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). /sys/class/leds/kbd_backlight/brightness write 0 -> 64 -> 0 verified (max 255).",
+     "matches_pin": false
+    },
+    "crypto-aes": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#crypto-aes",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). apple_aes hardware AES drivers (ctr/cbc/ecb-aes-apple-sio, priority 150) all selftest: passed in /proc/crypto.",
+     "matches_pin": false
+    },
+    "nfc": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#nfc",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). apple-stockholm 0-09: NCI 1.0 controller, manufacturer 0x04, firmware 41010160, 0 RF interfaces, parked off.",
+     "matches_pin": false
+    },
+    "cpu-info": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j815.md#cpu-info",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j815/20261221-pr7248-dt-parity-and-device-validation.md",
+     "kernel": "90c4a208ce5f",
+     "aura": "1.0.0b23-9-g1a73c44b",
+     "note": "Stub 27.2; dev stack (linux #7248 head on Arch Linux ARM, cmdline adds user4k=on pcie_aspm=off). lscpu + apple-cpufreq (schedutil): 4 P-cores (policy0, 300-4464 MHz) + 6 E-cores (policy1, 300-2964 MHz), 10/10 online.",
      "matches_pin": false
     }
    }
@@ -18547,14 +19001,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 40,
+    "working": 41,
     "partial": 13,
     "broken": 0,
-    "untested": 23,
+    "untested": 22,
     "na": 0,
     "applicable": 76,
     "working_on_pin": 0,
-    "stale_working": 40
+    "stale_working": 41
    },
    "features": {
     "boot": {
@@ -18572,23 +19026,23 @@
     "stub-272": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#stub-272",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
      "aura": "1.0.0b23",
-     "note": "Stub 27.2 (GPU/AVE fw 26B123), linux-aurora 7.3.0.aurora1-76 / aura 1.0.0b23-1 / uboot-aurora 2026.07.aurora15-16",
+     "note": "aurora-stub offer --status up-to-date: os-fw/system-fw 27.2, stage1/stage2 1.0.0b23 (trial pending: no), linux-aurora 7.3.0.aurora1-84 / aura 1.0.0b23-2 / uboot-aurora 2026.07.aurora15-17.",
      "matches_pin": false
     },
     "display": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#display",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
      "aura": "1.0.0b23",
-     "note": "eDP-1 3024x1964@120 XRGB8888 cm=srgb, backlight 250/600, 0 XR24 errors in dmesg",
+     "note": "card1 (apple-drm) eDP-1 3024x1964@120 Hz XRGB8888, colorManagementPreset=edid, hardwareCursorsInUse=true, backlight 600/600, 0 XR24 errors.",
      "matches_pin": false
     },
     "refresh": {
@@ -18626,12 +19080,12 @@
     "notch": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#notch",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
      "aura": "1.0.0b23",
-     "note": "notch=shown active on eDP-1; Hyprland reserved top 32 px",
+     "note": "DT asahi,show-notch=1; Hyprland eDP-1 reserved top 32 px (0 32 0 0).",
      "matches_pin": false
     },
     "ext-display": {
@@ -18837,12 +19291,12 @@
     "smc": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#smc",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261218-b06c27f1-live-sweep.md",
-     "kernel": "b06c27f1b913f0993baccfb5a29d00a80d2e64f1",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
      "aura": "1.0.0b23",
-     "note": "macsmc 38c600000.smc active (59 temp channels, fan 0 rpm idle, lid/accel/gyro/ALS 269 lux 5340 K)",
+     "note": "macsmc 38c600000.smc active: macsmc_hwmon 59 temp channels, 1 fan (0 rpm idle), macsmc_soc_die 26/26 keys, macsmc-rtc (rtc1), macsmc-input, macsmc-reboot.",
      "matches_pin": false
     },
     "battery": {
@@ -18891,12 +19345,12 @@
     "cpufreq": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#cpufreq",
-     "date": "2026-12-05",
-     "evidence": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/cpufreq-load.txt",
-     "url": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/cpufreq-load.txt",
-     "kernel": "1675a62307d2a1033e06be35d8b2a97b06600701",
-     "aura": "1.0.0b19",
-     "note": "under load policy0 reaches 4608000 and policy1 reaches 3048000, both drop to 300000/1992000 when idle",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
+     "aura": "1.0.0b23",
+     "note": "schedutil: policy0 (0,7-9) idle 300000 kHz, 1P pinned (cpu7) and 10-core load 4608000 kHz; policy1 (1-6) idle 972000 kHz, 10-core load 3048000 kHz.",
      "matches_pin": false
     },
     "cpuidle": {
@@ -18922,25 +19376,25 @@
      "matches_pin": false
     },
     "sme": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#sme",
-     "date": "2026-12-05",
-     "evidence": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/sme-mte.txt",
-     "url": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/sme-mte.txt",
-     "kernel": "1675a62307d2a1033e06be35d8b2a97b06600701",
-     "aura": "1.0.0b19",
-     "note": "sme sme2 sme2p1 and the SME matrix extensions are in /proc/cpuinfo; no SME workload run; CPU flags only, no SME workload run",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-sme.log",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-sme.log",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
+     "aura": "1.0.0b23",
+     "note": "Stub 27.2, linux-aurora 7.3.0.aurora1-84 / aura 1.0.0b23-2: AT_HWCAP SVE=0, AT_HWCAP2 SME=1 SME2=1 SME2P1=1, rdsvl=64 bytes (16 fp32 lanes, 16x16 za0.s). Compiled with clang 23.1.7 -march=armv8-a+sme+sme2 (armv9-a emits non-streaming SVE addvl and SIGILLs): single fmopa 1000x16x16 (256k elems vs fmaf ref) 0 mismatches, 2x accum fmopa non-dyadic (256k elems vs fmaf ref) 0 mismatches, ZA context-switch across 50 ms usleep 256/256 bit-exact, SME2 multi-vector add/mova vgx2 32/32 exact, SVCR=0 after smstop, 0 kernel faults.",
      "matches_pin": false
     },
     "mte": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#mte",
-     "date": "2026-12-05",
-     "evidence": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/mte-support.txt",
-     "url": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/mte-support.txt",
-     "kernel": "1675a62307d2a1033e06be35d8b2a97b06600701",
-     "aura": "1.0.0b19",
-     "note": "kernel reports detected Memory Tagging Extension and Store Only MTE Tag Check and reserves mte-tag-storage; no userspace MTE program run; kernel detection and tag storage only, no MTE program run",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
+     "aura": "1.0.0b23",
+     "note": "CONFIG_ARM64_MTE=y and kernel reserves mte-tag-storage@103ae200000 (522720 KiB), but default cmdline passes arm64.nomte so mte is absent from /proc/cpuinfo Features; no userspace MTE program run.",
      "matches_pin": false
     },
     "s2idle": {
@@ -19107,12 +19561,12 @@
     "sensors-aop": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#sensors-aop",
-     "date": "2026-12-15",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261215-sensors-aop-84734bd09c79.log",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261215-sensors-aop-84734bd09c79.log",
-     "kernel": "84734bd09c79f298a478c7483a1ba611621d6964",
-     "aura": "1.0.0b20",
-     "note": "Stub 27.2, stock linux-aurora 7.3.0.aurora1-57 / aura 1.0.0b20-3: all 6 AOP IIO sensor devices bound and reading live values (aop-sensors-als 241 lux / 4354 K, aop-sensors-als-temp 30.5 C, aop-sensors-las 114 deg, aop-sensors-accel 3-axis at 100 Hz, aop-sensors-gyro 3-axis at 100 Hz, aop-sensors-devmotion6 quaternion at 50 Hz)",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
+     "aura": "1.0.0b23",
+     "note": "All 6 AOP IIO sensors bound and reading live: las (112), als-temp (26.1 C, 1 Hz), als (95.9 lux, 2606 K), devmotion6 (quaternion, 50 Hz), accel (3-axis, 100 Hz), gyro (3-axis, 100 Hz).",
      "matches_pin": false
     },
     "kbd-backlight": {
@@ -19137,15 +19591,26 @@
      "note": "Stub 27.2, stock Wave 7 linux-aurora 7.3.0.aurora1-61 / aura 1.0.0b20.r20261213-1 (stage2 1.0.0b20-179-gb8c198bd): soc/crypto@3a500c000 (apple,t8142-aes) is okay, apple-sio-aes-crypto AES engine rev 5 ready (42-bit DMA, priority 150), ctr/cbc/ecb-aes-apple-sio selftests passed; dm-crypt 8 MiB cbc(aes)+ctr(aes) 128/256-bit ciphertext BIT-EXACT vs aes-ce with HW decrypt roundtrip OK and mapped_refcnt=2 (0 kernel errors)",
      "matches_pin": false
     },
+    "nfc": {
+     "state": "partial",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#nfc",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
+     "aura": "1.0.0b23",
+     "note": "27.2 stub, linux-aurora 7.3.0.aurora1-84: apple-stockholm binds 0-09 (/soc/spmi@390914000/nfc@9, apple,stockholm-nci): NCI 1.0 controller, manufacturer 0x04, firmware 41010160, 0 RF interfaces; parked off. No /sys/class/nfc/ exposed.",
+     "matches_pin": false
+    },
     "cpu-info": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j704.md#cpu-info",
-     "date": "2026-12-05",
-     "evidence": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/cpu-x.txt",
-     "url": "https://github.com/wyr1028/j704-m5-linux-report/blob/main/evidence/10-cpu/cpu-x.txt",
-     "kernel": "1675a62307d2a1033e06be35d8b2a97b06600701",
-     "aura": "1.0.0b19",
-     "note": "10 cores: 4 performance (max 4608 MHz) + 6 efficiency (max 3048 MHz)",
+     "date": "2026-12-21",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261221-5d87fa79-live-sweep.md",
+     "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
+     "aura": "1.0.0b23",
+     "note": "10 cores online: 4 performance (cpu0,7-9, part 0x063, max 4608 MHz) + 6 efficiency (cpu1-6, part 0x062, max 3048 MHz).",
      "matches_pin": false
     }
    }
