@@ -2255,12 +2255,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#speakers",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-offer.md#open-hardware-tests",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md",
      "issue": "https://github.com/aurora-silicon/speakerguardd/issues/415",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-offer.md#open-hardware-tests",
-     "kernel": "07adaadd88ab",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md",
+     "kernel": "07adaadd88abfb8a267ce1dbe38487df10395319",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2 saved Fedora. Protected default on SGv2 0.75, THP_enabled 1. DNF offered 0.88 while ten PipeWire packages stayed pinned. Stored DNF plan paired all ten. Activation, startup under load and playback pending.",
+     "note": "27.2. Protected default after silent #461 test. Restored SGv2 0.75 host had 32 MiB anonymous huge pages. Signed .3 preview paired SGv2 0.88 with ten PipeWire upgrades. Startup under load and playback pending.",
      "matches_pin": false
     },
     "headphones": {
@@ -2367,7 +2367,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md",
      "kernel": "5d87fa79150ac61d161df0f5e2408d04d9a296c8",
      "aura": "1.0.0b23",
-     "note": "27.2. Fedora -79 one-shot restored all 3 identities. Matching usable before and after deep sleep. Normal package upgrade, finger unlock and sudo pending.",
+     "note": "27.2. Fedora -79 trial restored three identities, matching usable before and after deep. Signed .3 preview selected all four fingerprint upgrades and SEP 1-41. Actual upgrade, finger unlock and sudo pending.",
      "matches_pin": false
     },
     "touchid-external": {
