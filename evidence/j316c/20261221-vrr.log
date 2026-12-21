@@ -1,0 +1,152 @@
+# J316c (MacBook Pro 16-inch 2021, M1 Max, T6001): variable refresh rate on the internal panel, firmware 13.5
+# Install: Aurora Fedora Remix 44 from packages. Kernel 7.3.0-80.fc44.aurora = aurora-silicon/linux 14684aee7579 (package changelog
+# below), Stage 2 1.0.0b23-1-gb63959a9, Stage 1 1.0.0b14-g3ff77894, OS firmware (stub) 13.5, system firmware 27.2.
+# KWin 6.8.4-3.fc44.aurora4 (Plasma, Wayland), Mesa 27.0.0-13.fc44.aurora. aurora.compute_preempt=1 on the command line was added by the
+# tester. Power profile balanced, on the charger, no external display, eDP-1 at 3456x2234@120, scale 1.7, the desktop in normal use.
+# Part 1: KWin policy "Automatic", two fullscreen clients at 48 fps. VRR_ENABLED of the CRTC is read through the KMS property ioctls at 20 Hz.
+# Part 2: the same boot, KWin policy "Never" against "Automatic" and "Always": when frames reached the screen (wp_presentation feedback,
+# timestamps from the display driver), for a fullscreen GLES client that commits on a timer at a fixed rate.
+# Reading the DCP lines: minRR is 16.16 fixed point, 0x180000 = 24 Hz, 0x780000 = 120 Hz.
+# By eye: the tester saw no flicker during the fullscreen runs.
+# Limits: the timestamps are the driver's, not an external measurement of the panel. The policy of a run is in its file name; it was set
+# with kscreen-doctor before the run. Not tested: games, external displays, s2idle with VRR on, rates below 48 fps.
+# Left out: a first try of part 1, where the ffplay command had no end and was stopped by hand. Its GLES run is listed at the end of part 1.
+
+### conditions
+kernel 7.3.0-80.fc44.aurora.aarch64; profile balanced; cmdline extra: aurora.compute_preempt=1
+* Mon Dec 21 2026 <packager> - 7.3.0-80.aurora
+- Pin linux at 14684aee7579. Drop linux#7095. It froze the screen under
+
+### part 1: VRR_ENABLED (KWin policy Automatic)
+connector 49: vrr_capable=1
+21:44:45.651 crtc 47 3456x2234@120 VRR_ENABLED=0
+21:44:47.313 crtc 47 3456x2234@120 VRR_ENABLED=1
+21:44:53.302 crtc 47 3456x2234@120 VRR_ENABLED=0
+21:44:55.375 crtc 47 3456x2234@120 VRR_ENABLED=1
+21:45:01.385 crtc 47 3456x2234@120 VRR_ENABLED=0
+
+### part 1: what ran
+21:44:47.141 ffplay -fs, testsrc2 1920x1080 at 48 fps, start
+21:44:53.309 ffplay end, rc 0
+21:44:55.312 presprobe-egl, fullscreen GLES client committing at 48 fps, start
+  289 frames committed, 288 presented (0 zero-copy = direct scanout), 0 discarded in 6 s, surface 2033x1314 -> automatic-full-48.csv
+21:45:01.345 presprobe-egl end, rc 0
+
+### part 1: every kernel message from the start of the run to its end
+Dec 21 21:44:47.291186 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:44:53.275173 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:44:55.354192 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:45:01.357316 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+
+### part 1: frame intervals of presprobe-egl (6 s run)
+automatic-full-48.csv        want 20.83 ms: within 1 ms  70.7 %  median 20.83  p5 16.67  p95 24.99  stdev 2.95
+the same client in the first try:
+automatic-full-48.csv        want 20.83 ms: within 1 ms  82.9 %  median 20.83  p5 16.67  p95 25.00  stdev 2.46
+
+### part 2: frame intervals, fullscreen client at a fixed rate (POLICY-PASS-full-FPS)
+never-1-full-48.csv          want 20.83 ms: within 1 ms  23.0 %  median 20.59  p5 16.62  p95 29.01  stdev 5.35
+never-2-full-48.csv          want 20.83 ms: within 1 ms  20.9 %  median 20.57  p5 16.70  p95 28.98  stdev 5.26
+automatic-1-full-48.csv      want 20.83 ms: within 1 ms  83.3 %  median 20.83  p5 16.67  p95 25.00  stdev 2.34
+automatic-2-full-48.csv      want 20.83 ms: within 1 ms  81.2 %  median 20.83  p5 16.74  p95 25.00  stdev 2.22
+automatic-3-full-48.csv      want 20.83 ms: within 1 ms  79.4 %  median 20.83  p5 16.76  p95 24.94  stdev 2.35
+never-2-full-60.csv          want 16.67 ms: within 1 ms  53.8 %  median 16.75  p5  8.32  p95 20.79  stdev 4.48
+automatic-2-full-60.csv      want 16.67 ms: within 1 ms  87.2 %  median 16.67  p5 13.11  p95 18.86  stdev 1.32
+never-2-full-80.csv          want 12.50 ms: within 1 ms   1.5 %  median  8.44  p5  8.27  p95 20.74  stdev 5.53
+automatic-2-full-80.csv      want 12.50 ms: within 1 ms  83.7 %  median 12.50  p5  8.46  p95 16.65  stdev 1.75
+never-1-full-90.csv          want 11.11 ms: within 1 ms   3.0 %  median  8.42  p5  8.28  p95 20.66  stdev 4.72
+automatic-1-full-90.csv      want 11.11 ms: within 1 ms   2.2 %  median 12.19  p5  8.42  p95 12.77  stdev 2.36
+automatic-2-full-90.csv      want 11.11 ms: within 1 ms   0.7 %  median 12.30  p5  8.43  p95 12.52  stdev 2.28
+always-1-full-48.csv         want 20.83 ms: within 1 ms  89.2 %  median 20.83  p5 16.89  p95 21.19  stdev 1.39
+always-1-full-90.csv         want 11.11 ms: within 1 ms   1.5 %  median 12.34  p5  8.39  p95 12.73  stdev 2.14
+
+### part 2: end time of each run
+21:27:06.437 never-1-full-90.csv
+21:27:14.489 never-1-full-48.csv
+21:27:49.620 always-1-full-90.csv
+21:27:57.657 always-1-full-48.csv
+21:28:38.668 automatic-1-full-90.csv
+21:28:46.737 automatic-1-full-48.csv
+21:29:14.612 automatic-2-full-48.csv
+21:29:22.688 automatic-2-full-60.csv
+21:29:30.756 automatic-2-full-80.csv
+21:29:38.828 automatic-2-full-90.csv
+21:30:05.625 never-2-full-48.csv
+21:30:13.167 never-2-full-60.csv
+21:30:20.704 never-2-full-80.csv
+21:30:37.852 automatic-3-full-48.csv
+
+### part 2: every adaptive_sync request of the DCP from 21:26 to 21:31
+(21:27:14.547 and 21:28:04.540 are the switches of the policy to and from Always)
+Dec 21 21:27:14.547121 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:28:04.540217 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:28:30.684327 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:28:38.695195 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:28:38.756167 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:28:46.764227 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:06.635198 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:14.636203 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:14.706190 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:22.711465 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:22.777169 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:30.778244 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:30.848167 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:29:38.856247 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:30:30.365168 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x180000, mediaTargetRate = 0x0, Fractional Rate = 0
+Dec 21 21:30:37.878475 kernel: apple-dcp 38bc00000.dcp: RTKit: syslog message: FramebufferDCP.cpp:5931: IOMFBParameter_adaptive_sync Req minRR = 0x780000, mediaTargetRate = 0x0, Fractional Rate = 0
+
+### all display lines of the kernel (dcp, drm, dptx, iomfb; any level) from 21:26:00 to 21:46:30
+38 lines, 38 of them adaptive_sync requests, others: 0
+
+### vrrprop.py
+#!/usr/bin/python3 -I
+"""vrrprop.py SECONDS: VRR_ENABLED of every active CRTC, printed whenever it changes (sampled at 20 Hz), after vrr_capable of the connectors
+that have it. Reads properties only: no DRM master, no connector probe."""
+import ctypes, fcntl, glob, struct, sys, time
+
+def iowr(nr, size): return (3 << 30) | (size << 16) | (0x64 << 8) | nr
+RES, CRTC, PROP, OBJ = '4Q8I', 'Q7I68s', '2Q2I32s2I', '2Q3I4x'
+names = {}
+
+def call(fd, nr, fmt, *fields):
+    buf = bytearray(struct.pack(fmt, *fields)); fcntl.ioctl(fd, iowr(nr, len(buf)), buf, True); return struct.unpack(fmt, buf)
+
+def props(fd, obj, kind):
+    n = call(fd, 0xB9, OBJ, 0, 0, 0, obj, kind)[2]
+    ids, vals = (ctypes.c_uint32 * n)(), (ctypes.c_uint64 * n)()
+    n = call(fd, 0xB9, OBJ, ctypes.addressof(ids), ctypes.addressof(vals), n, obj, kind)[2]
+    for i in ids[:n]:
+        if i not in names: names[i] = call(fd, 0xAA, PROP, 0, 0, i, 0, b'', 0, 0)[4].split(b'\0')[0].decode()
+    return {names[i]: v for i, v in zip(ids[:n], vals[:n])}
+
+for card in sorted(glob.glob('/dev/dri/card*')):
+    fd = open(card, 'r+b', buffering=0)
+    try: r = call(fd, 0xA0, RES, *[0] * 12)
+    except OSError: continue
+    if r[5]: break
+crtcs, conns = (ctypes.c_uint32 * r[5])(), (ctypes.c_uint32 * r[6])()
+call(fd, 0xA0, RES, 0, ctypes.addressof(crtcs), ctypes.addressof(conns), 0, 0, r[5], r[6], 0, 0, 0, 0, 0)
+for c in conns:
+    p = props(fd, c, 0xc0c0c0c0)
+    if p.get('vrr_capable'): print(f"connector {c}: vrr_capable={p.get('vrr_capable')}")
+last, end = {}, time.time() + float(sys.argv[1])
+while time.time() < end:
+    for c in crtcs:
+        m = call(fd, 0xA1, CRTC, 0, 0, c, 0, 0, 0, 0, 0, b'')
+        if not m[7]: continue
+        w, h, hz = struct.unpack_from('<H', m[8], 4)[0], struct.unpack_from('<H', m[8], 14)[0], struct.unpack_from('<I', m[8], 24)[0]
+        v = props(fd, c, 0xcccccccc).get('VRR_ENABLED')
+        if last.get(c) != v:
+            t = time.time(); print(f"{time.strftime('%H:%M:%S', time.localtime(t))}.{int(t % 1 * 1000):03d} crtc {c} {w}x{h}@{hz} VRR_ENABLED={v}", flush=True); last[c] = v
+    time.sleep(0.05)
+
+### hist.py
+#!/usr/bin/env python3
+"""hist.py FILE...: the intervals between two frames, for a client committing at a fixed rate; the share within 1 ms of the client's own
+frame time. Frames presented between second 1 and second 7 of the run (the 6 s run: to its end)."""
+import csv, sys, statistics as s
+for f in sys.argv[1:]:
+    p = [float(r["presented_s"]) for r in csv.DictReader(open(f)) if r["state"] == "1"]
+    p = [x for x in p if 1 <= x < 7]; d = sorted((b - a) * 1e3 for a, b in zip(p, p[1:]))
+    fps = float(f.rsplit("-", 1)[1][:-4]) or 120; want = 1e3 / fps
+    near = 100 * sum(abs(x - want) < 1 for x in d) / len(d); q = lambda k: d[int(k * (len(d) - 1))]
+    print(f"{f:28s} want {want:5.2f} ms: within 1 ms {near:5.1f} %  median {q(.5):5.2f}  p5 {q(.05):5.2f}  p95 {q(.95):5.2f}  stdev {s.pstdev(d):4.2f}")
