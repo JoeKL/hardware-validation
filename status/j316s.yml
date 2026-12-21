@@ -142,13 +142,12 @@ features:
     state: working
   deep-sleep:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6
-    kernel: 066102479ff6503f6c779d02cfe38666f50804d2
-    note: FW 27.2. One 15 s rtc1 mem cycle with matched DTB. Same boot, deep entry
-      and exit, boot object and success 0 to 1, fail 0. SEP matching usable on wake.
-      Saved return clean.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md
+    kernel: 48a304216538ff311a2cb7ccce77f8049003ade1
+    note: 27.2. One rtc1 deep cycle, boot object and success 0 to 1, zero failures.
+      Same boot, GPU readback identical, matching usable. All 840 private CTS statuses
+      unchanged.
     state: working
   desktop-smooth:
     by: RyanTheTide
