@@ -51,14 +51,16 @@ features:
       sleeps; 5 s scan active (22 scan events, 9 devices known).
     state: working
   boot:
-    aura: 1.0.0b22.1
+    aura: 1.0.0b23
     by: DjDeveloperr
-    date: '2026-12-17'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md
-    kernel: c8ac7b988c5a
-    note: '27.2 stub. KDE Wayland on ALARM #787 with its J516s DTB, matching modules
-      and isolated root. U-Boot 6d88db74b3d5. Legacy speakersafetyd failed as on the
-      saved system. No encrypted unlock step.'
+    date: '2026-12-20'
+    evidence: https://github.com/aurora-silicon/aura/pull/983#issuecomment-7895973548
+    kernel: c0afbd055f33
+    note: '7.3.0-1-81-ARCH (c0afbd055f33) + Stage 1 1.0.0b17-gf52d8324 -> Stage 2
+      1.0.0b23 (aura#983 head 12b0c3e58689, merged 1a73c44b6373): 3/3 one-shot T6030
+      boots PASS (default native eDP-1 3456x2234 + drm_aurora + kwin_wayland, simpledrm
+      fb fallback, GPU opt-out) with SPI Touch ID status=okay and apple_sep ready
+      in 619-621 ms; 0 WARN/Oops/BUG.'
     state: working
   boot-attestation:
     aura: 1.0.0b22.1
