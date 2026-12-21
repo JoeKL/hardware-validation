@@ -88,10 +88,11 @@ features:
   deep-sleep:
     aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940
-    kernel: 59645a82396a8f81a701e40ae0c984e0f50ce4e9
-    note: '27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success
-      0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-7163-classic.md
+    kernel: d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe
+    note: 27.2. One rtc1 deep sleep on each of 48a30421 and d23e7a96. Same boot on
+      wake, 0 to 1 successes, zero failures and matching GL and Vulkan readbacks on
+      both.
     state: working
   desktop-smooth:
     by: RyanTheTide
