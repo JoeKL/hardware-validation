@@ -208,13 +208,12 @@ features:
   gpu:
     aura: dev-8785b07e4bf4
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-private-diagnostic.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/295
     kernel: 48a304216538ff311a2cb7ccce77f8049003ade1
-    note: 27.2. Both private X11 runs passed 840 cases without failures. 48a30421
-      had four additional VK passes, unchanged core and EGL, both PBO cases passed.
-      Two-queue and interleave checks passed. Original system Mesa -46 desktop EGL
-      failure remains unverified on updated packages.
+    note: 27.2. GPU readback unchanged across deep and after private CTS. All 840
+      outcomes matched the first diagnostic, both PBO cases passed. Installed desktop
+      Mesa -46 EGL retest pending.
     state: partial
   hdcp:
     aura: dev-b93a92cf49ae
