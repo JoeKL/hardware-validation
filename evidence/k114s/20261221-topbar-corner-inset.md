@@ -31,4 +31,10 @@ height, so the gap is even all round the corner. Menu open, same boot (linux 7.3
 | M4 Pro 16-inch LCD (J616s) | 200 % | 6 (44-72, no inset) | 8 |
 | M4 Pro 16-inch LCD (J616s) | 100 % | 3 (44-72, no inset) | 5 |
 
-The extension came from the 44-89 CI package, loaded as a user copy. The login screen and the package install are untested.
+These rows loaded the extension from the 44-89 CI package as a user copy.
+
+2026-12-22, K114s, Fedora 44, signed 44-89 installed from the repository: the same 20, 19 and 17 px. Login screen, idle icons:
+46 px (94 with 44-88).
+
+Ubuntu 26.04.1 on the same Mac, package version 1: the extension does not load (missing GUdev typelib, ubuntu-aurora#38), so the
+login screen keeps the stock position, 32 px.
