@@ -206,15 +206,14 @@ features:
       monitors simultaneously.
     state: untested
   gpu:
-    aura: dev-8785b07e4bf4
-    by: RyanTheTide
+    aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-offer.md#open-hardware-tests
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/91d8c41d1600ee32498b754c6cb18c52a28090a0/evidence/j316s/20261221-fedora-79.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/295
-    kernel: 48a304216538ff311a2cb7ccce77f8049003ade1
-    note: 27.2. All 840 private outcomes unchanged after deep, both PBO cases passed.
-      Testing offered -78 and Mesa -12. Verified -79 and Mesa -13 offline. Installed
-      aurora-agx desktop GLX and EGL pending.
+    kernel: 5d87fa79150ac61d161df0f5e2408d04d9a296c8
+    note: 27.2. Fedora -79 on legacy aurora 1.0.0 with private Mesa ff856dd1 passed
+      80/80 GPU rows. GL and Vulkan readback matched on reopen and after deep sleep.
+      Installed aurora-agx GLX and EGL pending.
     state: partial
   hdcp:
     aura: dev-b93a92cf49ae
