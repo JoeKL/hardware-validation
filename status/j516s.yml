@@ -515,13 +515,14 @@ features:
       accel, gyro) verified via aurora-diag@9814ad3.'
     state: working
   sep:
-    aura: 1.0.0b22.1
+    aura: 1.0.0b23
     by: DjDeveloperr
-    date: '2026-12-17'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#other-results-and-limits
-    kernel: c8ac7b988c5a
-    note: 27.2 stub. 12 endpoints ready in 619 ms. Identity source unchanged. Attestation
-      and biometric use remain separate.
+    date: '2026-12-20'
+    evidence: https://github.com/aurora-silicon/linux/pull/7114#issuecomment-7897837912
+    kernel: b7aa1c7ed184
+    note: 'linux#7114 (head b7aa1c7ed184, merged d34dc931864a) + aura 1.0.0b23: apple_sep
+      29e400000.sep ready in 619 ms with 12 endpoints, key store open, and /dev/sep-{bio,bio-rearm,attest,key,pnon}
+      registered cleanly; 0 WARN/Oops/BUG.'
     state: working
   smc:
     aura: 1.0.0b21-10-gf05476d7
