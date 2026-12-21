@@ -206,12 +206,12 @@ features:
   gpu:
     aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7163-classic.md
-    issue: https://github.com/aurora-silicon/linux/issues/7165
-    kernel: d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe
-    note: 27.2 M2 Tier 3. d23e7a96 vs 48a30421 proxy control matched 840 outcomes.
-      Both passed 80 loops and GPU reopen across deep. Full GL/GLES issues 7165 and
-      7166 remain outside this subset.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7146.md
+    issue: https://github.com/aurora-silicon/linux/issues/7187
+    kernel: 0808396a277e9ac6fbfaa27fbf8ba771d211c1dd
+    note: 27.2 Tier 3. Core and extra CTS matched 840 outcomes. 1300 PBO and 342 draw
+      passes. The first 106-case sync2 fragment group had one 16 KiB memory mismatch.
+      Base comparison pending.
     state: partial
   hdcp:
     aura: dev-8785b07e4bf4
