@@ -16820,11 +16820,12 @@
     "notch": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#notch",
-     "date": "2026-12-18",
+     "date": "2026-12-21",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
      "kernel": "b06c27f1b913",
      "aura": "1.0.0b23",
+     "note": "GNOME status pill clears the rounded corner with aurora-gnome-topbar 44-88 (needs 44-76 or newer): evidence/k114s/20261221-topbar-corner-inset.md",
      "matches_pin": false
     },
     "ext-display": {
