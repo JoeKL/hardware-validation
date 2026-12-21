@@ -327,15 +327,16 @@ features:
       reading.
     state: untested
   input:
-    aura: 1.0.0b22.1
+    aura: 1.0.0b23
     by: DjDeveloperr
-    date: '2026-12-17'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-beta-74.md#keyboard-initialization
+    date: '2026-12-20'
+    evidence: https://github.com/aurora-silicon/linux/pull/7068#issuecomment-7897866037
     issue: https://github.com/aurora-silicon/linux/issues/4021
-    kernel: c8ac7b988c5a
-    note: 27.2 stub. Linux initialized MTP keyboard, actuator, trackpad, Force Click
-      and haptics. Touch became ready after the method 2 retry. No physical key, gesture
-      or force test.
+    kernel: 635b9a27ba23
+    note: 'linux#7068 (head 635b9a27ba23, merged d48151ea3261) + aura 1.0.0b23: 37a400000.mtp
+      adopted cleanly and dockchannel-hid stm/keyboard/actuator/multi-touch ready
+      (Apple MTP keyboard, multi-touch, Force Click), 0 errors; physical key, gesture,
+      and force test still pending.'
     state: partial
   jpeg:
     aura: 1.0.0b19-g03d16c39
