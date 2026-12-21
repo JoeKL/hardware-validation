@@ -478,8 +478,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md
     issue: https://github.com/aurora-silicon/hardware-validation/issues/291
     kernel: 5d87fa79150ac61d161df0f5e2408d04d9a296c8
-    note: 27.2. Fedora -79 one-shot restored all 3 identities. Matching usable before
-      and after deep sleep. Normal package upgrade, finger unlock and sudo pending.
+    note: 27.2. Fedora -79 trial restored three identities, matching usable before
+      and after deep. Signed .3 preview selected all four fingerprint upgrades and
+      SEP 1-41. Actual upgrade, finger unlock and sudo pending.
     state: partial
   touchid-lid-disable:
     aura: 1.0.0b23
