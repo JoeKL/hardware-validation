@@ -2243,12 +2243,12 @@
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-private-diagnostic.md",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md",
      "issue": "https://github.com/aurora-silicon/hardware-validation/issues/295",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-private-diagnostic.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md",
      "kernel": "48a304216538ff311a2cb7ccce77f8049003ade1",
      "aura": "dev-8785b07e4bf4",
-     "note": "27.2. Both private X11 runs passed 840 cases without failures. 48a30421 had four additional VK passes, unchanged core and EGL, both PBO cases passed. Two-queue and interleave checks passed. Original system Mesa -46 desktop EGL failure remains unverified on updated packages.",
+     "note": "27.2. GPU readback unchanged across deep and after private CTS. All 840 outcomes matched the first diagnostic, both PBO cases passed. Installed desktop Mesa -46 EGL retest pending.",
      "matches_pin": false
     },
     "speakers": {
@@ -2537,11 +2537,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j316s.md#deep-sleep",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6",
-     "kernel": "066102479ff6503f6c779d02cfe38666f50804d2",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md",
+     "kernel": "48a304216538ff311a2cb7ccce77f8049003ade1",
      "aura": "dev-8785b07e4bf4",
-     "note": "FW 27.2. One 15 s rtc1 mem cycle with matched DTB. Same boot, deep entry and exit, boot object and success 0 to 1, fail 0. SEP matching usable on wake. Saved return clean.",
+     "note": "27.2. One rtc1 deep cycle, boot object and success 0 to 1, zero failures. Same boot, GPU readback identical, matching usable. All 840 private CTS statuses unchanged.",
      "matches_pin": false
     },
     "reboot": {
