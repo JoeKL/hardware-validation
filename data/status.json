@@ -2552,7 +2552,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md",
      "kernel": "07adaadd88abfb8a267ce1dbe38487df10395319",
      "aura": "dev-8785b07e4bf4",
-     "note": "Returned from the -79 one-shot to saved Fedora 7.3.0+ with a fresh boot ID. Success 1, no next entry, zero failed units. Original menus, kernel, initramfs and Stage 2 verified.",
+     "note": "Firmware 27.2. Verified 14 distinct saved returns across seven Beta 2 profiles. Separate -79 trial returned to saved 7.3.0+ with success 1, next clear, zero failed units and original kernel, initramfs, menus and Stage 2.",
      "matches_pin": false
     },
     "nvram": {
