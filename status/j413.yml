@@ -206,12 +206,12 @@ features:
   gpu:
     aura: 1.0.0b23
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-7146.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j413/20261221-compute-light.md
     issue: https://github.com/aurora-silicon/linux/issues/7187
-    kernel: 60895a5853837d8f4049dcc5fb4fdc3b4e29e950
-    note: 27.2 Tier 3. 2973 of 2974 common results matched. Base 60895a58 failed geometry
-      to fragment at process 25. PR 0808396a failed tessellation control to fragment
-      at process 1. Both reported 16 KiB mismatches.
+    kernel: 5bfad0dfa605894827e469b224fe379cecf05493
+    note: 27.2. Same 5bfad0df kernel and Mesa 64e8a270. Kit compute.light faster at
+      d1/d4, slower at d16/d64 across four orders. GL and Vulkan readbacks clean.
+      Wider synchronization failures remain open.
     state: partial
   hdcp:
     aura: dev-8785b07e4bf4
