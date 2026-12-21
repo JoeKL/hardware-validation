@@ -640,14 +640,16 @@ features:
       and AV1 decode all 5/5 frames PASS in aurora-diag gate shipping, 0 AVD errors.'
     state: working
   video-enc:
-    aura: 1.0.0b20-g10f2289c
+    aura: 1.0.0b23
     by: DjDeveloperr
-    date: '2026-12-17'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j516s/20261217-stock-ave-hsi.md#ave-and-mctf
-    kernel: 9305301a4961
-    note: 27.2 stub, saved kernel. Apple AVE H.264 and HEVC each decoded 30/30 synthetic
-      1080p frames. MCTF preserved timestamps with no blank frames and reduced static
-      temporal noise to 0.46×. Final kernel retest pending.
+    date: '2026-12-20'
+    evidence: https://github.com/aurora-silicon/linux/pull/7111#issuecomment-7897805626
+    kernel: d2476ba33454
+    note: 'linux#7111 (head d2476ba33454, merged db05e9c6e162) + aura 1.0.0b23: apple-ave
+      (/dev/video16, MCTF /dev/video17) passed 140/140 V4L2 M2M CMD_STOP/CMD_START
+      drain cycles (30+30 H.264/HEVC immediate STOP, 12+12 restart, 6 empty-queue,
+      25+25 concurrent H.264+HEVC) and ffmpeg 720p30 h264_v4l2m2m (1005K) and hevc_v4l2m2m
+      (1010K) encodes; 0 AVE/dmesg errors.'
     state: working
   vrr:
     aura: 1.0.0b17-g683a128b
