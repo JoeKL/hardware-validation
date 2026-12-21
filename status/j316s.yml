@@ -436,12 +436,12 @@ features:
     aura: dev-8785b07e4bf4
     by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-offer.md#open-hardware-tests
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md
     issue: https://github.com/aurora-silicon/speakerguardd/issues/415
-    kernel: 07adaadd88ab
-    note: 27.2 saved Fedora. Protected default on SGv2 0.75, THP_enabled 1. DNF offered
-      0.88 while ten PipeWire packages stayed pinned. Stored DNF plan paired all ten.
-      Activation, startup under load and playback pending.
+    kernel: 07adaadd88abfb8a267ce1dbe38487df10395319
+    note: '27.2. Protected default after silent #461 test. Restored SGv2 0.75 host
+      had 32 MiB anonymous huge pages. Signed .3 preview paired SGv2 0.88 with ten
+      PipeWire upgrades. Startup under load and playback pending.'
     state: partial
   stub-272:
     aura: 1.0.0b23
