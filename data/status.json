@@ -19271,14 +19271,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 52,
+    "working": 53,
     "partial": 8,
     "broken": 3,
-    "untested": 16,
+    "untested": 15,
     "na": 0,
     "applicable": 79,
     "working_on_pin": 0,
-    "stale_working": 52
+    "stale_working": 53
    },
    "features": {
     "boot": {
@@ -19544,6 +19544,17 @@
      "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
      "aura": "1.0.0b21.3",
      "note": "OS FW 27.2: enrolled a finger with fprintd, verify matched and a different finger was rejected; sudo and the GNOME lock screen unlocked by finger; after a reboot the enrolment was restored and matched again (aurora-sep 22/22 PASS). Polkit and suspend not tested.",
+     "matches_pin": false
+    },
+    "touchid-lid-disable": {
+     "state": "working",
+     "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j714s.md#touchid-lid-disable",
+     "date": "2026-12-19",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-touchid-lid-disable.txt",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j714s/20261219-e5ad5200-touchid-lid-disable.txt",
+     "kernel": "e5ad5200035c3c17ee2f90e7a7be6af5b41b91c0",
+     "aura": "1.0.0b21.3",
+     "note": "OS FW 27.2: real lid close with an external 4K display, under a handle-lid-switch inhibit: fprintd GetDevices went 1 -> 0 on LidClosed and back to 1 (Device/1) on open; the enrolled right-index-finger stayed listed and verify matched after reopen.",
      "matches_pin": false
     },
     "sep": {
