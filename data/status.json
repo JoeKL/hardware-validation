@@ -8368,14 +8368,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 53,
-    "partial": 7,
+    "working": 52,
+    "partial": 8,
     "broken": 0,
     "untested": 4,
     "na": 0,
     "applicable": 64,
     "working_on_pin": 0,
-    "stale_working": 53
+    "stale_working": 52
    },
    "features": {
     "boot": {
@@ -8838,14 +8838,15 @@
      "matches_pin": false
     },
     "video-enc": {
-     "state": "working",
+     "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j615.md#video-enc",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "v4l2h264enc (PSNR 55.45 dB) and v4l2h265enc (PSNR 66.60 dB) HW encode PASS.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/linux/issues/7297",
+     "issue": "https://github.com/aurora-silicon/linux/issues/7297",
+     "url": "https://github.com/aurora-silicon/linux/issues/7297",
+     "kernel": "5d87fa79150a",
+     "aura": "dev-8785b07e4bf4",
+     "note": "ffmpeg h264_v4l2m2m/hevc_v4l2m2m (1-plane NV12) PASS on 7.3.0-79; GStreamer v4l2h264enc/v4l2h265enc (2-plane NM12) SIGSEGV on non-mod-16 heights (1080p, 360p) since linux#6820 (fedora-aurora#1043 fix in CI)",
      "matches_pin": false
     },
     "jpeg": {
