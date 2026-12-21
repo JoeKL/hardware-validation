@@ -360,11 +360,11 @@ features:
     aura: dev-8785b07e4bf4
     by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-kde-return.md
-    kernel: 07adaadd88ab
-    note: 27.2. Eight clean saved Fedora returns across Arch KDE, NixOS GNOME, Omarchy
-      and Fedora KDE. Trial markers spent. Stage 2, kernel and GRUB hashes unchanged.
-      Enforcing, boot success 1, zero failed units and no pending entry.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md
+    kernel: 07adaadd88abfb8a267ce1dbe38487df10395319
+    note: Returned from the -79 one-shot to saved Fedora 7.3.0+ with a fresh boot
+      ID. Success 1, no next entry, zero failed units. Original menus, kernel, initramfs
+      and Stage 2 verified.
     state: working
   refresh:
     by: RyanTheTide
