@@ -2,24 +2,27 @@
 features:
   ane:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: /dev/accel/accel0 bound and present post-s2idle+deep x2 on promoted F45
-      default 7.3.0-79.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   av1:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   battery:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   bench-cpu:
     aura: dev-8785b07e4bf4
@@ -39,35 +42,35 @@ features:
     state: working
   bluetooth:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: 'Bluetooth controller Powered: yes verified post-s2idle+deep x2 on promoted
-      F45 default 7.3.0-79.'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   boot:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: 'Promoted signed F45 default 7.3.0-79 (5d87fa79150a): clean boot ffba6f01,
-      default cmdline, Enforcing, 0 failed units, boot_success=1.'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   boot-attestation:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md
-    kernel: 5d87fa79150a
-    note: '7.3.0-79: /dev/sep-attest live with 5 boot measurements (verifier rollout
-      aurora-platform#57)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: 'F45 7.3.0-82 (9a11280f695c) refresh (speakers: silent SGv2 active 0 errs
+      only; secboot/attest: Stage 2 unsigned / UEFI SB disabled)'
     state: partial
   boot-kbd-internal:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   boot-kbd-usb:
     aura: dev-8785b07e4bf4
@@ -95,48 +98,58 @@ features:
   camera:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   capture-privacy-overlay:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   cpu-info:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   cpufreq:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   cpuidle:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   crypto-aes:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   deep-sleep:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: rtcwake -d rtc1 -m mem -s 15 x2 PASS on promoted F45 default 7.3.0-79 (same
-      boot_id ffba6f01, suspend_stats 3/0, eDP-1/Wi-Fi/BT/GPU/SEP/ANE all recovered,
-      0 faults).
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   desktop-smooth:
     aura: 1.0.0b23
@@ -154,19 +167,18 @@ features:
   device-security:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   display:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: 'Promoted signed F45 default 7.3.0-79 (5d87fa79150a, incl. #6724) PASS:
-      eDP-1 2880x1864 enabled dpms=On brightness=26/500 bl_power=0 across boot, s2idle
-      x1, and deep x2 (0 DCP/kernel faults; pairs with Dec 18 b23 matched-DT proof
-      on #905).'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   display-audio:
     aura: dev-8785b07e4bf4
@@ -205,18 +217,19 @@ features:
     state: partial
   gpu:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: Apple M3 (G15G C0) Borealis Vulkan 1.4.370 (Mesa 27.0.0-devel git-6ef90e9804)
-      verified post-s2idle+deep x2 on promoted F45 default 7.3.0-79.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   gpu-rt-mesh:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -254,26 +267,34 @@ features:
   input:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   jpeg:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   kbd-backlight:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   magsafe:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   mic-lid-disconnect:
     aura: dev-8785b07e4bf4
@@ -284,125 +305,138 @@ features:
   mics:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-mics-79-refresh.md
-    kernel: 5d87fa79150a
-    note: '7.3.0-79 + sgv2 0.90 + aurora-audio 4.1-34: 891x1024 mic cycles, 912384/912384
-      frames, 0 post-start zero runs, 0 xruns (silent muted)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   nfc:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   notch:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   nvme:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: nvme0n1/nvme0n2/nvme0n3 online across reboot, s2idle x1, and deep x2 on
-      promoted F45 default 7.3.0-79.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   nvram:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   perf-pmu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   power-profiles:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   prores:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   reboot:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: Clean reboot 1dbbddee -> ffba6f01 on promoted F45 default 7.3.0-79 (5d87fa79150a),
-      Enforcing, 0 failed units, boot_success=1.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   s2idle:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: rtcwake -d rtc1 -m freeze -s 10 PASS on promoted F45 default 7.3.0-79 (same
-      boot_id ffba6f01, 0 faults).
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   scaler:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   secure-boot:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-secboot-79-refresh.md
-    kernel: 5d87fa79150a
-    note: '7.3.0-79: 5 measurements in aurora,boot-security, lockdown=[none] (enforcement
-      rollout aurora-platform#57)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: 'F45 7.3.0-82 (9a11280f695c) refresh (speakers: silent SGv2 active 0 errs
+      only; secboot/attest: Stage 2 unsigned / UEFI SB disabled)'
     state: partial
   sensors-aop:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   sep:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: /dev/sep-{attest,bio,bio-rearm,key,pnon} present post-s2idle+deep x2 on
-      promoted F45 default 7.3.0-79.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   smc:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   speakers:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    issue: https://github.com/aurora-silicon/speakerguardd/issues/415
-    kernel: 5d87fa79150a
-    note: 'Promoted F45 default 7.3.0-79 + speakerguardd-v2 0.90 (8fda6b07): service
-      active, 0 journal errors, 0 gate refusals, 0 qualification failures, Volume:
-      0.00 [MUTED] (audible check deferred for quiet hours).'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: 'F45 7.3.0-82 (9a11280f695c) refresh (speakers: silent SGv2 active 0 errs
+      only; secboot/attest: Stage 2 unsigned / UEFI SB disabled)'
     state: partial
   stub-272:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   tb-display-tunnel:
     aura: dev-8785b07e4bf4
@@ -419,8 +453,10 @@ features:
   tb-p2p:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   touchid-external:
     aura: dev-8785b07e4bf4
@@ -435,12 +471,11 @@ features:
     state: untested
   touchid-internal:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: fprintd online with 2 enrolled fingerprints post-s2idle+deep x2 on promoted
-      F45 default 7.3.0-79.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   touchid-lid-disable:
     aura: dev-8785b07e4bf4
@@ -451,14 +486,18 @@ features:
   usb:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   usb-pd:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   usb4-pcie:
     aura: 1.0.0b19
@@ -475,36 +514,40 @@ features:
   video:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   video-enc:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-video-enc-79-published.md
-    kernel: 5d87fa79150a
-    note: '7.3.0-79 + published F45 Testing gstreamer1-plugins-good-1.28.10-2.fc45.aurora2
-      (fedora-aurora#1043 / fixes linux#7297): 9/9 AVE HW encodes (incl. 10-bit P010_10LE
-      360p/1080p HEVC) + 2/2 AVD HW decodes exact, 0 faults'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   wake-on-lan:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   wifi:
     aura: dev-8785b07e4bf4
-    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-display.md
-    kernel: 5d87fa79150a
-    note: wld0 UP LOWER_UP across reboot, s2idle x1, and deep x2 on promoted F45 default
-      7.3.0-79.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
   wifi-6ghz:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
-    kernel: 5d87fa79150a
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-82-full-sweep.md
+    kernel: 9a11280f695c
+    note: F45 7.3.0-82 (9a11280f695c) default-install sweep PASS; Mesa 27.0.0-15 (5670561c),
+      GStreamer Patch907 AVE 1080p30 H.264+H.265 PASS, s2idle+deep x2 PASS
     state: working
