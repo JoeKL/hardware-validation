@@ -141,13 +141,14 @@ features:
       PASS.
     state: working
   deep-sleep:
-    aura: dev-8785b07e4bf4
+    aura: 1.0.0b23
+    by: RyanTheTide
     date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-295-deep.md
-    kernel: 48a304216538ff311a2cb7ccce77f8049003ade1
-    note: 27.2. One rtc1 deep cycle, boot object and success 0 to 1, zero failures.
-      Same boot, GPU readback identical, matching usable. All 840 private CTS statuses
-      unchanged.
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md
+    kernel: 5d87fa79150ac61d161df0f5e2408d04d9a296c8
+    note: 27.2 on Fedora -79. One rtc1 mem wake, boot object and success counters
+      0 to 1, failures 0. Same boot, identical GL and Vulkan readback, Wi-Fi and enrolled
+      matching usable.
     state: working
   desktop-smooth:
     by: RyanTheTide
