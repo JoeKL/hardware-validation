@@ -186,11 +186,15 @@ features:
     state: working
   ext-display:
     aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: card1-DP-1 connected 2560x1440 (34 modes) on b06c27f1; fullscreen 3x pre-deep
-      + post-wake + bounded FB retirement also verified on rtb-1 linux#6817.
+    by: RyanTheTide
+    date: '2026-12-20'
+    evidence: https://github.com/aurora-silicon/linux/pull/6817#issuecomment-7839701989
+    kernel: 9ff183db50b7
+    note: 'rtb-1 linux#6817 (head 9ff183db50b7, merged 87d21ba70286) + aura 1.0.0b23:
+      external DP-1 (2560x1440@144 Hz) + eDP-1 passed 3x pre-deep GTK4 fullscreen
+      enter/exit, 1x deep sleep (success=1 fail=0), and post-wake fullscreen enter/exit
+      with identical FB retention snapshots, 0 DCP rejects/PRIME ENOMEM/severe faults,
+      SELinux Enforcing.'
     state: working
   gpu:
     aura: 1.0.0b23
