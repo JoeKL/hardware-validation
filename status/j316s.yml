@@ -418,11 +418,13 @@ features:
     state: working
   sep:
     aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple_sep 396400000.sep ready in 624 ms, 12/12 endpoints, keystore open,
-      keybag present, xart enabled, trusted keys registered, /dev/hwrng live 32 B.
+    by: RyanTheTide
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-79.md
+    kernel: 5d87fa79150ac61d161df0f5e2408d04d9a296c8
+    note: 27.2. SEP ready in 619 ms with 12 endpoints and an open key store. Enrolled
+      identities restored. After deep wake the apple-sep hardware RNG returned 32
+      bytes.
     state: working
   smc:
     aura: 1.0.0b23
