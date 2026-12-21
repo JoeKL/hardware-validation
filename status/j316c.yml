@@ -550,16 +550,17 @@ features:
       linux#6828, report hardware-validation#141'
     state: partial
   vrr:
-    aura: 1.0.0b19
+    aura: 1.0.0b23-1-gb63959a9
     by: JoeKL
-    date: '2026-12-06'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316c/20261206-board-rows-3.log
-    kernel: f5f6446c
-    note: eDP-1 vrr_capable=1 and drm/apple carries VRR state, but KWin 6.8.2 never
-      raises VRR_ENABLED on the CRTC under policy Always or Automatic (fullscreen
-      ffplay at 48 fps, windowed vkcube, idle desktop); no DCP crash, no kernel message;
-      adaptive sync not exercised from the desktop (cf. linux#4405 on J616s)
-    state: partial
+    date: '2026-12-21'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316c/20261221-vrr.log
+    kernel: 14684aee7579
+    note: 'OS FW 13.5, KWin 6.8.4 policy Automatic, default cmdline plus aurora.compute_preempt=1:
+      VRR_ENABLED 0->1->0 on eDP-1 with a fullscreen client (ffplay, GLES), DCP minRR
+      24 Hz while it runs and 120 Hz after; reported frame times follow 48, 60 and
+      80 fps on a 4.17 ms grid (90 fps alternates 8.3/12.5 ms); no DCP error, no flicker
+      seen. Not tested: external displays, s2idle with VRR on'
+    state: working
   wake-on-lan:
     aura: 1.0.0b19
     by: JoeKL
