@@ -10,18 +10,16 @@ features:
       default 7.3.0-79.
     state: working
   av1:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: avd v4l2slav1dec HW decode bit-exact against SW reference (PSNR inf).
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   battery:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: macsmc-battery Full 100% reported on packaged F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   bench-cpu:
     aura: 1.0.0b23
@@ -67,15 +65,10 @@ features:
       aura 1.0.0b23; verifier rollout tracked in aurora-platform#57.
     state: partial
   boot-kbd-internal:
-    aura: 1.0.0b21.3
-    by: MAC-J615
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/877#issuecomment-7823162861
-    kernel: e5ad5200035c
-    note: 'Fedora 45 #877 isolated DNF export on J615, U-Boot 2b7cca5bb0c8 (5395809b),
-      GRUB -70 with default options. mtpkbd ready, mtp-live-v1, four retained buffers,
-      Linux keyboard ready and multi-touch present before and after one lit deep wake.
-      Saved boot restored. Initialization only, no physical keys or USB claim.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   boot-kbd-usb:
     aura: dev-8785b07e4bf4
@@ -101,51 +94,40 @@ features:
       the green LED / notch U).'
     state: working
   camera:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'apple-isp /dev/video0 10-frame 1080p NV12 MMAP (31,104,000 B) PASS 4/4:
-      pre-sleep, after s2idle #1, after s2idle #2, and after deep #1.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   capture-privacy-overlay:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: DT properties dcp@28ec00000/apple,camera-indicator-surface and isp@2a4000000/apple,camera-indicator
-      present; sysfs capture_privacy_indicator idle none:none.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   cpu-info:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 8 cores (aarch64, CPU parts 0x042 / 0x043), apple-cpufreq 696-4056 MHz /
-      744-2748 MHz.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   cpufreq:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: apple-cpufreq policy0 4056 MHz / policy1 2748 MHz active on packaged F45
-      b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   cpuidle:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: apple_idle active on packaged F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   crypto-aes:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-sio + ce AES drivers loaded; AF_ALG cbc(aes) and xts(aes) roundtrip
-      PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   deep-sleep:
     aura: dev-8785b07e4bf4
@@ -171,12 +153,10 @@ features:
       unmeasured.'
     state: partial
   device-security:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'fwupdmgr security --json: 17 HSI attributes, Apple.Sep=found, Apple.Stage1Manifest=found,
-      Kernel.Tainted=not-tainted.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   display:
     aura: dev-8785b07e4bf4
@@ -234,13 +214,10 @@ features:
       verified post-s2idle+deep x2 on promoted F45 default 7.3.0-79.
     state: working
   gpu-rt-mesh:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'Apple M3 (G15G C0) Borealis Mesa 26.3.0-devel: 5/5 Vulkan extensions present
-      (VK_EXT_mesh_shader, VK_KHR_acceleration_structure, VK_KHR_cooperative_matrix,
-      VK_KHR_ray_query, VK_KHR_ray_tracing_pipeline).'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -276,46 +253,34 @@ features:
       measurement.
     state: untested
   input:
-    by: RyanTheTide
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/962#issuecomment-7896656393
-    kernel: 9e644d8c8d06
-    note: 'Saved F45 -78. MTP keyboard, multi-touch and Force Click inputs present.
-      Fedora #962 (gnome-control-center 51.2.1 aurora2): host-controlled click level
-      and Force Click key set through the polkit helper from the seat session, replayed
-      after reboot, kept across HID rebind; restored to 51.1 after. No physical press
-      test.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   jpeg:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-jpeg HW encode (/dev/video10, PSNR 39.50 dB) and HW decode (/dev/video11,
-      PSNR 72.53 dB) PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   kbd-backlight:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: kbd_backlight max=255, brightness roundtrip 0->32->0 PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   magsafe:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: macsmc-ac online=1 AC power verified across boot and deep x2 on packaged
-      F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   mic-lid-disconnect:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'Synthetic SW_LID 0->1->0 under systemd-inhibit: sgv2.mic.j615 nodes transitioned
-      2->0->2 cleanly.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   mics:
     aura: dev-8785b07e4bf4
@@ -330,20 +295,16 @@ features:
       on sgv2-speakers + 5 data-loop.0 threads.'
     state: working
   nfc:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-stockholm 4-09 NCI 1.0 controller attached (manufacturer 0x04, fw
-      41010160).
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   notch:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: asahi,show-notch=1, internal eDP-1 2880x1864 full height on packaged F45
-      b06c27f1 + Aura 1.0.0b23.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   nvme:
     aura: dev-8785b07e4bf4
@@ -355,33 +316,28 @@ features:
       promoted F45 default 7.3.0-79.
     state: working
   nvram:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: aurora-nvram read returned 37 variables cleanly (read-only).
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   perf-pmu:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: apple_t8122_pmu event source registered on packaged F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   power-profiles:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: powerprofilesctl balanced active on packaged F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   prores:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-prores-decode (/dev/video17, PSNR 64.63 dB) and prores_v4l2m2m 720p15
-      HQ encode (3.38 MB, decodes cleanly) PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   reboot:
     aura: dev-8785b07e4bf4
@@ -402,11 +358,10 @@ features:
       boot_id ffba6f01, 0 faults).
     state: working
   scaler:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: v4l2convert 640x360->384x216 x30 frames (3,732,480 B, PSNR 39.10 dB) PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   secure-boot:
     aura: 1.0.0b23
@@ -418,11 +373,10 @@ features:
       lockdown=[none]; enforcement rollout tracked in aurora-platform#57.
     state: partial
   sensors-aop:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 6 AOP IIO sensors active (als, als-temp, las, devmotion6, accel, gyro).
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   sep:
     aura: dev-8785b07e4bf4
@@ -434,11 +388,10 @@ features:
       promoted F45 default 7.3.0-79.
     state: working
   smc:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: macsmc AC/battery/hwmon/input/reboot bound on packaged F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   speakers:
     aura: dev-8785b07e4bf4
@@ -452,13 +405,10 @@ features:
       0.00 [MUTED] (audible check deferred for quiet hours).'
     state: partial
   stub-272:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: FW 27.2 stub (os_fw=27.2, sys_fw=27.2), Stage 1 1.0.0b20-179-gb8c198bd,
-      Stage 2 1.0.0b23, U-Boot 2b7cca5bb0c8, kernel 7.3.0-73 (rtb-1 b06c27f1), Enforcing,
-      0 failed.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   tb-display-tunnel:
     aura: dev-8785b07e4bf4
@@ -473,11 +423,10 @@ features:
       because two cards saw the MSI.
     state: untested
   tb-p2p:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: thunderbolt0 link UP across 2 Thunderbolt domains.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   touchid-external:
     aura: dev-8785b07e4bf4
@@ -500,27 +449,22 @@ features:
       F45 default 7.3.0-79.
     state: working
   touchid-lid-disable:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'Synthetic SW_LID 0->1->0 under systemd-inhibit: fprintd devices transitioned
-      1->0->1 cleanly.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   usb:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: dwc3-apple 2 controllers bound, 3 Type-C ports (2 partners), 2 Thunderbolt
-      domains.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   usb-pd:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/fedora-aurora/pull/905#issuecomment-7834415182
-    kernel: b06c27f1b913
-    note: tps6598x-source-psy-1-{08,0a,0c} bound (1-08 online=1) on packaged F45 b06c27f1.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   usb4-pcie:
     aura: 1.0.0b19
@@ -535,12 +479,10 @@ features:
       Needs the EG02 TB5 dock re-attached (hands, MORNING.md).'
     state: working
   video:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'avd stateless HW decode bit-exact against SW reference: H.264, HEVC, and
-      VP9.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   video-enc:
     aura: 1.0.0b23
@@ -550,11 +492,10 @@ features:
     note: v4l2h264enc (PSNR 55.45 dB) and v4l2h265enc (PSNR 66.60 dB) HW encode PASS.
     state: working
   wake-on-lan:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'iw phy0 wowlan show: WoWLAN enabled (wake up on magic packet).'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
   wifi:
     aura: dev-8785b07e4bf4
@@ -566,9 +507,8 @@ features:
       7.3.0-79.
     state: working
   wifi-6ghz:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: phy0 exposes 52 6 GHz channels on 7.3.0-73 (b06c27f1).
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-79-full-sweep.md
+    kernel: 5d87fa79150a
     state: working
