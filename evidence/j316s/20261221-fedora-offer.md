@@ -46,3 +46,15 @@ I used DNF5 on J316s to generate two temporary stored transactions against the i
 | 30 requested packages and aurora-stub-tools | 30 upgrades, 30 replacements, one install | `22894a2f2e49a6655347289db641af257ef8758cf370b655eeb23ea906a3386c` |
 
 All 31 RPM signatures and headers matched the signed release metadata. Both plans passed the corrected pre-install check for the 16 previously held packages and the retention check for all eight protected audio and SEP packages. Each action, package identity and file path matched the expected list. Both plans were removed without replay. The installed RPM headers, locks, boot files and default entry stayed unchanged. Neither plan included a kernel. The full-system offer above still includes -78.
+
+## Day-one candidate checks
+
+As of 11:45 AEDT, the signed Fedora 45 Testing repository still served kernel -78 and Mesa -12. I verified the following **CI artifacts offline** to identify the binaries for the next tests. The running J316s installation did not change.
+
+| Input | Evidence and scope |
+| --- | --- |
+| Kernel 7.3.0-79.fc45.aurora.aarch64 | [Fedora #1011 comparison](https://github.com/aurora-silicon/fedora-aurora/pull/1011#issuecomment-7897816975) at Linux 5d87fa79150a. The J316s trial files match the extracted RPMs, including all 2,011 modules. The expected live kernel notes digest begins `60bc9a82c4d6`. The reconstructed menu preserves the saved default and command line. |
+| Controlled GPU workload | The one-shot kit pairs -79 with Aura 1.0.0b23 and the same Mesa -12 ff856dd1 used in the -78 failure. The two sets of 37 files differ only in the kernel release check. This keeps the kernel comparison separate from the installed desktop test. |
+| Mesa 27.0.0-13.fc45.aurora | [Fedora #1001 build](https://github.com/aurora-silicon/fedora-aurora/actions/runs/50693289197/artifacts/17393322291) from fe9dfa4d. The DRI and Vulkan RPMs match the build manifest. The two arm64 libraries contain `(git-6ef90e9804)`, matching [the new pin](https://github.com/aurora-silicon/fedora-aurora/pull/1001). Their SHA-256 prefixes are `3b5386c6fd48` for libgallium and `db2fb047ce1c` for libvulkan_aurora. |
+
+For [#295](https://github.com/aurora-silicon/hardware-validation/issues/295), compare the actual installed package versions, GLX renderer and EGL readbacks on aurora-agx against the deployed revision. A kernel trial with a private Mesa overlay cannot establish the installed desktop result.
