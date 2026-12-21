@@ -6395,11 +6395,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#gpu",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-5bf-paired.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-5bf-paired.md",
-     "kernel": "5bfad0dfa605894827e469b224fe379cecf05493",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-7163-classic.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-7163-classic.md",
+     "kernel": "d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe",
      "aura": "1.0.0b23",
-     "note": "27.2. All 624 core outcomes matched, four extra Vulkan cases gained support. Aurora faster in 102 of 104 rows, 2.01977x geometric mean. Two compute.light losses. Both saved returns healthy.",
+     "note": "27.2. J473 Tier 3 at #7163 matched 840 ordered outcomes on 48a30421. Both boots completed 80/80 compute.light runs and reopened GL and Vulkan. Two slower Vulkan depths remain in the separate 5bfad0df driver comparison.",
      "matches_pin": false
     },
     "speakers": {
@@ -6601,11 +6601,11 @@
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j473.md#deep-sleep",
      "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
-     "url": "https://github.com/aurora-silicon/linux/pull/7126#issuecomment-7889856940",
-     "kernel": "59645a82396a8f81a701e40ae0c984e0f50ce4e9",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-7163-classic.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j473/20261221-7163-classic.md",
+     "kernel": "d23e7a96ca2f3dfab9335e76ae38c63fd64eecfe",
      "aura": "1.0.0b23",
-     "note": "27.2. PR #7126 one-shot with matched DTB. RTC deep x1, same boot, success 0 to 1, fail 0. GL and Vulkan hardware readback passed again after resume.",
+     "note": "27.2. One rtc1 deep sleep on each of 48a30421 and d23e7a96. Same boot on wake, 0 to 1 successes, zero failures and matching GL and Vulkan readbacks on both.",
      "matches_pin": false
     },
     "reboot": {
