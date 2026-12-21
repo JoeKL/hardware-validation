@@ -35,3 +35,14 @@ I checked the signed repository index, primary metadata checksum, three release 
 | kernel-aurora-modules-extra | `9f4f6060400c01a94e61c874ab8768feefee86718f40eb09af33b26145bd348c` |
 
 The [fix for Linux #7122](https://github.com/aurora-silicon/linux/pull/7126) merged after that build. The passing [deep sleep and graphics test](20261221-295-deep.md) used a later kernel and private Mesa. The installed desktop test remains open for a package containing the fix.
+
+## Stored DNF transactions on the saved installation
+
+I used DNF5 on J316s to generate two temporary stored transactions against the installed RPM database. For each one I supplied the signed packages locally and mounted the proposed locks read-only. The solver ran with an isolated network, repositories disabled and a read-only system except for its temporary working area. The initial service could not start with an extra privilege restriction because SELinux denied the transition to the RPM domain. I used the usual Fedora service transition with SELinux enforcing and pointed DNF’s scratch directory at the working area.
+
+| Signed input | Actions in the DNF 1.0 transaction | Transaction JSON SHA-256 |
+| --- | --- | --- |
+| 16 held packages | 16 upgrades, 16 replacements | `84a15cd8c40de7d676ba7ea84d0ffc5a96bd7537e0c6217f5524f54dad941936` |
+| 30 requested packages and aurora-stub-tools | 30 upgrades, 30 replacements, one install | `22894a2f2e49a6655347289db641af257ef8758cf370b655eeb23ea906a3386c` |
+
+All 31 RPM signatures and headers matched the signed release metadata. Both plans passed the corrected pre-install check for the 16 previously held packages and the retention check for all eight protected audio and SEP packages. Each action, package identity and file path matched the expected list. Both plans were removed without replay. The installed RPM headers, locks, boot files and default entry stayed unchanged. Neither plan included a kernel. The full-system offer above still includes -78.
