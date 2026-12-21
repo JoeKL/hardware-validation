@@ -211,9 +211,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j316s/20261221-fedora-offer.md#open-hardware-tests
     issue: https://github.com/aurora-silicon/hardware-validation/issues/295
     kernel: 48a304216538ff311a2cb7ccce77f8049003ade1
-    note: '27.2. All 840 private outcomes unchanged after deep, both PBO cases passed.
-      DNF offered Mesa -12 alongside the same -78 payload that stalled in #7122. Installed
-      aurora-agx desktop GLX and EGL still pending.'
+    note: 27.2. All 840 private outcomes unchanged after deep, both PBO cases passed.
+      Testing offered -78 and Mesa -12. Verified -79 and Mesa -13 offline. Installed
+      aurora-agx desktop GLX and EGL pending.
     state: partial
   hdcp:
     aura: dev-b93a92cf49ae
