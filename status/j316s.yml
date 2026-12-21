@@ -438,8 +438,8 @@ features:
     issue: https://github.com/aurora-silicon/speakerguardd/issues/415
     kernel: 07adaadd88ab
     note: 27.2 saved Fedora. Protected default on SGv2 0.75, THP_enabled 1. DNF offered
-      0.88 while ten PipeWire packages stayed pinned. Corrected preview selected all
-      ten. Activation, startup under load and playback pending.
+      0.88 while ten PipeWire packages stayed pinned. Stored DNF plan paired all ten.
+      Activation, startup under load and playback pending.
     state: partial
   stub-272:
     aura: 1.0.0b23
