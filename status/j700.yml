@@ -188,8 +188,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
     issue: https://github.com/aurora-silicon/linux/issues/7093
     kernel: c05d7b655ab9
-    note: Works; some boots with the monitor attached come up at 640x480 or without
-      a picture. linux#7245 adds the recovery, cause unknown.
+    note: With the default graphics driver the firmware refuses GNOME's frames on a
+      USB-C monitor; linux#7304 fixes it, 0 refused at 3e81ce2f. Some boots also come
+      up at 640x480 or without a picture (linux#7093, recovery in linux#7245).
     state: partial
   gpu:
     aura: dev-8785b07e4bf4
