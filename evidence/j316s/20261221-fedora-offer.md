@@ -21,3 +21,17 @@ The first attempt with an empty user cache stopped at repository signature verif
 - [Touch ID](20261221-touchid-restore-controls.md#deep-sleep-and-touch-id-on-066102479ff6) restored enrolled identities across deep sleep. The saved installation had aurora-sep 1-40, libfprint 1.94.100 aurora11 and fprintd 1.94.5 aurora3. The corrected preview selected 1-41, aurora15 and aurora5 respectively. The normal upgrade, unlock and sudo with a real finger remain open in [#291](https://github.com/aurora-silicon/hardware-validation/issues/291).
 - [SpeakerGuard](20261221-speaker-startup.md#pipewire-memory-policy-on-the-saved-boot) 0.88 was offered with the installed locks even though PipeWire remained on 1.6.11-1.fc45.aurora5. Verify the running filter after the upgrade and repeat the protected startup test under [#415](https://github.com/aurora-silicon/speakerguardd/issues/415). No audio stream was opened.
 - All six installed Mesa packages could move from 26.3.0-46 to 27.0.0-12 with the current locks. The [saved desktop control](20261221-fedora-saved-return.md#after-the-restart) and [private graphics test after deep sleep](20261221-295-deep.md) passed. The updated desktop on aurora-agx still needs a live GLX and EGL check under [#295](https://github.com/aurora-silicon/hardware-validation/issues/295).
+
+## The kernel offered with the desktop
+
+The full-system preview also selected kernel-aurora, kernel-aurora-core and kernel-aurora-modules-extra 7.3.0-78.fc45.aurora.aarch64. These are the same payloads that reproduced [the GPU stall on J316s](20261221-beta78-gpu-sep.md) with Linux 9e644d8c8d06 and Aura 1.0.0b23.
+
+I checked the signed repository index, primary metadata checksum, three release checksums and all three RPM signatures. For each package I compared the RPM header digest, payload digest and the SHA-256 of the complete unpacked cpio stream with the [original build](https://github.com/aurora-silicon/fedora-aurora/actions/runs/50632537828). All matched. The kernel image SHA-256 starts with `dd4dbb81c847`, as in the booted trial, and the drm_aurora module starts with `1b36757d71b4`.
+
+| RPM | SHA-256 of the unpacked cpio stream in both builds |
+| --- | --- |
+| kernel-aurora | `435691f0202ae0f93471660f0000c3b7f9a18bb5ccfa89cbef59374e8a21892e` |
+| kernel-aurora-core | `12c371a3eee57b6bfe9ca62234a4f5880351ee163ca30a29f93c54c00328b07b` |
+| kernel-aurora-modules-extra | `9f4f6060400c01a94e61c874ab8768feefee86718f40eb09af33b26145bd348c` |
+
+The [fix for Linux #7122](https://github.com/aurora-silicon/linux/pull/7126) merged after that build. The passing [deep sleep and graphics test](20261221-295-deep.md) used a later kernel and private Mesa. The installed desktop test remains open for a package containing the fix.
