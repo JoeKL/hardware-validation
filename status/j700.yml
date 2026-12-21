@@ -185,19 +185,18 @@ features:
   ext-display:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
     issue: https://github.com/aurora-silicon/linux/issues/7093
-    kernel: c05d7b655ab9
-    note: With the default graphics driver the firmware refuses GNOME's frames on a
-      USB-C monitor; linux#7304 fixes it, 0 refused at 3e81ce2f. Some boots also come
-      up at 640x480 or without a picture (linux#7093, recovery in linux#7245).
+    kernel: 9a11280f695c
+    note: Works on 9a11280f695c with the default graphics driver (linux#7304). Some boots with the
+      monitor attached came up at 640x480 or without a picture (linux#7093, recovery in linux#7245).
     state: partial
   gpu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
-    kernel: c05d7b655ab9
-    note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 9a11280f695c
+    note: PASS on the packaged 7.3.0-82 (linux 9a11280f695c).
     state: working
   gpu-rt-mesh:
     aura: 1.0.0b23
