@@ -14,7 +14,7 @@ Features that work on at least one Mac with that chip. Macs with the same chip s
 | [M4](Series/M4.md) | `█████████░` 87% | 67 | 6 | 77 |
 | [M5](Series/M5.md) | `█████████░` 90% | 74 | 3 | 82 |
 | [M6](Series/M6.md) | `██████░░░░` 59% | 47 | 2 | 79 |
-| [A18 Pro](Series/A18-Pro.md) | `████████░░` 84% | 48 | 7 | 57 |
+| [A18 Pro](Series/A18-Pro.md) | `████████░░` 82% | 47 | 8 | 57 |
 
 **Is your Mac missing results?** That means nobody has reported on that exact model yet, not that it doesn't work. We only mark what somebody has tested on the real machine. If you have one, [add your results](CONTRIBUTING.md), every report helps.
 
@@ -44,9 +44,9 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | [M4](Series/M4.md) | 12 | `████░░░░░░` 35% | 0/797 | 279 | 47 | 4 | 467 | 1 |
 | [M5](Series/M5.md) | 14 | `███░░░░░░░` 31% | 0/1039 | 321 | 41 | 7 | 670 | 0 |
 | [M6](Series/M6.md) | 3 | `██░░░░░░░░` 23% | 0/201 | 47 | 4 | 2 | 148 | 1 |
-| [A18 Pro](Series/A18-Pro.md) | 1 | `████████░░` 84% | 0/57 | 48 | 7 | 0 | 2 | 0 |
+| [A18 Pro](Series/A18-Pro.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [DTK](Series/DTK.md) | 1 | `░░░░░░░░░░` 0% | 0/0 | 0 | 0 | 0 | 0 | 0 |
-| **All** | 66 | `███░░░░░░░` 28% | 0/4259 | 1174 | 202 | 29 | 2854 | 9 |
+| **All** | 66 | `███░░░░░░░` 28% | 0/4259 | 1173 | 203 | 29 | 2854 | 9 |
 
 ### By product
 
@@ -54,7 +54,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 |---|---|---|---|---|---|---|---|---|
 | [MacBook Air](Platform/MacBook-Air.md) | 9 | `██████░░░░` 59% | 0/579 | 342 | 43 | 3 | 191 | 0 |
 | [MacBook Pro](Platform/MacBook-Pro.md) | 32 | `██░░░░░░░░` 24% | 0/2323 | 550 | 133 | 22 | 1618 | 5 |
-| [MacBook Neo](Platform/MacBook-Neo.md) | 1 | `████████░░` 84% | 0/57 | 48 | 7 | 0 | 2 | 0 |
+| [MacBook Neo](Platform/MacBook-Neo.md) | 1 | `████████░░` 82% | 0/57 | 47 | 8 | 0 | 2 | 0 |
 | [iMac](Platform/iMac.md) | 7 | `░░░░░░░░░░` 0% | 0/406 | 0 | 0 | 0 | 406 | 0 |
 | [Mac mini](Platform/Mac-mini.md) | 7 | `████░░░░░░` 44% | 0/384 | 169 | 13 | 4 | 198 | 4 |
 | [Mac Studio](Platform/Mac-Studio.md) | 8 | `█░░░░░░░░░` 14% | 0/455 | 65 | 6 | 0 | 384 | 0 |
