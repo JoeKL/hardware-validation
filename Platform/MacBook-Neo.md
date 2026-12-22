@@ -15,7 +15,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | Audio over HDMI / DisplayPort (incl. multichannel) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261214-edge-735485e6-msi-audio.md) |
 | HDCP 2.2 on external outputs (DRM Content Protection reaches Enabled; Type 1 where the sink supports it) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261214-hdcp-msi-735485e6.md) |
 | GPU full clocks + GL/Vulkan | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md) |
-| GPU hardware ray tracing + mesh shading (Vulkan ray query / mesh shader) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
+| GPU hardware ray tracing + mesh shading (Vulkan ray query / mesh shader) | [⚠️](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
 | Speakers (speakerguardd v2) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md) |
 | Headphone jack | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261214-headphones-h3-735485e6.md) |
 | Microphones (HQ default, LP hidden) | [✅⏳](https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md) |
@@ -66,11 +66,12 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 | Bootloader keyboard: USB (U-Boot and GRUB, direct and via dock) | ⬜ |
 | Desktop frame pacing and hardware cursor (GNOME and KDE Wayland) | [⚠️](https://github.com/aurora-silicon/linux/pull/5668) |
 
-0 of 57 applicable cells working on target pin (49 stale working, 0 not applicable).
+0 of 57 applicable cells working on target pin (48 stale working, 0 not applicable).
 
 ## Not working / partial
 
 - ⚠️ **j700** External display (USB-C/TB/HDMI): With kernel 7.3.0-84: mouse pointer, windows, full-screen 3D and HDR (Plasma) work on a USB-C monitor, 0 refused frames, also after sleep. Up to 7.3.0-83 the pointer is missing there. Some boots missed the monitor (linux#7093), not seen since 21 Dec. (https://github.com/aurora-silicon/linux/issues/7093)
+- ⚠️ **j700** GPU hardware ray tracing + mesh shading (Vulkan ray query / mesh shader): With the default GPU driver (drm/aurora) Vulkan ray tracing is not available on the Neo. It was present on 18 Dec with the previous driver. Mesh shaders: not rechecked since. (https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md)
 - ⚠️ **j700** Remote boot attestation on saved Linux (monitor TPM, SEP keys, measured log and verified quote): /dev/sep-attest present with 5 boot-security measurements on b06c27f1 + CTXR aura 1.0.0b23; verifier rollout tracked in aurora-platform#57. (https://github.com/aurora-silicon/aurora-platform/issues/57)
 - ⚠️ **j700** USB-C power delivery: charge from any USB-C port, fast charge, power to devices: May not charge from a USB-C monitor or dock, and may then ignore a charger in the other port. (https://github.com/aurora-silicon/linux/issues/7091)
 - ⚠️ **j700** Arm SME matrix unit (M4 / A18 Pro and later): SME-off default verified on rtb-1 b06c27f1 (no sme/sme2/sve/sve2 in /proc/cpuinfo); opt-in SME+SME2 tracked in linux#6775. (https://github.com/aurora-silicon/linux/pull/6775)
