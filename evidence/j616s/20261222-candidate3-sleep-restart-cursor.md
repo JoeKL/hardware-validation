@@ -1,0 +1,29 @@
+# J616s: deep sleep, restart and hardware cursor on the first Beta 3 kernel update (22 December 2026)
+
+- **Mac:** MacBook Pro 16-inch, M4 Pro (J616s, T6040), firmware 27.2, Fedora 45, GNOME Shell 51.1
+- **Kernel:** linux `601e830b`, a local build of the update candidate. It has the same tree (`7c9812d50882`) as the merged `release/7.3.0-neo` commit `461837dc`. Started once, not the saved default.
+- **GPU driver:** `drm/aurora`. A USB-C hub with a monitor, a USB SSD and Ethernet was attached, wake settings as shipped, lid open.
+
+## Deep sleep
+
+| Test | Result |
+| --- | --- |
+| 30 s, woken by the clock | 3 of 3 |
+| 30 s with the GPU drawing the whole time | 1 of 1 |
+| USB-C unplug simulated from another Mac after 60 s | 1 of 1, woke at once, no reset |
+
+After each wake, GPU rendering and computing gave the expected results, and the internal display, Wi-Fi, Bluetooth, USB and sound card were back. The kernel log has no oops, warning or crash.
+
+**Known problem:** a USB disk mounted through the same hub as the monitor is disconnected at each sleep ([linux#7436](https://github.com/aurora-silicon/linux/issues/7436)).
+
+**Not tested here:** a closed lid, long sleeps, battery use, and a cable plugged in while the Mac is asleep.
+
+## Restart
+
+3 of 3 restarts from this kernel into itself, back in 31 to 32 s. Apple's crash counter read 0 on two of them; the third boot log had no counter line. No new entry in Apple's crash list, 0 failed units. This is the fix for [linux#7370](https://github.com/aurora-silicon/linux/issues/7370), merged in [linux#7372](https://github.com/aurora-silicon/linux/pull/7372).
+
+With the power controller's restart command left out by a test module, the watchdog restarted the Mac instead, back in 35 s (1 of 1).
+
+## Hardware cursor
+
+The display driver now offers 3 cursor planes (18 and 21 December: 0). While a test pointer moved for 8 s, GNOME showed it on the cursor plane, 256x256, next to the desktop's 3456x2234 plane. A native KDE session was not tested.
