@@ -35,10 +35,10 @@ features:
   bench-gpu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: F45 7.3.0-84 + Mesa ede6b1ff (-17) Geekbench 6.7.1 Borealis Vulkan (compute/7023839)
-      + rusticl OpenCL (compute/7023842) PASS (0 faults)
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) Geekbench 6.7.1 Borealis Vulkan
+      (compute/7024109) + rusticl OpenCL (compute/7024111) PASS (0 faults)
     state: working
   bluetooth:
     aura: dev-8785b07e4bf4
