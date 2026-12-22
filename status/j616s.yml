@@ -171,14 +171,15 @@ features:
     note: 'b06c27f1 + aura 1.0.0b23 (edb68265): aes-apple-sio + aes-ce active in /proc/crypto.'
     state: working
   deep-sleep:
-    aura: 1.0.0b23
+    aura: 1.0.0b23.1
     by: RyanTheTide
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'b06c27f1 + aura 1.0.0b23 + U-Boot 2b7cca5b (edb68265): rtcwake -d rtc1
-      -m mem -s 15 PASS (success 1->2, fail=0), post-deep Wi-Fi/BT/Vulkan/camera/APFS/SGV2
-      OK, 0 kernel faults.'
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md
+    kernel: 601e830bc389
+    note: 'Beta 3 first-update kernel (tree 7c9812d5, merged as 461837dc), drm/aurora,
+      hub + monitor attached: 5 of 5 deep sleeps (3 plain, 1 with a busy GPU, 1 ended
+      by a simulated USB-C unplug). Known: a USB disk on the monitor''s hub is disconnected
+      at each sleep, linux#7436. Lid closed not tested on this kernel.'
     state: working
   desktop-smooth:
     aura: dev-8785b07e4bf4
@@ -458,12 +459,15 @@ features:
       (5,820,778 B, decode rc=0).'
     state: working
   reboot:
-    aura: dev-8785b07e4bf4
+    aura: 1.0.0b23.1
+    by: RyanTheTide
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/linux/issues/7370#issuecomment-7931490901
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md
     issue: https://github.com/aurora-silicon/linux/issues/7370
-    kernel: 07adaadd88ab
-    state: partial
+    kernel: 601e830bc389
+    note: 'Fixed by linux#7372: 3 of 3 restarts in 31-32 s, no new crash entry, crash
+      counter 0 on the two boots that logged it; watchdog fallback 1 of 1.'
+    state: working
   refresh:
     aura: 1.0.0b23
     by: RyanTheTide
