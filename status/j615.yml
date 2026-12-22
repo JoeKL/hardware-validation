@@ -27,18 +27,17 @@ features:
   bench-cpu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-lid-82-refresh.md
-    kernel: 9a11280f695c
-    note: F45 7.3.0-82 (9a11280f695c) Geekbench 6.7.1 CPU v6/cpu/19625099 PASS (0
-      faults)
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
+    kernel: 94f58732cb79
+    note: F45 7.3.0-84 Geekbench 6.7.1 CPU PASS (cpu/19625839, balanced, 0 faults)
     state: working
   bench-gpu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-bench-lid-82-refresh.md
-    kernel: 9a11280f695c
-    note: F45 7.3.0-82 (9a11280f695c) Geekbench 6.7.1 Vulkan v6/compute/7023644 +
-      OpenCL rusticl v6/compute/7023647 PASS (0 faults)
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
+    kernel: 94f58732cb79
+    note: F45 7.3.0-84 + Mesa ede6b1ff (-17) Geekbench 6.7.1 Borealis Vulkan (compute/7023839)
+      + rusticl OpenCL (compute/7023842) PASS (0 faults)
     state: working
   bluetooth:
     aura: dev-8785b07e4bf4

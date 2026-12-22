@@ -69,4 +69,10 @@
     - Sweep boot: `SUSPEND_BEFORE=0/0` -> `s2idle` (`1/0`) -> `deep #1` (`2/0`) -> `deep #2` (`3/0`, `DEEP_ENTRY_COUNT=2`); follow-up boot: `deep` (`1/0`, `DEEP_ENTRY_COUNT=1`).
     - Post-deep: `eDP-1` `connected/enabled/dpms=On`, `wld0` `UP/LOWER_UP` + `ping` OK, Bluetooth `Powered: yes`, `aurora-sep.service=active`, `/dev/video0` 10-frame MMAP capture `31104000` bytes, `0` failed units, `0` kernel faults.
 
-Lab trace: `traces/boot/20261222-j615-7.3.0-84-sweep/{upgrade,sweep-84,followup-84}.log`.
+11. **Benchmarks (`bench-cpu`, `bench-gpu`):**
+    - `profile=balanced`, `SELinux=Enforcing`, `FAILED_PRE=0`, `FAILED_POST=0`, `DMESG_FAULTS=0`.
+    - Geekbench 6.7.1 CPU: https://browser.geekbench.com/v6/cpu/19625839
+    - Geekbench 6.7.1 Vulkan (`Apple M3 (G15G C0)`, Borealis): https://browser.geekbench.com/v6/compute/7023839
+    - Geekbench 6.7.1 OpenCL (`rusticl`, `27.0.0-devel git-ede6b1ff5d`, 10 CU): https://browser.geekbench.com/v6/compute/7023842
+
+Lab traces: `traces/boot/20261222-j615-7.3.0-84-sweep/{upgrade,sweep-84,followup-84}.log`, `traces/perf/20261222-j615-84-bench/run.log`.
