@@ -3,7 +3,7 @@
 - **Machine:** MacBook Pro 16-inch M1 Pro (`apple,j316s`, T6000, G13S, two GPU clusters), firmware 27.2.
 - **Commit tested:** `baf68fd600ef9a4f54c7e8ee051d442b2fc171ef` (linux#7375 head, kernel 7.4.0-aurora-ci, [CI build](https://github.com/aurora-silicon/linux/actions/runs/50939777651)), drm_aurora, Mesa `f8eb5f18d799`.
 - **When:** 2026-12-22 12:34 to 12:41 AEDT, one one-shot boot, silent.
-- **Result: the crash is gone, but drawing beside long compute FAILS. Do not merge linux#7375 on this receipt.**
+- **Result: the crash is gone. Short compute jobs get much slower beside long ones. Real drawing was NOT tested. Do not merge linux#7375 on this receipt.**
 
 | Test | Result |
 |---|---|
@@ -15,9 +15,9 @@
 
 The unchanged driver faulted in 5 of 11 runs of the 960-case list on this Mac (`Tier 3 ChannelError: err=1 pipe=2`), in three other boots on test builds of main `267df12a7813`.
 
-**Drawing beside another program's 0.4 s compute jobs** (offscreen, separate processes, 12 s, 3 runs each, 12:56 to 13:07):
+**Short jobs beside another program's 0.4 s compute jobs** (offscreen, separate processes, 12 s, 3 runs each, 12:56 to 13:07). Correction, 15:20: this table was first published as frames per second of a drawing program. The work ran as compute jobs; no render job reached the GPU.
 
-| Setup | Frames per second | Longest pause |
+| Setup | Short jobs per second | Longest wait |
 |---|---|---|
 | Unchanged driver | 205, 685, 81 | 401, 293, 402 ms |
 | linux#7375 | 2.6, 2.7, 2.6 | 402, 404, 404 ms |
