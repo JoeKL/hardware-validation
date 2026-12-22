@@ -51,7 +51,7 @@ features:
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 9a11280f695c
+    kernel: 94f58732cb79
     state: working
   boot-attestation:
     aura: dev-3924ed24 (aura#904 trial)
@@ -151,11 +151,11 @@ features:
     kernel: b06c27f1b913
     state: working
   deep-sleep:
-    aura: 1.0.0b23
+    aura: 1.0.0b23.1
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 9a11280f695c+7372+7380
+    kernel: 94f58732cb79
     state: working
   desktop-smooth:
     aura: dev-8785b07e4bf4
@@ -468,7 +468,7 @@ features:
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 9a11280f695c+7372+7380
+    kernel: 94f58732cb79
     state: working
   refresh:
     aura: 1.0.0b23
@@ -685,11 +685,11 @@ features:
       deep row on main >= 324edae4 owed. Dock Ethernet WoL passes (12-10).'
     state: partial
   wifi:
-    aura: 1.0.0b23
+    aura: 1.0.0b23.1
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 9a11280f695c+7372+7380
+    kernel: 94f58732cb79
     state: working
   wifi-6ghz:
     aura: 1.0.0b23

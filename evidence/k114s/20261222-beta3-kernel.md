@@ -15,6 +15,9 @@ Installed Ubuntu 26.04.1, stub 27.2, GNOME 50.1, Mesa 27.0.0~devel `5670561c`, G
 - **Load (`gpu`):** 31 min 40 s under GNOME and 31 min under Hyprland with Chrome and Electron apps on the stock kernel: 0 resets, 58 of 58 and 419 of 419 graphics runs finished, 0 GPU faults (linux#7199, not reproduced).
 - **Boot (`boot`):** aura Stage 2 `1.0.0b23.1` from the Ubuntu package: installed, one restart, committed, 0 failed units.
 
+- **Published hotfix (Ubuntu `7.3.0-30`, Linux `94f58732cb79`), updated from the live feed:** boots with 0 failed units, 6 of 6 deep sleeps (4 with the radio wake), Wi-Fi and both screens back each time, crash counter 0 after an ordinary restart.
+- **Hyprland in the real Omarchy trial image** (kernel 7.3.0-1-87, Mesa `5670561c`): 31 min of load, 0 resets, 419 of 419 video runs.
+
 ## Not covered
 
-An SD card in the reader, wakes by lid or keyboard, the final kernel package itself, and speakers.
+An SD card in the reader, wakes by lid or keyboard, and speakers.
