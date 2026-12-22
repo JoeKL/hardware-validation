@@ -9,13 +9,13 @@ features:
       PASS.
     state: working
   av1:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: avd v4l2slav1dec HW decode bit-exact against SW reference (640x360x15, md5
-      6f87f013ef59).
-    state: working
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 94f58732cb79
+    note: '7.3.0-84: hardware decode bit-exact, 8 and 10 bit. Clips with film grain
+      fail: 45 of 60 frames come out.'
+    state: partial
   battery:
     aura: 1.0.0b23
     date: '2026-12-18'
@@ -139,9 +139,10 @@ features:
   deep-sleep:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
-    kernel: c05d7b655ab9
-    note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4).
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 94f58732cb79
+    note: '7.3.0-84: 5 of 5 deep sleeps with a USB-C monitor attached; monitor, Wi-Fi
+      and Bluetooth came back.'
     state: working
   desktop-smooth:
     aura: dev-8785b07e4bf4
@@ -188,9 +189,10 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
     issue: https://github.com/aurora-silicon/linux/issues/7093
     kernel: 94f58732cb79
-    note: 'With kernel 7.3.0-84: mouse pointer, windows, full-screen 3D and HDR (Plasma) work on a USB-C monitor, 0 refused
-      frames, also after sleep. Up to 7.3.0-83 the pointer is missing there. Some boots missed the monitor (linux#7093),
-      not seen since 21 Dec.'
+    note: 'With kernel 7.3.0-84: mouse pointer, windows, full-screen 3D and HDR (Plasma)
+      work on a USB-C monitor, 0 refused frames, also after sleep. Some boots missed
+      the monitor (linux#7093), not seen since 21 Dec. After a re-plug at the start
+      of sleep it stayed off in 1 of 8 tries; plug it in again.'
     state: partial
   gpu:
     aura: dev-8785b07e4bf4
@@ -200,12 +202,12 @@ features:
     note: PASS on the packaged 7.3.0-82 (linux 9a11280f695c).
     state: working
   gpu-rt-mesh:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'With the default GPU driver (drm/aurora) Vulkan ray tracing is not available on the Neo. It was present on 18 Dec with the
-      previous driver. Mesh shaders: not rechecked since.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 94f58732cb79
+    note: '7.3.0-84, default GPU driver (drm/aurora): mesh shaders are available,
+      Vulkan ray tracing is not.'
     state: partial
   hdcp:
     aura: dev-048369eb64c8
@@ -294,12 +296,12 @@ features:
       roundtrip PASS.
     state: working
   prores:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: apple-prores-decode (/dev/video17, PSNR 64.63 dB) and prores_v4l2m2m 720p15
-      HQ encode (3.38 MB, decodes cleanly) PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 94f58732cb79
+    note: '7.3.0-84: decode and encode of all six profiles, up to 4K, with FFmpeg
+      and GStreamer.'
     state: working
   reboot:
     aura: 1.0.0b23
@@ -425,19 +427,20 @@ features:
       in the other port.
     state: partial
   video:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'avd stateless HW decode bit-exact against SW reference: H.264, HEVC, and
-      VP9.'
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 94f58732cb79
+    note: '7.3.0-84: hardware decode of H.264, HEVC and VP9, 8 and 10 bit, up to 4K,
+      bit-exact.'
     state: working
   video-enc:
-    aura: 1.0.0b23
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: v4l2h264enc (PSNR 50.80 dB) and v4l2h265enc (PSNR 58.76 dB) HW encode PASS.
+    aura: dev-8785b07e4bf4
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
+    kernel: 94f58732cb79
+    note: '7.3.0-84: hardware encode of H.264 and HEVC (also 10 bit), up to 4K, 11
+      of 11 checks.'
     state: working
   wake-on-lan:
     aura: 1.0.0b23
@@ -452,7 +455,9 @@ features:
     date: '2026-12-22'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-c05d7b65-main74.md
     kernel: c05d7b655ab9
-    note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4). Open networks need linux#7384 (merged 22 Dec, not in 7.3.0-82); with it, open, WPA3 and WPA2 networks join and rejoin after deep sleep.
+    note: PASS on release/7.3.0-neo c05d7b65 and on main f155511e (Linux 7.4). Open
+      networks need linux#7384 (merged 22 Dec, not in 7.3.0-82); with it, open, WPA3
+      and WPA2 networks join and rejoin after deep sleep.
     state: working
   wifi-6ghz:
     aura: 1.0.0b23
