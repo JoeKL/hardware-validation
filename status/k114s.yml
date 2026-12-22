@@ -41,17 +41,17 @@ features:
     state: working
   bluetooth:
     aura: 1.0.0b23
-    by: Ryan Murray
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
+    by: MAC-K114S
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 9a11280f695c+7372+7380
     state: working
   boot:
-    aura: 1.0.0b23
-    by: Ryan Murray
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
+    aura: 1.0.0b23.1
+    by: MAC-K114S
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 9a11280f695c
     state: working
   boot-attestation:
     aura: dev-3924ed24 (aura#904 trial)
@@ -152,10 +152,10 @@ features:
     state: working
   deep-sleep:
     aura: 1.0.0b23
-    by: Ryan Murray
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
+    by: MAC-K114S
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 9a11280f695c+7372+7380
     state: working
   desktop-smooth:
     aura: dev-8785b07e4bf4
@@ -273,10 +273,10 @@ features:
     state: working
   gpu:
     aura: 1.0.0b23
-    by: Ryan Murray
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
+    by: MAC-K114S
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 9a11280f695c
     state: working
   gpu-neural:
     aura: 1.0.0b23
@@ -464,11 +464,11 @@ features:
     kernel: b06c27f1b913
     state: working
   reboot:
-    aura: 1.0.0b23
-    by: Ryan Murray
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
+    aura: 1.0.0b23.1
+    by: MAC-K114S
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 9a11280f695c+7372+7380
     state: working
   refresh:
     aura: 1.0.0b23
@@ -686,10 +686,10 @@ features:
     state: partial
   wifi:
     aura: 1.0.0b23
-    by: Ryan Murray
-    date: '2026-12-18'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
+    by: MAC-K114S
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 9a11280f695c+7372+7380
     state: working
   wifi-6ghz:
     aura: 1.0.0b23
