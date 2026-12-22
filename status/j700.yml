@@ -14,7 +14,8 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md
     kernel: 94f58732cb79
     note: '7.3.0-84: hardware decode bit-exact, 8 and 10 bit. Clips with film grain
-      fail: 45 of 60 frames come out.'
+      lose a quarter of their frames (45 of 60). A newer video driver (libva-v4l2_request#26,
+      not packaged yet) shows all frames, but without the grain.'
     state: partial
   battery:
     aura: 1.0.0b23
