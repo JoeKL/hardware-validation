@@ -70,7 +70,7 @@ Target pin (27.2 stable gate — pending kernel pin lock): kernel `TBD` · Aura 
 
 ## Not working / partial
 
-- ⚠️ **j700** External display (USB-C/TB/HDMI): Works on 9a11280f695c with the default graphics driver (linux#7304). Some boots with the monitor attached came up at 640x480 or without a picture (linux#7093, recovery in linux#7245). (https://github.com/aurora-silicon/linux/issues/7093)
+- ⚠️ **j700** External display (USB-C/TB/HDMI): No mouse pointer on a USB-C monitor (seen by a person, 22 Dec, 7.3.0-82): the firmware refuses every frame with a hardware pointer. Kernel fix in progress. Windows do show. Some boots miss the monitor (linux#7093). (https://github.com/aurora-silicon/linux/issues/7093)
 - ⚠️ **j700** Remote boot attestation on saved Linux (monitor TPM, SEP keys, measured log and verified quote): /dev/sep-attest present with 5 boot-security measurements on b06c27f1 + CTXR aura 1.0.0b23; verifier rollout tracked in aurora-platform#57. (https://github.com/aurora-silicon/aurora-platform/issues/57)
 - ⚠️ **j700** USB-C power delivery: charge from any USB-C port, fast charge, power to devices: May not charge from a USB-C monitor or dock, and may then ignore a charger in the other port. (https://github.com/aurora-silicon/linux/issues/7091)
 - ⚠️ **j700** Arm SME matrix unit (M4 / A18 Pro and later): SME-off default verified on rtb-1 b06c27f1 (no sme/sme2/sve/sve2 in /proc/cpuinfo); opt-in SME+SME2 tracked in linux#6775. (https://github.com/aurora-silicon/linux/pull/6775)
