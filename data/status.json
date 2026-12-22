@@ -16837,11 +16837,11 @@
     "boot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#boot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "9a11280f695c",
+     "aura": "1.0.0b23.1",
      "matches_pin": false
     },
     "stub-272": {
@@ -16975,10 +16975,10 @@
     "gpu": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#gpu",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "9a11280f695c",
      "aura": "1.0.0b23",
      "matches_pin": false
     },
@@ -17088,10 +17088,10 @@
     "wifi": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#wifi",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "9a11280f695c+7372+7380",
      "aura": "1.0.0b23",
      "matches_pin": false
     },
@@ -17120,10 +17120,10 @@
     "bluetooth": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#bluetooth",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "9a11280f695c+7372+7380",
      "aura": "1.0.0b23",
      "matches_pin": false
     },
@@ -17334,21 +17334,21 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "9a11280f695c+7372+7380",
      "aura": "1.0.0b23",
      "matches_pin": false
     },
     "reboot": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#reboot",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "9a11280f695c+7372+7380",
+     "aura": "1.0.0b23.1",
      "matches_pin": false
     },
     "nvram": {
