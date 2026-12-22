@@ -23066,7 +23066,7 @@
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j700/20261222-neo-7.3.0-82.md",
      "kernel": "9a11280f695c",
      "aura": "dev-8785b07e4bf4",
-     "note": "No mouse pointer on a USB-C monitor (seen by a person, 22 Dec, 7.3.0-82): the firmware refuses every frame with a hardware pointer. Kernel fix in progress. Windows do show. Some boots miss the monitor (linux#7093).",
+     "note": "No mouse pointer on a USB-C monitor (seen by a person, 22 Dec, 7.3.0-82): the firmware refuses every frame with a hardware pointer. Fixed in a test boot by linux#7394, not in a package yet. Windows do show. Some boots miss the monitor (linux#7093).",
      "matches_pin": false
     },
     "display-audio": {
