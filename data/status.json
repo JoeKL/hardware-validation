@@ -16841,7 +16841,7 @@
      "date": "2026-12-22",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
-     "kernel": "94f58732cb79",
+     "kernel": "461837dc",
      "aura": "1.0.0b23.1",
      "matches_pin": false
     },
@@ -16898,12 +16898,11 @@
     "notch": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/k114s.md#notch",
-     "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "GNOME status pill follows the rounded corner with aurora-gnome-topbar 44-89 (44-76 to 44-88 leave too wide a gap): evidence/k114s/20261221-topbar-corner-inset.md",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
+     "kernel": "461837dc",
+     "aura": "1.0.0b23.1",
      "matches_pin": false
     },
     "ext-display": {
@@ -16979,8 +16978,8 @@
      "date": "2026-12-22",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
-     "kernel": "9a11280f695c",
-     "aura": "1.0.0b23",
+     "kernel": "461837dc",
+     "aura": "1.0.0b23.1",
      "matches_pin": false
     },
     "gpu-rt-mesh": {
@@ -17092,7 +17091,7 @@
      "date": "2026-12-22",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
-     "kernel": "94f58732cb79",
+     "kernel": "461837dc",
      "aura": "1.0.0b23.1",
      "matches_pin": false
     },
@@ -17124,8 +17123,8 @@
      "date": "2026-12-22",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
-     "kernel": "9a11280f695c+7372+7380",
-     "aura": "1.0.0b23",
+     "kernel": "461837dc",
+     "aura": "1.0.0b23.1",
      "matches_pin": false
     },
     "thread": {
@@ -17338,7 +17337,7 @@
      "date": "2026-12-22",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
-     "kernel": "94f58732cb79",
+     "kernel": "461837dc",
      "aura": "1.0.0b23.1",
      "matches_pin": false
     },
@@ -17348,7 +17347,7 @@
      "date": "2026-12-22",
      "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
      "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261222-beta3-kernel.md",
-     "kernel": "94f58732cb79",
+     "kernel": "461837dc",
      "aura": "1.0.0b23.1",
      "matches_pin": false
     },
