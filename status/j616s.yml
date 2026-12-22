@@ -177,9 +177,9 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md
     kernel: 601e830bc389
     note: 'Beta 3 first-update kernel (tree 7c9812d5, merged as 461837dc), drm/aurora,
-      hub + monitor attached: 5 of 5 deep sleeps (3 plain, 1 with a busy GPU, 1 ended
-      by a simulated USB-C unplug). Known: a USB disk on the monitor''s hub is disconnected
-      at each sleep, linux#7436. Lid closed not tested on this kernel.'
+      hub + monitor attached: 15 of 15 deep sleeps (13 plain, 1 with a busy GPU, 1
+      ended by a simulated USB-C unplug). Known: a USB disk on the monitor''s hub
+      is disconnected at each sleep, linux#7436. Lid closed not tested on this kernel.'
     state: working
   desktop-smooth:
     aura: 1.0.0b23.1
