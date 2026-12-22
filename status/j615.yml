@@ -3,26 +3,26 @@ features:
   ane:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   av1:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   battery:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   bench-cpu:
     aura: dev-8785b07e4bf4
@@ -42,34 +42,34 @@ features:
   bluetooth:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   boot:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   boot-attestation:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'F45 7.3.0-84: 5 boot measurements + /dev/sep-attest present; Stage 2 signature
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'F45 7.3.0-86: 5 boot measurements + /dev/sep-attest present; Stage 2 signature
       disabled'
     state: partial
   boot-kbd-internal:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   boot-kbd-usb:
     aura: dev-8785b07e4bf4
@@ -97,58 +97,58 @@ features:
   camera:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   capture-privacy-overlay:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   cpu-info:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   cpufreq:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   cpuidle:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   crypto-aes:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   deep-sleep:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   desktop-smooth:
     aura: 1.0.0b23
@@ -166,18 +166,18 @@ features:
   device-security:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   display:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   display-audio:
     aura: dev-8785b07e4bf4
@@ -217,18 +217,18 @@ features:
   gpu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   gpu-rt-mesh:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   hdcp:
     aura: dev-8785b07e4bf4
@@ -266,34 +266,34 @@ features:
   input:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   jpeg:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   kbd-backlight:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   magsafe:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   mic-lid-disconnect:
     aura: dev-8785b07e4bf4
@@ -306,138 +306,139 @@ features:
   mics:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   nfc:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   notch:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   nvme:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   nvram:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   perf-pmu:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   power-profiles:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   prores:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   reboot:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   s2idle:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   scaler:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   secure-boot:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'F45 7.3.0-84: fwupdmgr shows SEP+Stage 1 hash Found, kernel untainted;
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'F45 7.3.0-86: fwupdmgr shows SEP+Stage 1 hash Found, kernel untainted;
       Stage 2 signature/UEFI SB disabled'
     state: partial
   sensors-aop:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   sep:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   smc:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   speakers:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Quiet-hours silent check on 7.3.0-84: speakerguardd-v2 active, 0 errors,
-      PipeWire sgv2 filter active; audible playback pending authorized window'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Quiet-hours silent check on F45 7.3.0-86 (461837dc): speakerguardd-v2 active,
+      0 errors, PipeWire sgv2.speaker.j615 active; audible playback held for authorized
+      window'
     state: partial
   stub-272:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   tb-display-tunnel:
     aura: dev-8785b07e4bf4
@@ -473,10 +474,10 @@ features:
   touchid-internal:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   touchid-lid-disable:
     aura: dev-8785b07e4bf4
@@ -489,18 +490,18 @@ features:
   usb:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   usb-pd:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   usb4-pcie:
     aura: 1.0.0b19
@@ -517,40 +518,40 @@ features:
   video:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   video-enc:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   wake-on-lan:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   wifi:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
   wifi-6ghz:
     aura: dev-8785b07e4bf4
     date: '2026-12-22'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-84-full-sweep.md
-    kernel: 94f58732cb79
-    note: 'Default F45 7.3.0-84 (94f58732cb79) + Mesa ede6b1ff (-17) sweep: PASS (0
-      failed units, Enforcing, 0 faults)'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j615/20261222-default-86-full-sweep.md
+    kernel: 461837dc
+    note: 'Default F45 7.3.0-86 (461837dc) + Mesa ede6b1ff (-17) sweep: PASS (0 failed
+      units, Enforcing, 0 faults)'
     state: working
