@@ -18,6 +18,10 @@ Installed Ubuntu 26.04.1, stub 27.2, GNOME 50.1, Mesa 27.0.0~devel `5670561c`, G
 - **Published hotfix (Ubuntu `7.3.0-30`, Linux `94f58732cb79`), updated from the live feed:** boots with 0 failed units, 6 of 6 deep sleeps (4 with the radio wake), Wi-Fi and both screens back each time, crash counter 0 after an ordinary restart.
 - **Hyprland in the real Omarchy trial image** (kernel 7.3.0-1-87, Mesa `5670561c`): 31 min of load, 0 resets, 419 of 419 video runs.
 
+- **First update (Ubuntu `7.3.0-31`, Mesa `ede6b1ff5d1`), from the live feed onto the installed system:** restart, 0 failed units, crash counter 0, 3 of 3 deep sleeps, Wi-Fi, Bluetooth, both screens and 3D fine afterwards.
+- **Released images started twice each from a file:** Omarchy 50982352229 (27.6 and 92.0 s; the second start includes one-time set-up) and Fedora GNOME 50980384784 (20.0 and 18.6 s), 0 failed units.
+- **Notch setting (`notch`):** `aurora-control` 1.0-1 from the public Ubuntu feed hides and shows the area beside the pill (3024x1890 and 3024x1986), 4 of 4, and the choice survives a restart.
+
 ## Not covered
 
 An SD card in the reader, wakes by lid or keyboard, and speakers.

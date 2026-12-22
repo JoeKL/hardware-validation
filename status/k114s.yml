@@ -40,18 +40,18 @@ features:
       rtb-1 b06c27f1 + aura 1.0.0b23 (boot d9dc8a59, 0 faults)
     state: working
   bluetooth:
-    aura: 1.0.0b23
+    aura: 1.0.0b23.1
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 9a11280f695c+7372+7380
+    kernel: 461837dc
     state: working
   boot:
     aura: 1.0.0b23.1
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 94f58732cb79
+    kernel: 461837dc
     state: working
   boot-attestation:
     aura: dev-3924ed24 (aura#904 trial)
@@ -155,7 +155,7 @@ features:
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 94f58732cb79
+    kernel: 461837dc
     state: working
   desktop-smooth:
     aura: dev-8785b07e4bf4
@@ -272,11 +272,11 @@ features:
       all CRTCs active, DPMS on, saved default.'
     state: working
   gpu:
-    aura: 1.0.0b23
+    aura: 1.0.0b23.1
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 9a11280f695c
+    kernel: 461837dc
     state: working
   gpu-neural:
     aura: 1.0.0b23
@@ -420,13 +420,11 @@ features:
     kernel: b06c27f1b913
     state: working
   notch:
-    aura: 1.0.0b23
+    aura: 1.0.0b23.1
     by: Ryan Murray
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261218-b1-sweep-b06c27f1.md
-    kernel: b06c27f1b913
-    note: 'GNOME status pill follows the rounded corner with aurora-gnome-topbar 44-89
-      (44-76 to 44-88 leave too wide a gap): evidence/k114s/20261221-topbar-corner-inset.md'
+    date: '2026-12-22'
+    evidence: evidence/k114s/20261222-beta3-kernel.md
+    kernel: 461837dc
     state: working
   nvme:
     aura: 1.0.0b23
@@ -468,7 +466,7 @@ features:
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 94f58732cb79
+    kernel: 461837dc
     state: working
   refresh:
     aura: 1.0.0b23
@@ -689,7 +687,7 @@ features:
     by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
-    kernel: 94f58732cb79
+    kernel: 461837dc
     state: working
   wifi-6ghz:
     aura: 1.0.0b23
