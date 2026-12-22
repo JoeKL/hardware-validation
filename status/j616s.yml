@@ -173,12 +173,11 @@ features:
   deep-sleep:
     aura: 1.0.0b23.1
     date: '2026-12-22'
-    evidence: evidence/j616s/20261222-candidate3-sleep-restart-cursor.md
-    kernel: 601e830bc389
-    note: 'Sleeps and wakes 15 of 15. GPU use after the wake not tested: this Mac''s
-      Mesa was too old for drm/aurora and drew in software. Repeat on the real GPU
-      follows.'
-    state: partial
+    evidence: evidence/j616s/20261222-released-7.3-sleep-real-gpu.md
+    kernel: 461837dc6091
+    note: Released package 7.3.0-86, 4 of 4 deep sleeps with the real GPU, one under
+      GPU load
+    state: working
   desktop-smooth:
     aura: 1.0.0b23.1
     by: RyanTheTide
