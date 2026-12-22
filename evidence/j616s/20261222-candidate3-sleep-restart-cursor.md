@@ -8,7 +8,7 @@
 
 | Test | Result |
 | --- | --- |
-| 30 s, woken by the clock | 8 of 8 |
+| 30 s, woken by the clock | 13 of 13 |
 | 30 s with the GPU drawing the whole time | 1 of 1 |
 | USB-C unplug simulated from another Mac after 60 s | 1 of 1, woke at once, no reset |
 
