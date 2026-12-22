@@ -27,3 +27,26 @@ With the power controller's restart command left out by a test module, the watch
 ## Hardware cursor
 
 The display driver now offers 3 cursor planes (18 and 21 December: 0). While a test pointer moved for 8 s, GNOME showed it on the cursor plane, 256x256, next to the desktop's 3456x2234 plane. A native KDE session was not tested.
+
+## The packaged update kernel
+
+Fedora package `kernel-aurora` 7.3.0-86.fc45, built from linux `461837dc`. Its files were started once from the RPMs, not installed with `dnf`.
+
+| Test | Result |
+| --- | --- |
+| Start | 1 of 1, 0 failed units |
+| Restart into itself | 1 of 1, 29 s, no new crash entry |
+| Deep sleep, 30 s, woken by the clock | 1 of 1, everything back as above |
+
+Arch package `linux-aurora` 7.3.0.aurora1-90, installed with `pacman` into a copy of the Beta 3 Arch KDE image: 1 start, 12.4 s, desktop, network and Bluetooth up, 0 failed units.
+
+## Beta 3 images started on this Mac
+
+| Image | Run | Start 1 | Start 2 |
+| --- | --- | --- | --- |
+| Fedora GNOME | 50980384784 | 18.6 s | 14.5 s |
+| Arch KDE | 50984137358 | 13.2 s | 10.0 s |
+| Omarchy | 50982352229 | passed | passed |
+
+- Arch KDE, start 2: the test tool reported a still boot animation because it judged the external monitor, which was still black. The built-in screen showed the animation.
+- Omarchy: the external monitor was listed as 0x0 under Hyprland ([omarchy-aurora#118](https://github.com/aurora-silicon/omarchy-aurora/issues/118)). The built-in screen ran at 3456x2234, 120 Hz.
