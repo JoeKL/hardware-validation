@@ -11949,14 +11949,14 @@
     "desktop-smooth"
    ],
    "counts": {
-    "working": 61,
-    "partial": 10,
+    "working": 62,
+    "partial": 9,
     "broken": 1,
     "untested": 3,
     "na": 0,
     "applicable": 75,
     "working_on_pin": 0,
-    "stale_working": 61
+    "stale_working": 62
    },
    "features": {
     "boot": {
@@ -12445,23 +12445,24 @@
     "deep-sleep": {
      "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#deep-sleep",
-     "date": "2026-12-18",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261218-b1-sweep-b06c27f1.md",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261218-b1-sweep-b06c27f1.md",
-     "kernel": "b06c27f1b913",
-     "aura": "1.0.0b23",
-     "note": "b06c27f1 + aura 1.0.0b23 + U-Boot 2b7cca5b (edb68265): rtcwake -d rtc1 -m mem -s 15 PASS (success 1->2, fail=0), post-deep Wi-Fi/BT/Vulkan/camera/APFS/SGV2 OK, 0 kernel faults.",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md",
+     "kernel": "601e830bc389",
+     "aura": "1.0.0b23.1",
+     "note": "Beta 3 first-update kernel (tree 7c9812d5, merged as 461837dc), drm/aurora, hub + monitor attached: 5 of 5 deep sleeps (3 plain, 1 with a busy GPU, 1 ended by a simulated USB-C unplug). Known: a USB disk on the monitor's hub is disconnected at each sleep, linux#7436. Lid closed not tested on this kernel.",
      "matches_pin": false
     },
     "reboot": {
-     "state": "partial",
+     "state": "working",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#reboot",
      "date": "2026-12-22",
-     "evidence": "https://github.com/aurora-silicon/linux/issues/7370#issuecomment-7931490901",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md",
      "issue": "https://github.com/aurora-silicon/linux/issues/7370",
-     "url": "https://github.com/aurora-silicon/linux/issues/7370#issuecomment-7931490901",
-     "kernel": "07adaadd88ab",
-     "aura": "dev-8785b07e4bf4",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md",
+     "kernel": "601e830bc389",
+     "aura": "1.0.0b23.1",
+     "note": "Fixed by linux#7372: 3 of 3 restarts in 31-32 s, no new crash entry, crash counter 0 on the two boots that logged it; watchdog fallback 1 of 1.",
      "matches_pin": false
     },
     "nvram": {
@@ -12771,13 +12772,13 @@
     "desktop-smooth": {
      "state": "partial",
      "page": "https://github.com/aurora-silicon/hardware-validation/blob/main/Boards/j616s.md#desktop-smooth",
-     "date": "2026-12-21",
-     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md",
+     "date": "2026-12-22",
+     "evidence": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md",
      "issue": "https://github.com/aurora-silicon/linux/pull/5668",
-     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md",
-     "kernel": "07adaadd88ab",
-     "aura": "dev-8785b07e4bf4",
-     "note": "Stub 27.2, internal 120 Hz GNOME 51.1: animation 120.0 Hz, pointer 119.93 Hz, overview 120 Hz steady (12-18). 21 Dec: still 0 DRM cursor planes (3 primary + 3 overlay) on saved 07adaadd88ab; linux#5668 (901786b9) and #6801 (befc14ec) are not in it, so the HW cursor row waits on the fleet promotion. Native KDE pending.",
+     "url": "https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md",
+     "kernel": "601e830bc389",
+     "aura": "1.0.0b23.1",
+     "note": "GNOME 51.1 uses the hardware cursor plane (256x256) on the Beta 3 first-update kernel; 120 Hz pacing was measured on 18 Dec (07adaadd). Open: native KDE session.",
      "matches_pin": false
     }
    }
