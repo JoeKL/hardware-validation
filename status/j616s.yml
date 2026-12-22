@@ -182,17 +182,14 @@ features:
       at each sleep, linux#7436. Lid closed not tested on this kernel.'
     state: working
   desktop-smooth:
-    aura: dev-8785b07e4bf4
+    aura: 1.0.0b23.1
     by: RyanTheTide
-    date: '2026-12-21'
-    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261221-hwv-status.md
+    date: '2026-12-22'
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j616s/20261222-candidate3-sleep-restart-cursor.md
     issue: https://github.com/aurora-silicon/linux/pull/5668
-    kernel: 07adaadd88ab
-    note: 'Stub 27.2, internal 120 Hz GNOME 51.1: animation 120.0 Hz, pointer 119.93
-      Hz, overview 120 Hz steady (12-18). 21 Dec: still 0 DRM cursor planes (3 primary
-      + 3 overlay) on saved 07adaadd88ab; linux#5668 (901786b9) and #6801 (befc14ec)
-      are not in it, so the HW cursor row waits on the fleet promotion. Native KDE
-      pending.'
+    kernel: 601e830bc389
+    note: 'GNOME 51.1 uses the hardware cursor plane (256x256) on the Beta 3 first-update
+      kernel; 120 Hz pacing was measured on 18 Dec (07adaadd). Open: native KDE session.'
     state: partial
   device-security:
     aura: 1.0.0b23
