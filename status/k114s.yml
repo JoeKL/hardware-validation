@@ -41,14 +41,14 @@ features:
     state: working
   bluetooth:
     aura: 1.0.0b23
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
     kernel: 9a11280f695c+7372+7380
     state: working
   boot:
     aura: 1.0.0b23.1
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
     kernel: 9a11280f695c
@@ -113,7 +113,7 @@ features:
     state: working
   center-stage:
     aura: dev-10f2289c6eb7
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-12'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261212-center-stage-freshboot-016.log
     issue: https://github.com/aurora-silicon/linux/issues/4398
@@ -152,7 +152,7 @@ features:
     state: working
   deep-sleep:
     aura: 1.0.0b23
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
     kernel: 9a11280f695c+7372+7380
@@ -273,7 +273,7 @@ features:
     state: working
   gpu:
     aura: 1.0.0b23
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
     kernel: 9a11280f695c
@@ -307,7 +307,7 @@ features:
     state: partial
   hdmi-cec:
     aura: 1.0.0b19
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-08'
     evidence: evidence/k114s/20261208-hdmi-cec-wire.log
     kernel: f5f6446c0265
@@ -317,7 +317,7 @@ features:
       in TV standby (TV side).'
     state: working
   hdmi-hfr:
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-10'
     evidence: evidence/k114s/20261210-hdmi-gamebar-promoted-0bb278a5.log
     issue: https://github.com/aurora-silicon/linux/pull/5386
@@ -327,7 +327,7 @@ features:
       (11 x 4K modes).'
     state: working
   hdmi-out:
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-10'
     evidence: evidence/k114s/20261210-hdmi-out-promoted-0bb278a5.log
     issue: https://github.com/aurora-silicon/linux/issues/4806
@@ -346,7 +346,7 @@ features:
     state: working
   headphones:
     aura: 048369eb64c8
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-14'
     evidence: evidence/k114s/20261214-headphones-h3-735485e6.log
     kernel: 735485e60c8c
@@ -465,7 +465,7 @@ features:
     state: working
   reboot:
     aura: 1.0.0b23.1
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
     kernel: 9a11280f695c+7372+7380
@@ -558,7 +558,7 @@ features:
     state: working
   tb-display-tunnel:
     aura: 1.0.0b19
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-06'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261205-mac-k114s-msi-tunnel-hdr.log
     issue: https://github.com/aurora-silicon/linux/issues/4471
@@ -577,7 +577,7 @@ features:
     state: untested
   tb5:
     aura: 1.0.0b19
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-05'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/k114s/20261205-mac-k114s-saved-eg02.log
     issue: https://github.com/aurora-silicon/linux/issues/4479
@@ -640,7 +640,7 @@ features:
     state: working
   usb4-pcie:
     aura: 1.0.0b19
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-05'
     evidence: https://github.com/aurora-silicon/linux/pull/4488#issuecomment-7437382158
     kernel: f2fe3bf7cd75
@@ -686,7 +686,7 @@ features:
     state: partial
   wifi:
     aura: 1.0.0b23
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-22'
     evidence: evidence/k114s/20261222-beta3-kernel.md
     kernel: 9a11280f695c+7372+7380
@@ -700,7 +700,7 @@ features:
     state: working
   wifi7:
     aura: 1.0.0b19
-    by: MAC-K114S
+    by: Ryan Murray
     date: '2026-12-09'
     evidence: https://github.com/aurora-silicon/linux/issues/4730#issuecomment-7520887493
     issue: https://github.com/aurora-silicon/linux/issues/4730
